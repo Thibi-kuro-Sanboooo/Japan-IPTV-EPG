@@ -4,45 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261128123000 +0900" stop="20261128143000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]あぶない刑事リターンズ</title>
-  </programme>
-  <programme start="20261128143000 +0900" stop="20261128162000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事フォーエヴァー ＴＶスペシャル’９８</title>
-  </programme>
-  <programme start="20261128162000 +0900" stop="20261128183000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]あぶない刑事フォーエヴァー ＴＨＥ ＭＯＶＩＥ</title>
-  </programme>
-  <programme start="20261128183000 +0900" stop="20261128200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">柴田恭兵『KYOHEI SHIBATA ’89 CONCERT AGAIN ～そしてこの夜に～』</title>
-  </programme>
-  <programme start="20261128200000 +0900" stop="20261128220000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]モータルコンバット／ネクストラウンド【プレミアムシアター８】</title>
-  </programme>
-  <programme start="20261128220000 +0900" stop="20261129010000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スキマスイッチ TOUR 2026 “POPMAN’S CARNIVAL vol.3”</title>
-  </programme>
-  <programme start="20261129010000 +0900" stop="20261129033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女【新作映画TV初放送！】</title>
-  </programme>
-  <programme start="20261129033000 +0900" stop="20261129060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]罪人たち</title>
-  </programme>
-  <programme start="20261129060000 +0900" stop="20261129080000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ザ・ゴールデンステージ第１１弾天童よしみ【BS10プレミアム独占ライブ】</title>
-  </programme>
-  <programme start="20261129080000 +0900" stop="20261129085000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３１話</title>
-  </programme>
-  <programme start="20261129085000 +0900" stop="20261129100000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３２話</title>
-  </programme>
-  <programme start="20261129100000 +0900" stop="20261129113000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★エルヴィス・プレスリー：’６８カムバック・スペシャル</title>
-  </programme>
-  <programme start="20261129113000 +0900" stop="20261129120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
-  </programme>
   <programme start="20261129120000 +0900" stop="20261129141500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]翔べイカロスの翼</title>
   </programme>
@@ -60,5 +21,44 @@
   </programme>
   <programme start="20261129232000 +0900" stop="20261130013000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]コンスタンティン（２００５）[吹]</title>
+  </programme>
+  <programme start="20261130013000 +0900" stop="20261130030000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]プリンス サイン・オブ・ザ・タイムズ【厳選プレミアムライブ－洋楽－】</title>
+  </programme>
+  <programme start="20261130030000 +0900" stop="20261130042000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中村あゆみ ４０th WONDERFUL NIGHT ２０２５</title>
+  </programme>
+  <programme start="20261130042000 +0900" stop="20261130061500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]マインクラフト／ザ・ムービー[吹]</title>
+  </programme>
+  <programme start="20261130061500 +0900" stop="20261130083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ＪＡＺＺ－ＦＵＳＩＯＮ ＳＵＭＭＩＴ ２０２５【厳選プレミアムライブ－邦楽－】</title>
+  </programme>
+  <programme start="20261130083000 +0900" stop="20261130093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃9[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261130093000 +0900" stop="20261130111000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]残された者 －北の極地－</title>
+  </programme>
+  <programme start="20261130111000 +0900" stop="20261130132000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">福田こうへいコンサート2021 10周年記念スペシャル</title>
+  </programme>
+  <programme start="20261130132000 +0900" stop="20261130152000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]デンジャラス・ビューティー</title>
+  </programme>
+  <programme start="20261130152000 +0900" stop="20261130172000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]デンジャラス・ビューティー２</title>
+  </programme>
+  <programme start="20261130172000 +0900" stop="20261130190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ゼイ・ウィル・キル・ユー</title>
+  </programme>
+  <programme start="20261130190000 +0900" stop="20261130200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３３話</title>
+  </programme>
+  <programme start="20261130200000 +0900" stop="20261130221500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★エリック・クラプトン アクロス２４ナイツ</title>
+  </programme>
+  <programme start="20261130221500 +0900" stop="20261201011500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ポール・マッカートニー Good Evening New York City</title>
   </programme>
 </tv>
