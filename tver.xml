@@ -20,45 +20,13 @@
     <display-name lang="ja">フジ系</display-name>
     <icon src="https://statics.tver.jp/images/icon/cx.jpg" />
   </channel>
-  <programme start="20261129051000 +0900" stop="20261129185500 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
-  <programme start="20261129185500 +0900" stop="20261129190000 +0900" channel="tver_ntv">
-    <title lang="ja">博士は今日も嫉妬する 人生が楽しくなる最新テクノロジー</title>
-    <desc lang="ja">▽限りなく実物に近い人体模型</desc>
-  </programme>
-  <programme start="20261129190000 +0900" stop="20261129195800 +0900" channel="tver_ntv">
-    <title lang="ja">ザ!鉄腕!DASH!!</title>
-    <desc lang="ja">▽捨てちゃうもので服作れるか?廃車で城島のパンツ作り!</desc>
-  </programme>
-  <programme start="20261129195800 +0900" stop="20261129215400 +0900" channel="tver_ntv">
-    <title lang="ja">Golden SixTONES</title>
-    <desc lang="ja">▽シューイチ&amp;鉄腕DASH!!人気番組トリプル番組コラボSP</desc>
-  </programme>
-  <programme start="20261129215400 +0900" stop="20261129220000 +0900" channel="tver_ntv">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「日テレ系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261129220000 +0900" stop="20261129223000 +0900" channel="tver_ntv">
-    <title lang="ja">おしゃれクリップ</title>
-    <desc lang="ja">ゲスト 令和ロマン・松井ケムリ</desc>
-  </programme>
-  <programme start="20261129223000 +0900" stop="20261129232500 +0900" channel="tver_ntv">
-    <title lang="ja">ハイド＆シーク 0秒前の彼女</title>
-    <desc lang="ja">#09「最終章!遂にすべての謎が明らかに!!」</desc>
-  </programme>
-  <programme start="20261129232500 +0900" stop="20261130043000 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
   <programme start="20261130043000 +0900" stop="20261130190000 +0900" channel="tver_ntv">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261130190000 +0900" stop="20261130200000 +0900" channel="tver_ntv">
     <title lang="ja">有吉ゼミ</title>
-    <desc lang="ja">毎週月曜よる7時!芸能人に学ぶリアルな現代社会!</desc>
+    <desc lang="ja">▼グルメすぎる海上自衛隊&amp;グルメすぎる相撲部屋</desc>
   </programme>
   <programme start="20261130200000 +0900" stop="20261130210000 +0900" channel="tver_ntv">
     <title lang="ja">世界まる見え!テレビ特捜部</title>
@@ -66,7 +34,7 @@
   </programme>
   <programme start="20261130210000 +0900" stop="20261130215400 +0900" channel="tver_ntv">
     <title lang="ja">しゃべくり007</title>
-    <desc lang="ja">7人のMCがゲストを迎えてのトークバラエティー!</desc>
+    <desc lang="ja">藤原竜也と利きワイン対決&amp;世界スターStray Kidsも登場</desc>
   </programme>
   <programme start="20261130215400 +0900" stop="20261130220000 +0900" channel="tver_ntv">
     <title lang="ja">お知らせ</title>
@@ -74,23 +42,31 @@
   </programme>
   <programme start="20261130220000 +0900" stop="20261130230000 +0900" channel="tver_ntv">
     <title lang="ja">月曜から夜ふかし</title>
-    <desc lang="ja">世間で話題の件をあれこれ語り合うバラエティー</desc>
+    <desc lang="ja">【芸術の秋!夜ふかし的絵画コンクール】</desc>
   </programme>
   <programme start="20261130230000 +0900" stop="20261201043000 +0900" channel="tver_ntv">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261129185600 +0900" stop="20261129195000 +0900" channel="tver_ex">
-    <title lang="ja">ナニコレ珍百景</title>
-    <desc lang="ja">創業100年以上のお店を全国各地で徹底調査＆山奥の秘境ミステリー</desc>
+  <programme start="20261201043000 +0900" stop="20261201190000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261129195400 +0900" stop="20261129205600 +0900" channel="tver_ex">
-    <title lang="ja">ポツンと一軒家</title>
-    <desc lang="ja">亡き妻との「日本一周」の約束、妹が明かす６０年前の火事の真実。静岡の山奥で出会った男性の半世紀に及ぶ涙の人生ドラマ</desc>
+  <programme start="20261201190000 +0900" stop="20261201200000 +0900" channel="tver_ntv">
+    <title lang="ja">ヒューマングルメンタリー オモウマい店</title>
+    <desc lang="ja">日本全国のオモてなしが最高でオモしろいウマい店!</desc>
   </programme>
-  <programme start="20261129205600 +0900" stop="20261129221500 +0900" channel="tver_ex">
-    <title lang="ja">有働Times</title>
-    <desc lang="ja">日曜夜、有働由美子が視聴者をおもてなし！ニュースのナゼを独自視点で徹底深掘り▽千々岩官邸キャップ解説▽週末スポーツを超速報！▽片岡信和“ピアノ弾き語り天気”</desc>
+  <programme start="20261201200000 +0900" stop="20261201210000 +0900" channel="tver_ntv">
+    <title lang="ja">踊る!さんま御殿!!</title>
+    <desc lang="ja">様々な芸能人や著名人が一堂に会しとにかくしゃべり倒します!</desc>
+  </programme>
+  <programme start="20261201210000 +0900" stop="20261201225400 +0900" channel="tver_ntv">
+    <title lang="ja">ザ!世界仰天ニュース</title>
+    <desc lang="ja">2時間SP</desc>
+  </programme>
+  <programme start="20261201225400 +0900" stop="20261202043000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261130190000 +0900" stop="20261130215400 +0900" channel="tver_ex">
     <title lang="ja">帰れマンデー見っけ隊!!</title>
@@ -99,39 +75,20 @@
   </programme>
   <programme start="20261130215400 +0900" stop="20261130231000 +0900" channel="tver_ex">
     <title lang="ja">報道ステーション</title>
+    <desc lang="ja">宮城の山中に２遺体遺棄…誘拐容疑男の“素性”▽スペイン…選挙結果は▽比例３１減法案、攻防▽日本躍進！坂本花織がＧＰファイナルを展望▽サッカーほか</desc>
+  </programme>
+  <programme start="20261201190000 +0900" stop="20261201203000 +0900" channel="tver_ex">
+    <title lang="ja">孝太郎＆ちさ子　プラチナファミリー 華麗なる一家をのぞき見</title>
+    <desc lang="ja">日本中誰もが知る戦国武将の直系子孫が登場！信長・秀吉・家康の三天下人と関わった越前和紙の名門一家で受け継がれる家宝の中に番組史上最高額1000万円超えのお宝も！</desc>
+  </programme>
+  <programme start="20261201203000 +0900" stop="20261201215400 +0900" channel="tver_ex">
+    <title lang="ja">絶景＆世界遺産　火曜の良純孝太郎</title>
+    <desc lang="ja">荒川静香＆高橋成美 オーストラリアの世界遺産
+“グレートバリアリーフ”へ！</desc>
+  </programme>
+  <programme start="20261201215400 +0900" stop="20261201231000 +0900" channel="tver_ex">
+    <title lang="ja">報道ステーション</title>
     <desc lang="ja">「今」という世界を見つめる。激動の時代の流れと世界のうねりを真正面から。平日よる９時５４分。大越健介キャスターがお伝えします。</desc>
-  </programme>
-  <programme start="20261129050000 +0900" stop="20261129190000 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
-  <programme start="20261129190000 +0900" stop="20261129205400 +0900" channel="tver_tbs">
-    <title lang="ja">坂上＆指原のつぶれない店</title>
-    <desc lang="ja">M!LK塩﨑驚く超進化はま寿司！超巨大カインズ定点観測</desc>
-  </programme>
-  <programme start="20261129205400 +0900" stop="20261129210000 +0900" channel="tver_tbs">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「TBS系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261129210000 +0900" stop="20261129224800 +0900" channel="tver_tbs">
-    <title lang="ja">日曜日の初耳学</title>
-    <desc lang="ja">【「VIVANT」から新庄＆チョッキ—◆Stray Kidsも登場！２時間ＳＰ】</desc>
-  </programme>
-  <programme start="20261129224800 +0900" stop="20261129225400 +0900" channel="tver_tbs">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「TBS系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261129225400 +0900" stop="20261129230000 +0900" channel="tver_tbs">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「TBS系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261129230000 +0900" stop="20261129233000 +0900" channel="tver_tbs">
-    <title lang="ja">情熱大陸</title>
-    <desc lang="ja">【寺谷節子・亜希子／山奥のミシュラン店「みたき園」母娘がつなぐ四季の味】</desc>
-  </programme>
-  <programme start="20261129233000 +0900" stop="20261130015900 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261130015900 +0900" stop="20261130080000 +0900" channel="tver_tbs">
     <title lang="ja">配信休止</title>
@@ -155,27 +112,43 @@
   </programme>
   <programme start="20261130220000 +0900" stop="20261130225700 +0900" channel="tver_tbs">
     <title lang="ja">岡田准一とロバート秋山の今さらシロー！</title>
-    <desc lang="ja">日光SP！徳川ミステリー＆話題ホテル三日月</desc>
+    <desc lang="ja">ミステリーもグルメも満喫！日光旅SP</desc>
   </programme>
   <programme start="20261130225700 +0900" stop="20261201043000 +0900" channel="tver_tbs">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261129040000 +0900" stop="20261129183000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261201043000 +0900" stop="20261201080000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261129183000 +0900" stop="20261129220000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261201080000 +0900" stop="20261201095500 +0900" channel="tver_tbs">
+    <title lang="ja">ラヴィット！</title>
+    <desc lang="ja">バド五輪メダリスト渡辺勇大ターゲットＱ＆スシロー人気メニュードボンＱ</desc>
   </programme>
-  <programme start="20261129220000 +0900" stop="20261129224800 +0900" channel="tver_tx">
-    <title lang="ja">有吉ぃぃeeeee！～そうだ！今からお前んチでゲームしない？</title>
-    <desc lang="ja">有吉ぃぃeeeee!【新スイカゲーム＆ロックマン】奇跡のスイカ連発でノリノリ絶好調～</desc>
+  <programme start="20261201095500 +0900" stop="20261201190000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261129224800 +0900" stop="20261130040000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261201190000 +0900" stop="20261201200000 +0900" channel="tver_tbs">
+    <title lang="ja">THE神業チャレンジ</title>
+    <desc lang="ja">ついに実現！豪華VIVANT軍VS神フェイク 偽物見破れ！！</desc>
+  </programme>
+  <programme start="20261201200000 +0900" stop="20261201205500 +0900" channel="tver_tbs">
+    <title lang="ja">バナナサンド</title>
+    <desc lang="ja">☆人気ガールズグループME:Iのメインボーカルがハモリ我慢SP</desc>
+  </programme>
+  <programme start="20261201205500 +0900" stop="20261201220000 +0900" channel="tver_tbs">
+    <title lang="ja">マツコの知らない世界</title>
+    <desc lang="ja">冬に沁みる！立ち食いカレーそば＆謎だらけ！日本の住所・地名</desc>
+  </programme>
+  <programme start="20261201220000 +0900" stop="20261201230000 +0900" channel="tver_tbs">
+    <title lang="ja">いろはの恋は時代をかける</title>
+    <desc lang="ja">＃８【ついに知る—彼女の真実】</desc>
+  </programme>
+  <programme start="20261201230000 +0900" stop="20261202043000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261130040000 +0900" stop="20261130220000 +0900" channel="tver_tx">
     <title lang="ja">配信準備中</title>
@@ -183,7 +156,7 @@
   </programme>
   <programme start="20261130220000 +0900" stop="20261130225800 +0900" channel="tver_tx">
     <title lang="ja">ＷＢＳ（ワールドビジネスサテライト）</title>
-    <desc lang="ja">ＷＢＳ▼ドンキ攻勢！買収スーパーを大転換▼旅館と美容がコラボ▼旭化成トップを直撃</desc>
+    <desc lang="ja">ＷＢＳ▼ドンキ攻勢！買収スーパーを大転換▼旅館と美容コラボ▼旭化成トップを直撃</desc>
   </programme>
   <programme start="20261130225800 +0900" stop="20261130230600 +0900" channel="tver_tx">
     <title lang="ja">配信準備中</title>
@@ -197,33 +170,33 @@
     <title lang="ja">配信準備中</title>
     <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261129180000 +0900" stop="20261129183000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261201040000 +0900" stop="20261201204000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261129183000 +0900" stop="20261129190000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261201204000 +0900" stop="20261201215500 +0900" channel="tver_tx">
+    <title lang="ja">開運！なんでも鑑定団</title>
+    <desc lang="ja">開運！なんでも鑑定団【拡大ＳＰ！大谷翔平の秘宝＆棟方志功の板画に衝撃値】</desc>
   </programme>
-  <programme start="20261129190000 +0900" stop="20261129210000 +0900" channel="tver_cx">
-    <title lang="ja">千鳥の鬼レンチャン</title>
-    <desc lang="ja">◆タッグSP第２夜…レジェンドも新世代歌姫も伊達じゃない！</desc>
+  <programme start="20261201215500 +0900" stop="20261201220000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261129210000 +0900" stop="20261129230900 +0900" channel="tver_cx">
-    <title lang="ja">地上波放送番組のお知らせ</title>
-    <desc lang="ja">「Mr.サンデー」は地上波放送でお楽しみください！</desc>
+  <programme start="20261201220000 +0900" stop="20261201225800 +0900" channel="tver_tx">
+    <title lang="ja">ＷＢＳ（ワールドビジネスサテライト）</title>
+    <desc lang="ja">ＷＢＳ</desc>
   </programme>
-  <programme start="20261129230900 +0900" stop="20261129231500 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261201225800 +0900" stop="20261201230600 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261129231500 +0900" stop="20261129234500 +0900" channel="tver_cx">
-    <title lang="ja">地上波放送番組のお知らせ</title>
-    <desc lang="ja">「ドラゴンボール超　ビルス」は地上波放送でお楽しみください！</desc>
+  <programme start="20261201230600 +0900" stop="20261201235500 +0900" channel="tver_tx">
+    <title lang="ja">世の中お金で見てみよう～火曜ヨルの学べる経済～</title>
+    <desc lang="ja">世の中お金で見てみよう！司法書士vs宅建士vs社労士【稼げる資格】を大調査ＳＰ</desc>
   </programme>
-  <programme start="20261129234500 +0900" stop="20261130005500 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261201235500 +0900" stop="20261202040000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
   <programme start="20261130154200 +0900" stop="20261130190000 +0900" channel="tver_cx">
     <title lang="ja">配信番組のお知らせ</title>
@@ -258,6 +231,38 @@
     <desc lang="ja">▼キングカズと初対面！超緊張対談と思いきや…福島グルメ爆食観戦ツアー</desc>
   </programme>
   <programme start="20261130233000 +0900" stop="20261201001500 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261201154200 +0900" stop="20261201190000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261201190000 +0900" stop="20261201210000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261201210000 +0900" stop="20261201215400 +0900" channel="tver_cx">
+    <title lang="ja">kiDnap GAME</title>
+    <desc lang="ja">第9話 どうしてあなたが…犯人の正体は？被害者救出へ</desc>
+  </programme>
+  <programme start="20261201215400 +0900" stop="20261201220000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261201220000 +0900" stop="20261201225400 +0900" channel="tver_cx">
+    <title lang="ja">火曜は全力！華大さんと千鳥くん</title>
+    <desc lang="ja">料理対決企画「リストランテ華丸」に生田絵梨花が来店</desc>
+  </programme>
+  <programme start="20261201225400 +0900" stop="20261201230000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261201230000 +0900" stop="20261201233000 +0900" channel="tver_cx">
+    <title lang="ja">超巡！超条先輩</title>
+    <desc lang="ja">9話 最強（？）バディ！超能力ポリスコメディ！</desc>
+  </programme>
+  <programme start="20261201233000 +0900" stop="20261202001500 +0900" channel="tver_cx">
     <title lang="ja">配信番組のお知らせ</title>
     <desc lang="ja">🎞️🎥🎬</desc>
   </programme>

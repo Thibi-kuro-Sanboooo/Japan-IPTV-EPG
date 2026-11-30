@@ -4,45 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261129120000 +0900" stop="20261129141500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]翔べイカロスの翼</title>
-  </programme>
-  <programme start="20261129141500 +0900" stop="20261129165500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">さだまさし 東大寺コンサート2010【長期特集 いつもさだまさし】</title>
-  </programme>
-  <programme start="20261129165500 +0900" stop="20261129170000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ＢＳ１０プレミアム番組紹介</title>
-  </programme>
-  <programme start="20261129170000 +0900" stop="20261129200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">独占生中継！絢香 20th ANNIVERSARY LIVE TOUR</title>
-  </programme>
-  <programme start="20261129200000 +0900" stop="20261129232000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ライトスタッフ［完全版］【プレミアムシアター８】</title>
-  </programme>
-  <programme start="20261129232000 +0900" stop="20261130013000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]コンスタンティン（２００５）[吹]</title>
-  </programme>
-  <programme start="20261130013000 +0900" stop="20261130030000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]プリンス サイン・オブ・ザ・タイムズ【厳選プレミアムライブ－洋楽－】</title>
-  </programme>
-  <programme start="20261130030000 +0900" stop="20261130042000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">中村あゆみ ４０th WONDERFUL NIGHT ２０２５</title>
-  </programme>
-  <programme start="20261130042000 +0900" stop="20261130061500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]マインクラフト／ザ・ムービー[吹]</title>
-  </programme>
-  <programme start="20261130061500 +0900" stop="20261130083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ＪＡＺＺ－ＦＵＳＩＯＮ ＳＵＭＭＩＴ ２０２５【厳選プレミアムライブ－邦楽－】</title>
-  </programme>
-  <programme start="20261130083000 +0900" stop="20261130093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃9[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261130093000 +0900" stop="20261130111000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]残された者 －北の極地－</title>
-  </programme>
-  <programme start="20261130111000 +0900" stop="20261130132000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">福田こうへいコンサート2021 10周年記念スペシャル</title>
-  </programme>
   <programme start="20261130132000 +0900" stop="20261130152000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]デンジャラス・ビューティー</title>
   </programme>
@@ -60,5 +21,44 @@
   </programme>
   <programme start="20261130221500 +0900" stop="20261201011500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">ポール・マッカートニー Good Evening New York City</title>
+  </programme>
+  <programme start="20261201011500 +0900" stop="20261201034000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]舟を編む</title>
+  </programme>
+  <programme start="20261201034000 +0900" stop="20261201050000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ハラミちゃん HARAMI Premium Night 2026</title>
+  </programme>
+  <programme start="20261201050000 +0900" stop="20261201072000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]Ｓｈａｌｌ ｗｅ ダンス？</title>
+  </programme>
+  <programme start="20261201072000 +0900" stop="20261201083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">吉田兄弟－ＴＨＥ ＹＯＳＨＩＤＡ ＢＲＯＴＨＥＲＳ－</title>
+  </programme>
+  <programme start="20261201083000 +0900" stop="20261201093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃10[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261201093000 +0900" stop="20261201120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン（１９７８）</title>
+  </programme>
+  <programme start="20261201120000 +0900" stop="20261201142000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ザ・ゴールデンステージ第６弾 純烈・ゆあさみちる・西山琳久</title>
+  </programme>
+  <programme start="20261201142000 +0900" stop="20261201161000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]シコふんじゃった。</title>
+  </programme>
+  <programme start="20261201161000 +0900" stop="20261201190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ワン・バトル・アフター・アナザー</title>
+  </programme>
+  <programme start="20261201190000 +0900" stop="20261201200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３４話</title>
+  </programme>
+  <programme start="20261201200000 +0900" stop="20261201221000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／死ぬのは奴らだ</title>
+  </programme>
+  <programme start="20261201221000 +0900" stop="20261201234000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">織田哲郎『幻奏夜Ⅹ』【BS10プレミアム独占ライブ ビルボードライブ コレクション】</title>
+  </programme>
+  <programme start="20261201234000 +0900" stop="20261202025000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]リップヴァンウィンクルの花嫁</title>
   </programme>
 </tv>
