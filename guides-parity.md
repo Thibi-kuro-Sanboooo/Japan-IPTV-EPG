@@ -1,18 +1,18 @@
 # Combined guides.xml parity report
 
-- reference channels: 249
+- reference channels: 248
 - candidate channels: 244
 - missing channel IDs: 16
-- extra channel IDs: 11
+- extra channel IDs: 12
 - metadata mismatches: 2
-- candidate programmes: 12062
-- reference programmes in candidate window: 16050
-- exact channel/start/stop/title matches: 11141
-- exact channel/start/stop matches: 11441
-- candidate exact-title match rate: 92.36%
-- candidate timing match rate: 94.85%
-- reference exact-title coverage: 69.41%
-- reference timing coverage: 71.28%
+- candidate programmes: 12300
+- reference programmes in candidate window: 16547
+- exact channel/start/stop/title matches: 11136
+- exact channel/start/stop matches: 11499
+- candidate exact-title match rate: 90.54%
+- candidate timing match rate: 93.49%
+- reference exact-title coverage: 67.30%
+- reference timing coverage: 69.49%
 
 ## Missing IDs
 - NHK山形・総合_jp
@@ -33,6 +33,7 @@
 - 千葉テレビ_jp
 
 ## Extra IDs
+- boatrace
 - disney
 - eyeshield
 - rch_100
