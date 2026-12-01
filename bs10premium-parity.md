@@ -4,10 +4,10 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 0
-- candidate programmes: 17
-- reference programmes in candidate window: 17
+- candidate programmes: 15
+- reference programmes in candidate window: 15
 - exact channel/start/stop/title matches: 0
-- exact channel/start/stop matches: 17
+- exact channel/start/stop matches: 15
 - schedule timing match rate: 100.00%
 - candidate title-exact match rate: 0.00%
 - reference title-exact coverage rate: 0.00%

@@ -5,14 +5,14 @@
 - missing channel IDs: 16
 - extra channel IDs: 12
 - metadata mismatches: 2
-- candidate programmes: 12300
+- candidate programmes: 12304
 - reference programmes in candidate window: 16547
-- exact channel/start/stop/title matches: 11136
-- exact channel/start/stop matches: 11499
-- candidate exact-title match rate: 90.54%
-- candidate timing match rate: 93.49%
-- reference exact-title coverage: 67.30%
-- reference timing coverage: 69.49%
+- exact channel/start/stop/title matches: 11066
+- exact channel/start/stop matches: 11463
+- candidate exact-title match rate: 89.94%
+- candidate timing match rate: 93.16%
+- reference exact-title coverage: 66.88%
+- reference timing coverage: 69.28%
 
 ## Missing IDs
 - NHK山形・総合_jp

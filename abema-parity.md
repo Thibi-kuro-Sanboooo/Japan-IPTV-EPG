@@ -19,14 +19,14 @@ Candidate: self-acquired ABEMA XMLTV
 ## Programme parity
 
 - reference programmes in candidate window: 1113
-- candidate programmes: 846
-- exact channel/start/stop/title matches: 808
-- candidate match rate: 95.51%
-- reference coverage rate: 72.60%
-- matching descriptions among exact programme matches: 592
-- description match rate: 73.27%
-- candidate-only programmes: 38
-- reference-only programmes: 305
+- candidate programmes: 872
+- exact channel/start/stop/title matches: 806
+- candidate match rate: 92.43%
+- reference coverage rate: 72.42%
+- matching descriptions among exact programme matches: 590
+- description match rate: 73.20%
+- candidate-only programmes: 66
+- reference-only programmes: 307
 
 ### Candidate-only examples
 
@@ -36,20 +36,20 @@ Candidate: self-acquired ABEMA XMLTV
 - abema-anime-3 | 2026-12-01T22:30:00+09:00 -> 2026-12-02T03:00:00+09:00 | 転生したら剣でしたII #1〜9 | x1
 - abema-anime-3 | 2026-12-02T22:30:00+09:00 -> 2026-12-03T03:00:00+09:00 | 転生ゴブリンだけど質問ある？ #1〜9 | x1
 - abema-news | 2026-12-01T12:00:00+09:00 -> 2026-12-01T13:00:00+09:00 | わたしとニュース がんと〝トンデモ民間療法〟 #モヤハレ | x1
+- abema-news | 2026-12-01T21:00:00+09:00 -> 2026-12-01T22:00:00+09:00 | #アベプラ ①"皇室定年制"を考える／資産1億円あれば十分？ | x1
 - news-plus | 2026-12-01T09:00:00+09:00 -> 2026-12-01T10:00:00+09:00 | 井林国交大臣閣議後会見/木原官房長官会見 | x1
 - news-plus | 2026-12-01T10:00:00+09:00 -> 2026-12-01T11:00:00+09:00 | 衆議院文部科学委員会/参議院内閣委員会 | x1
 - news-plus | 2026-12-01T11:00:00+09:00 -> 2026-12-01T12:00:00+09:00 | 参議院内閣委員会 | x1
 - news-plus | 2026-12-01T13:00:00+09:00 -> 2026-12-01T14:00:00+09:00 | 参議院内閣委員会 | x1
 - news-plus | 2026-12-01T14:00:00+09:00 -> 2026-12-01T15:00:00+09:00 | 参議院内閣委員会 | x1
 - news-plus | 2026-12-01T15:00:00+09:00 -> 2026-12-01T16:00:00+09:00 | 参議院内閣委員会 | x1
+- news-plus | 2026-12-01T16:00:00+09:00 -> 2026-12-01T17:00:00+09:00 | 参議院内閣委員会/木原官房長官会見 | x1
 - abema-special | 2026-12-02T02:07:00+09:00 -> 2026-12-02T04:06:00+09:00 | あの頃、君を追いかけた【~12/6無料！青春・恋愛映画が毎月入荷＆毎週無料】 | x1
-- abema-special | 2026-12-02T22:00:00+09:00 -> 2026-12-02T22:44:00+09:00 | ＃３：伊野尾フィリピン市長に懇願＆知念免許合宿で脱輪大王 | x1
-- abema-special | 2026-12-02T23:00:00+09:00 -> 2026-12-02T23:55:00+09:00 | さらばの合法オークション#4：セクシー女優と"男の夢"体験＆しんいち号泣…なぜ？ | x1
-- special-plus | 2026-12-02T02:00:00+09:00 -> 2026-12-02T04:00:00+09:00 | さらばの合法オークション #2~3 | x1
-- special-plus | 2026-12-02T23:00:00+09:00 -> 2026-12-02T23:53:00+09:00 | この最低な夫婦の終わり #5 | x1
-- special-plus-7 | 2026-11-30T19:30:00+09:00 -> 2026-12-01T02:00:00+09:00 | けものフレンズ 2 #1〜12【無料ビデオ1週間】 | x1
-- special-plus-7 | 2026-12-02T04:00:00+09:00 -> 2026-12-02T16:00:00+09:00 | 桃源暗鬼 #1〜24【無料ビデオ1週間】 | x1
-- isekai-anime-4 | 2026-11-30T19:30:00+09:00 -> 2026-12-01T02:00:00+09:00 | 人外教室の人間嫌い教師 #1〜13【無料ビデオ2週間】 | x1
+- abema-special | 2026-12-02T04:06:00+09:00 -> 2026-12-02T06:30:00+09:00 | PとJK【~12/6無料！青春・恋愛映画が毎月入荷＆毎週無料】 | x1
+- abema-special | 2026-12-02T06:30:00+09:00 -> 2026-12-02T07:00:00+09:00 | LE SSERAFIMパフォーマンス集 | x1
+- abema-special | 2026-12-02T07:00:00+09:00 -> 2026-12-02T08:00:00+09:00 | ＃２：伊野尾大物歌手に楽曲直談判＆知念１２時間人見知り克服 | x1
+- abema-special | 2026-12-02T08:00:00+09:00 -> 2026-12-02T11:32:00+09:00 | アイドルアイ 第4〜6話(字幕) 【韓流アワー】 | x1
+- abema-special | 2026-12-02T11:32:00+09:00 -> 2026-12-02T12:00:00+09:00 | LE SSERAFIMパフォーマンス集 | x1
 
 ### Reference-only examples
 

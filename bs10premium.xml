@@ -4,12 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261201161000 +0900" stop="20261201190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ワン・バトル・アフター・アナザー</title>
-  </programme>
-  <programme start="20261201190000 +0900" stop="20261201200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３４話</title>
-  </programme>
   <programme start="20261201200000 +0900" stop="20261201221000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]００７／死ぬのは奴らだ</title>
   </programme>

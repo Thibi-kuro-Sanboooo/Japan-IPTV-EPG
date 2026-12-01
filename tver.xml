@@ -71,11 +71,12 @@
   </programme>
   <programme start="20261201215400 +0900" stop="20261201231000 +0900" channel="tver_ex">
     <title lang="ja">報道ステーション</title>
-    <desc lang="ja">宮城２遺体“残る謎”…身元特定は？捜査の行方▽金正恩氏…中国訪問へ▽防衛費、増額…財源は▽１２月に２０℃超え続出へ▽ＭＬＢ続々入団会見…佐藤輝明＆平良海馬</desc>
+    <desc lang="ja">宮城２遺体“残る謎”…身元特定は？捜査の行方▽金正恩氏…中国訪問▽防衛費、増額…財源は▽１２月に２０℃超え続出▽ＭＬＢ続々入団会見…佐藤輝明＆平良海馬</desc>
   </programme>
   <programme start="20261202190000 +0900" stop="20261202215400 +0900" channel="tver_ex">
     <title lang="ja">朝メシまで。</title>
-    <desc lang="ja">ＪＲ全社が完全協力！絶景駅＆ＴＶ初公開も…貴重映像が続々▽東京－羽田を繋ぐ新路線！巨大トンネル工事に初密着▽新幹線がバラバラに!?大迫力㊙検査▽車両基地24時間密着</desc>
+    <desc lang="ja">ＪＲ全社と完全コラボ！
+鉄道を守る仕事人3時間SP</desc>
   </programme>
   <programme start="20261202215400 +0900" stop="20261202231000 +0900" channel="tver_ex">
     <title lang="ja">報道ステーション</title>
@@ -151,7 +152,7 @@
   </programme>
   <programme start="20261201220000 +0900" stop="20261201225800 +0900" channel="tver_tx">
     <title lang="ja">ＷＢＳ（ワールドビジネスサテライト）</title>
-    <desc lang="ja">ＷＢＳ</desc>
+    <desc lang="ja">ＷＢＳ【金正恩氏訪中で中朝会談▼報復解雇に刑事罰も…改正公益通報者保護法施行】</desc>
   </programme>
   <programme start="20261201225800 +0900" stop="20261201230600 +0900" channel="tver_tx">
     <title lang="ja">配信準備中</title>

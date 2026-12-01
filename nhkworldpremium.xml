@@ -8,14 +8,11 @@
     <display-name lang="ja">NHK-WORLD-PREMIUM</display-name>
     <icon src="https://nhkworldpremium.com/img/provider/logo.png" />
   </channel>
-  <programme start="20261130234500 +0900" stop="20261201002900 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261130235000 +0900" stop="20261201003400 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">国際報道2026</title>
   </programme>
-  <programme start="20261201002900 +0900" stop="20261201003000 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201003400 +0900" stop="20261201003500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261201003000 +0900" stop="20261201003500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">きょうの料理ビギナーズ</title>
   </programme>
   <programme start="20261201003500 +0900" stop="20261201004000 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">きょうの料理ビギナーズ</title>
@@ -23,23 +20,26 @@
   <programme start="20261201004000 +0900" stop="20261201004500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">きょうの料理ビギナーズ</title>
   </programme>
-  <programme start="20261201004500 +0900" stop="20261201011500 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201004500 +0900" stop="20261201005000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">きょうの料理ビギナーズ</title>
+  </programme>
+  <programme start="20261201005000 +0900" stop="20261201012000 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">すくすく子育て</title>
     <desc lang="ja">お風呂の悩み</desc>
   </programme>
-  <programme start="20261201011500 +0900" stop="20261201014000 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201012000 +0900" stop="20261201014500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">グレーテルのかまど</title>
     <desc lang="ja">選　スウェーデンのクリスマス・シナモンロール</desc>
   </programme>
-  <programme start="20261201014000 +0900" stop="20261201021000 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201014500 +0900" stop="20261201021500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">日本の話芸</title>
     <desc lang="ja">立川志らく　落語「笠碁」</desc>
   </programme>
-  <programme start="20261201021000 +0900" stop="20261201023000 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201021500 +0900" stop="20261201023500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">しあわせ気分のフランス語</title>
     <desc lang="ja">（8）今月のおさらい</desc>
   </programme>
-  <programme start="20261201023000 +0900" stop="20261201024500 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261201023500 +0900" stop="20261201024500 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">会話が続く！リアル旅英語</title>
   </programme>
   <programme start="20261201024500 +0900" stop="20261201030000 +0900" channel="NHKワールド-PREMIUM_jp">
@@ -469,14 +469,11 @@
   <programme start="20261202234500 +0900" stop="20261203002900 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">国際報道2026</title>
   </programme>
-  <programme start="20261130234500 +0900" stop="20261201002900 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261130235000 +0900" stop="20261201003400 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">International News Report 2026</title>
   </programme>
-  <programme start="20261201002900 +0900" stop="20261201003000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201003400 +0900" stop="20261201003500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">World Weather</title>
-  </programme>
-  <programme start="20261201003000 +0900" stop="20261201003500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Cooking for Beginners</title>
   </programme>
   <programme start="20261201003500 +0900" stop="20261201004000 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Cooking for Beginners</title>
@@ -484,19 +481,22 @@
   <programme start="20261201004000 +0900" stop="20261201004500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Cooking for Beginners</title>
   </programme>
-  <programme start="20261201004500 +0900" stop="20261201011500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201004500 +0900" stop="20261201005000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Cooking for Beginners</title>
+  </programme>
+  <programme start="20261201005000 +0900" stop="20261201012000 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Child-Rearing Hints &amp; Tips</title>
   </programme>
-  <programme start="20261201011500 +0900" stop="20261201014000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201012000 +0900" stop="20261201014500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Gretel's Magical Oven</title>
   </programme>
-  <programme start="20261201014000 +0900" stop="20261201021000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201014500 +0900" stop="20261201021500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Japanese Narrative Art</title>
   </programme>
-  <programme start="20261201021000 +0900" stop="20261201023000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201021500 +0900" stop="20261201023500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">French in a Happy Mood</title>
   </programme>
-  <programme start="20261201023000 +0900" stop="20261201024500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261201023500 +0900" stop="20261201024500 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Real-Life Travel English</title>
   </programme>
   <programme start="20261201024500 +0900" stop="20261201030000 +0900" channel="NHK-WORLD-PREMIUM_jp">
