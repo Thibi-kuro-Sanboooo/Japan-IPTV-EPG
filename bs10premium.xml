@@ -4,49 +4,76 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261201200000 +0900" stop="20261201221000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／死ぬのは奴らだ</title>
+  <programme start="20261203060000 +0900" stop="20261203083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]おくりびと</title>
   </programme>
-  <programme start="20261201221000 +0900" stop="20261201234000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">織田哲郎『幻奏夜Ⅹ』【BS10プレミアム独占ライブ ビルボードライブ コレクション】</title>
+  <programme start="20261203083000 +0900" stop="20261203093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃12[吹]【あさドラマ】</title>
   </programme>
-  <programme start="20261201234000 +0900" stop="20261202025000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]リップヴァンウィンクルの花嫁</title>
+  <programme start="20261203093000 +0900" stop="20261203120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン III 電子の要塞</title>
   </programme>
-  <programme start="20261202025000 +0900" stop="20261202034000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２ ＃１</title>
+  <programme start="20261203120000 +0900" stop="20261203134500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">小林明子 ４０ｔｈ Ａｎｎｉｖｅｒｓａｒｙ Ｌｉｖｅ【BS10プレミアム独占ライブ】</title>
   </programme>
-  <programme start="20261202034000 +0900" stop="20261202043000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２ ＃２</title>
+  <programme start="20261203134500 +0900" stop="20261203164000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]新幹線大爆破（１９７５）</title>
   </programme>
-  <programme start="20261202043000 +0900" stop="20261202061500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">松崎しげる コンサート２０２５ ｉｎ 新歌舞伎座【BS10プレミアム独占ライブ】</title>
+  <programme start="20261203164000 +0900" stop="20261203190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]コンスタンティン（２００５）[吹]</title>
   </programme>
-  <programme start="20261202061500 +0900" stop="20261202083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]それから（１９８５）</title>
+  <programme start="20261203190000 +0900" stop="20261203200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３６話</title>
   </programme>
-  <programme start="20261202083000 +0900" stop="20261202093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃11[吹]【あさドラマ】</title>
+  <programme start="20261203200000 +0900" stop="20261203221000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／私を愛したスパイ</title>
   </programme>
-  <programme start="20261202093000 +0900" stop="20261202120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スーパーマン II 冒険編</title>
+  <programme start="20261203221000 +0900" stop="20261204000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]エアロスミス ロックス・ドニントン 2014</title>
   </programme>
-  <programme start="20261202120000 +0900" stop="20261202140000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ザ・ゴールデンステージ第７弾 市川由紀乃・三山ひろし【BS10プレミアム独占ライブ】</title>
+  <programme start="20261204000000 +0900" stop="20261204020000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]グレムリン２ －新・種・誕・生－</title>
   </programme>
-  <programme start="20261202140000 +0900" stop="20261202160000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ザ・ヤクザ【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
+  <programme start="20261204020000 +0900" stop="20261204033000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">Ｔｏｋｏ Ｆｕｒｕｕｃｈｉ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ Ｔｏｕｒ ２０２６</title>
   </programme>
-  <programme start="20261202160000 +0900" stop="20261202190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ミッション：インポッシブル／ファイナル・レコニング</title>
+  <programme start="20261204033000 +0900" stop="20261204060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ナチュラル[吹]</title>
   </programme>
-  <programme start="20261202190000 +0900" stop="20261202200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３５話</title>
+  <programme start="20261204034000 +0900" stop="20261204060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][字]プリティ・リーグ[吹]</title>
   </programme>
-  <programme start="20261202200000 +0900" stop="20261202221500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／黄金銃を持つ男</title>
+  <programme start="20261204060000 +0900" stop="20261204083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]舟を編む</title>
   </programme>
-  <programme start="20261202221500 +0900" stop="20261203000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★Ｃａｎｔａ Ｂｒａｓｉｌ！ ～宮沢和史、ブラジルを歌う！～</title>
+  <programme start="20261204083000 +0900" stop="20261204093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃13[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261204093000 +0900" stop="20261204103000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃４[吹]【プレミアムドラマ】</title>
+  </programme>
+  <programme start="20261204103000 +0900" stop="20261204121000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]スーパーマン４／最強の敵</title>
+  </programme>
+  <programme start="20261204121000 +0900" stop="20261204134500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">未唯ｍｉｅ Ｓｉｎｇｓ 新春“Ｐｉｎｋ Ｌａｄｙ Ｎｉｇｈｔ”</title>
+  </programme>
+  <programme start="20261204134500 +0900" stop="20261204154500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]鉄道員（ぽっぽや）【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
+  </programme>
+  <programme start="20261204154500 +0900" stop="20261204180000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ナイトフラワー</title>
+  </programme>
+  <programme start="20261204180000 +0900" stop="20261204200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]モータルコンバット／ネクストラウンド</title>
+  </programme>
+  <programme start="20261204200000 +0900" stop="20261204210000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１４</title>
+  </programme>
+  <programme start="20261204210000 +0900" stop="20261204223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">由紀さおり ビルボードライブ「Once Upon a Melody」</title>
+  </programme>
+  <programme start="20261204223000 +0900" stop="20261205000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ＧＯ ＧＯ ＥＰＯ ２０２６ ～Ｂｉｒｔｈｄａｙ～</title>
   </programme>
 </tv>
