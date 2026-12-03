@@ -4,45 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261203060000 +0900" stop="20261203083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]おくりびと</title>
-  </programme>
-  <programme start="20261203083000 +0900" stop="20261203093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃12[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261203093000 +0900" stop="20261203120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スーパーマン III 電子の要塞</title>
-  </programme>
-  <programme start="20261203120000 +0900" stop="20261203134500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">小林明子 ４０ｔｈ Ａｎｎｉｖｅｒｓａｒｙ Ｌｉｖｅ【BS10プレミアム独占ライブ】</title>
-  </programme>
-  <programme start="20261203134500 +0900" stop="20261203164000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]新幹線大爆破（１９７５）</title>
-  </programme>
-  <programme start="20261203164000 +0900" stop="20261203190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]コンスタンティン（２００５）[吹]</title>
-  </programme>
-  <programme start="20261203190000 +0900" stop="20261203200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３６話</title>
-  </programme>
-  <programme start="20261203200000 +0900" stop="20261203221000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／私を愛したスパイ</title>
-  </programme>
-  <programme start="20261203221000 +0900" stop="20261204000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]エアロスミス ロックス・ドニントン 2014</title>
-  </programme>
-  <programme start="20261204000000 +0900" stop="20261204020000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]グレムリン２ －新・種・誕・生－</title>
-  </programme>
-  <programme start="20261204020000 +0900" stop="20261204033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">Ｔｏｋｏ Ｆｕｒｕｕｃｈｉ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ Ｔｏｕｒ ２０２６</title>
-  </programme>
-  <programme start="20261204033000 +0900" stop="20261204060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ナチュラル[吹]</title>
-  </programme>
-  <programme start="20261204034000 +0900" stop="20261204060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][字]プリティ・リーグ[吹]</title>
-  </programme>
   <programme start="20261204060000 +0900" stop="20261204083000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]舟を編む</title>
   </programme>
@@ -75,5 +36,41 @@
   </programme>
   <programme start="20261204223000 +0900" stop="20261205000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">ＧＯ ＧＯ ＥＰＯ ２０２６ ～Ｂｉｒｔｈｄａｙ～</title>
+  </programme>
+  <programme start="20261205000000 +0900" stop="20261205010000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２ ＃５【プレミアムドラマ】</title>
+  </programme>
+  <programme start="20261205010000 +0900" stop="20261205033000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]復讐するは我にあり</title>
+  </programme>
+  <programme start="20261205033000 +0900" stop="20261205060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]アイアンマン[吹]</title>
+  </programme>
+  <programme start="20261205060000 +0900" stop="20261205080000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ザ・ヤクザ【モーニングシアター】</title>
+  </programme>
+  <programme start="20261205080000 +0900" stop="20261205085000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３３話</title>
+  </programme>
+  <programme start="20261205085000 +0900" stop="20261205100000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３４話</title>
+  </programme>
+  <programme start="20261205100000 +0900" stop="20261205123000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]スパイダーマン：ホームカミング[吹]</title>
+  </programme>
+  <programme start="20261205123000 +0900" stop="20261205145000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]スパイダーマン：ファー・フロム・ホーム[吹]</title>
+  </programme>
+  <programme start="20261205145000 +0900" stop="20261205173000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]スパイダーマン：ノー・ウェイ・ホーム[吹]</title>
+  </programme>
+  <programme start="20261205173000 +0900" stop="20261205200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ジュディ・オング 歌手生活60周年記念コンサート２０２６</title>
+  </programme>
+  <programme start="20261205200000 +0900" stop="20261205220000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]まだまだあぶない刑事</title>
+  </programme>
+  <programme start="20261205220000 +0900" stop="20261206000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">絢香『にじいろTour 3-STAR RAW』</title>
   </programme>
 </tv>
