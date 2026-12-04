@@ -4,30 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261204060000 +0900" stop="20261204083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]舟を編む</title>
-  </programme>
-  <programme start="20261204083000 +0900" stop="20261204093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃13[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261204093000 +0900" stop="20261204103000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃４[吹]【プレミアムドラマ】</title>
-  </programme>
-  <programme start="20261204103000 +0900" stop="20261204121000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]スーパーマン４／最強の敵</title>
-  </programme>
-  <programme start="20261204121000 +0900" stop="20261204134500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">未唯ｍｉｅ Ｓｉｎｇｓ 新春“Ｐｉｎｋ Ｌａｄｙ Ｎｉｇｈｔ”</title>
-  </programme>
-  <programme start="20261204134500 +0900" stop="20261204154500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]鉄道員（ぽっぽや）【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
-  </programme>
-  <programme start="20261204154500 +0900" stop="20261204180000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ナイトフラワー</title>
-  </programme>
-  <programme start="20261204180000 +0900" stop="20261204200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]モータルコンバット／ネクストラウンド</title>
-  </programme>
   <programme start="20261204200000 +0900" stop="20261204210000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１４</title>
   </programme>

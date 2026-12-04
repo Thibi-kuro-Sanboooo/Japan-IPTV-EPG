@@ -4,19 +4,19 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 1
-- candidate programmes: 1968
-- reference programmes in candidate window: 1931
-- exact channel/start/stop/title matches: 1846
-- candidate match rate: 93.80%
-- reference coverage rate: 95.60%
+- candidate programmes: 2191
+- reference programmes in candidate window: 2032
+- exact channel/start/stop/title matches: 1905
+- candidate match rate: 86.95%
+- reference coverage rate: 93.75%
 - matching descriptions among exact matches: 309
-- description match rate: 16.74%
+- description match rate: 16.22%
 
 ## Per-channel parity
 
 | Channel | Candidate | Reference | Exact | Candidate match | Reference coverage |
 |---|---:|---:|---:|---:|---:|
-| FastTV_17live | 102 | 4 | 1 | 0.98% | 25.00% |
+| FastTV_17live | 325 | 105 | 60 | 18.46% | 57.14% |
 | FastTV_samri | 68 | 72 | 68 | 100.00% | 94.44% |
 | FastTV_camng | 97 | 101 | 97 | 100.00% | 96.04% |
 | FastTV_bgolf | 138 | 143 | 138 | 100.00% | 96.50% |
