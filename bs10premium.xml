@@ -4,33 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261204200000 +0900" stop="20261204210000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１４</title>
-  </programme>
-  <programme start="20261204210000 +0900" stop="20261204223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">由紀さおり ビルボードライブ「Once Upon a Melody」</title>
-  </programme>
-  <programme start="20261204223000 +0900" stop="20261205000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ＧＯ ＧＯ ＥＰＯ ２０２６ ～Ｂｉｒｔｈｄａｙ～</title>
-  </programme>
-  <programme start="20261205000000 +0900" stop="20261205010000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２ ＃５【プレミアムドラマ】</title>
-  </programme>
-  <programme start="20261205010000 +0900" stop="20261205033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]復讐するは我にあり</title>
-  </programme>
-  <programme start="20261205033000 +0900" stop="20261205060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]アイアンマン[吹]</title>
-  </programme>
-  <programme start="20261205060000 +0900" stop="20261205080000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ザ・ヤクザ【モーニングシアター】</title>
-  </programme>
-  <programme start="20261205080000 +0900" stop="20261205085000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３３話</title>
-  </programme>
-  <programme start="20261205085000 +0900" stop="20261205100000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３４話</title>
-  </programme>
   <programme start="20261205100000 +0900" stop="20261205123000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS][字]スパイダーマン：ホームカミング[吹]</title>
   </programme>
@@ -48,5 +21,50 @@
   </programme>
   <programme start="20261205220000 +0900" stop="20261206000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">絢香『にじいろTour 3-STAR RAW』</title>
+  </programme>
+  <programme start="20261206000000 +0900" stop="20261206021000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ＧＯ【報知映画賞受賞作特集～編成部が本気で選んだ傑作選～PART3】</title>
+  </programme>
+  <programme start="20261206021000 +0900" stop="20261206035000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ゼイ・ウィル・キル・ユー</title>
+  </programme>
+  <programme start="20261206035000 +0900" stop="20261206060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">マドンナ：Ｓｔｉｃｋｙ ａｎｄ Ｓｗｅｅｔ Ｔｏｕｒ】</title>
+  </programme>
+  <programme start="20261206060000 +0900" stop="20261206080000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">石川ひとみ 「まちぶせ」発売４５周年記念コンサート～Ｆｏｒｅｖｅｒ～</title>
+  </programme>
+  <programme start="20261206080000 +0900" stop="20261206085000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３５話</title>
+  </programme>
+  <programme start="20261206085000 +0900" stop="20261206094000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３６話</title>
+  </programme>
+  <programme start="20261206094000 +0900" stop="20261206110000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">河村隆一 Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ２０２６</title>
+  </programme>
+  <programme start="20261206110000 +0900" stop="20261206130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ＭＥＧ ザ・モンスター</title>
+  </programme>
+  <programme start="20261206130000 +0900" stop="20261206143000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ザ・ワン【3ヵ月連続！最強の男：ジェイソン・ステイサム特集】</title>
+  </programme>
+  <programme start="20261206143000 +0900" stop="20261206160000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]関白宣言</title>
+  </programme>
+  <programme start="20261206160000 +0900" stop="20261206190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">さだまさし カウントダウン ソロプレミアム in 国技館</title>
+  </programme>
+  <programme start="20261206190000 +0900" stop="20261206200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★Billboard Live THE BEST vol.2</title>
+  </programme>
+  <programme start="20261206200000 +0900" stop="20261206220000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]さらば あぶない刑事</title>
+  </programme>
+  <programme start="20261206220000 +0900" stop="20261206230000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中森明菜 ビター＆スウィート（１９８５サマー・ツアー）</title>
+  </programme>
+  <programme start="20261206230000 +0900" stop="20261207013000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女</title>
   </programme>
 </tv>
