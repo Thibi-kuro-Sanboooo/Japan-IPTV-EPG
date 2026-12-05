@@ -4,39 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261205100000 +0900" stop="20261205123000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]スパイダーマン：ホームカミング[吹]</title>
-  </programme>
-  <programme start="20261205123000 +0900" stop="20261205145000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]スパイダーマン：ファー・フロム・ホーム[吹]</title>
-  </programme>
-  <programme start="20261205145000 +0900" stop="20261205173000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]スパイダーマン：ノー・ウェイ・ホーム[吹]</title>
-  </programme>
-  <programme start="20261205173000 +0900" stop="20261205200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ジュディ・オング 歌手生活60周年記念コンサート２０２６</title>
-  </programme>
-  <programme start="20261205200000 +0900" stop="20261205220000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]まだまだあぶない刑事</title>
-  </programme>
-  <programme start="20261205220000 +0900" stop="20261206000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">絢香『にじいろTour 3-STAR RAW』</title>
-  </programme>
-  <programme start="20261206000000 +0900" stop="20261206021000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ＧＯ【報知映画賞受賞作特集～編成部が本気で選んだ傑作選～PART3】</title>
-  </programme>
-  <programme start="20261206021000 +0900" stop="20261206035000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ゼイ・ウィル・キル・ユー</title>
-  </programme>
-  <programme start="20261206035000 +0900" stop="20261206060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">マドンナ：Ｓｔｉｃｋｙ ａｎｄ Ｓｗｅｅｔ Ｔｏｕｒ】</title>
-  </programme>
-  <programme start="20261206060000 +0900" stop="20261206080000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">石川ひとみ 「まちぶせ」発売４５周年記念コンサート～Ｆｏｒｅｖｅｒ～</title>
-  </programme>
-  <programme start="20261206080000 +0900" stop="20261206085000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３５話</title>
-  </programme>
   <programme start="20261206085000 +0900" stop="20261206094000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">あぶない刑事 第３６話</title>
   </programme>
@@ -66,5 +33,41 @@
   </programme>
   <programme start="20261206230000 +0900" stop="20261207013000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女</title>
+  </programme>
+  <programme start="20261207013000 +0900" stop="20261207033000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スキマスイッチTOUR 2016“POPMAN'S CARNIVAL”【厳選プレミアムライブ－邦楽－】</title>
+  </programme>
+  <programme start="20261207033000 +0900" stop="20261207063000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]トロイ</title>
+  </programme>
+  <programme start="20261207063000 +0900" stop="20261207083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]翔べイカロスの翼</title>
+  </programme>
+  <programme start="20261207083000 +0900" stop="20261207093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃14[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261207093000 +0900" stop="20261207120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ[吹]</title>
+  </programme>
+  <programme start="20261207120000 +0900" stop="20261207134500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★斉藤由貴Ｘｍａｓｌｉｖｅ ２０２５～４０ｔｈ Ａｎｎｉｖ…</title>
+  </programme>
+  <programme start="20261207134500 +0900" stop="20261207161500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]マディソン郡の橋[吹]</title>
+  </programme>
+  <programme start="20261207161500 +0900" stop="20261207190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]インセプション[吹]</title>
+  </programme>
+  <programme start="20261207190000 +0900" stop="20261207200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３７話</title>
+  </programme>
+  <programme start="20261207200000 +0900" stop="20261207221500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ムーンレイカー</title>
+  </programme>
+  <programme start="20261207221500 +0900" stop="20261207232000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ＯＶＥＲ ＤＲＩＶＥ １９８３ ＡＬＦＥＥ ８－２４ ＢＵＤＯＫＡＮ</title>
+  </programme>
+  <programme start="20261207232000 +0900" stop="20261208014000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]それから（１９８５）</title>
   </programme>
 </tv>

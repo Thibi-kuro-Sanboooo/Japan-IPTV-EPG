@@ -4,20 +4,20 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 0
-- candidate programmes: 252
-- reference programmes in candidate window: 275
-- exact channel/start/stop/title matches: 193
-- candidate match rate: 76.59%
-- reference coverage rate: 70.18%
+- candidate programmes: 264
+- reference programmes in candidate window: 283
+- exact channel/start/stop/title matches: 224
+- candidate match rate: 84.85%
+- reference coverage rate: 79.15%
 
 ## Per-channel parity
 
 | Channel | Candidate | Reference | Exact | Candidate match | Reference coverage |
 |---|---:|---:|---:|---:|---:|
-| Pigoo_jp | 18 | 20 | 17 | 94.44% | 85.00% |
-| 鉄道チャンネル_jp | 70 | 76 | 46 | 65.71% | 60.53% |
-| ミュージック・ジャパンTV_jp | 47 | 51 | 30 | 63.83% | 58.82% |
-| V-パラダイス_jp | 31 | 34 | 26 | 83.87% | 76.47% |
-| ヌーヴェルパラダイス_jp | 43 | 47 | 42 | 97.67% | 89.36% |
-| MUSIC-ON!-TV(エムオン!)_jp | 14 | 15 | 13 | 92.86% | 86.67% |
-| スカチャン-1_jp | 29 | 32 | 19 | 65.52% | 59.38% |
+| Pigoo_jp | 18 | 20 | 16 | 88.89% | 80.00% |
+| 鉄道チャンネル_jp | 75 | 79 | 52 | 69.33% | 65.82% |
+| ミュージック・ジャパンTV_jp | 36 | 40 | 28 | 77.78% | 70.00% |
+| V-パラダイス_jp | 36 | 37 | 35 | 97.22% | 94.59% |
+| ヌーヴェルパラダイス_jp | 47 | 51 | 45 | 95.74% | 88.24% |
+| MUSIC-ON!-TV(エムオン!)_jp | 21 | 24 | 20 | 95.24% | 83.33% |
+| スカチャン-1_jp | 31 | 32 | 28 | 90.32% | 87.50% |
