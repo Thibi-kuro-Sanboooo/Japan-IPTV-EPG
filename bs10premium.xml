@@ -4,48 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261206085000 +0900" stop="20261206094000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３６話</title>
-  </programme>
-  <programme start="20261206094000 +0900" stop="20261206110000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">河村隆一 Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ２０２６</title>
-  </programme>
-  <programme start="20261206110000 +0900" stop="20261206130000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ＭＥＧ ザ・モンスター</title>
-  </programme>
-  <programme start="20261206130000 +0900" stop="20261206143000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ザ・ワン【3ヵ月連続！最強の男：ジェイソン・ステイサム特集】</title>
-  </programme>
-  <programme start="20261206143000 +0900" stop="20261206160000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]関白宣言</title>
-  </programme>
-  <programme start="20261206160000 +0900" stop="20261206190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">さだまさし カウントダウン ソロプレミアム in 国技館</title>
-  </programme>
-  <programme start="20261206190000 +0900" stop="20261206200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★Billboard Live THE BEST vol.2</title>
-  </programme>
-  <programme start="20261206200000 +0900" stop="20261206220000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]さらば あぶない刑事</title>
-  </programme>
-  <programme start="20261206220000 +0900" stop="20261206230000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">中森明菜 ビター＆スウィート（１９８５サマー・ツアー）</title>
-  </programme>
-  <programme start="20261206230000 +0900" stop="20261207013000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女</title>
-  </programme>
-  <programme start="20261207013000 +0900" stop="20261207033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スキマスイッチTOUR 2016“POPMAN'S CARNIVAL”【厳選プレミアムライブ－邦楽－】</title>
-  </programme>
-  <programme start="20261207033000 +0900" stop="20261207063000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]トロイ</title>
-  </programme>
-  <programme start="20261207063000 +0900" stop="20261207083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]翔べイカロスの翼</title>
-  </programme>
-  <programme start="20261207083000 +0900" stop="20261207093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃14[吹]【あさドラマ】</title>
-  </programme>
   <programme start="20261207093000 +0900" stop="20261207120000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ[吹]</title>
   </programme>
@@ -69,5 +27,44 @@
   </programme>
   <programme start="20261207232000 +0900" stop="20261208014000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]それから（１９８５）</title>
+  </programme>
+  <programme start="20261208014000 +0900" stop="20261208032000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]残された者 －北の極地－</title>
+  </programme>
+  <programme start="20261208032000 +0900" stop="20261208045000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">Ｃｈａｇｅ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ６７ ｔｏ ６８</title>
+  </programme>
+  <programme start="20261208045000 +0900" stop="20261208064500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]ダンケルク（２０１７）[吹]</title>
+  </programme>
+  <programme start="20261208064500 +0900" stop="20261208083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][字]御法度</title>
+  </programme>
+  <programme start="20261208083000 +0900" stop="20261208093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃15[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261208093000 +0900" stop="20261208120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ２[吹]</title>
+  </programme>
+  <programme start="20261208120000 +0900" stop="20261208140000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ザ・ゴールデンステージ第12弾 熱唱！新世代ファイブスタースペシャル</title>
+  </programme>
+  <programme start="20261208140000 +0900" stop="20261208162000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]トゥルー・クライム（１９９９）[吹]</title>
+  </programme>
+  <programme start="20261208162000 +0900" stop="20261208190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]２００１年宇宙の旅</title>
+  </programme>
+  <programme start="20261208190000 +0900" stop="20261208200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３８話</title>
+  </programme>
+  <programme start="20261208200000 +0900" stop="20261208221500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ユア・アイズ・オンリー</title>
+  </programme>
+  <programme start="20261208221500 +0900" stop="20261208231500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">THE ALFEE『FLYING AWAY IN YOKOHAMA STADIUM 1984.8.3. FRI』</title>
+  </programme>
+  <programme start="20261208231500 +0900" stop="20261209015000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ＴＥＮＥＴ テネット</title>
   </programme>
 </tv>
