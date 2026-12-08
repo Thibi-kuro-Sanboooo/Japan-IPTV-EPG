@@ -4,48 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261207093000 +0900" stop="20261207120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ[吹]</title>
-  </programme>
-  <programme start="20261207120000 +0900" stop="20261207134500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★斉藤由貴Ｘｍａｓｌｉｖｅ ２０２５～４０ｔｈ Ａｎｎｉｖ…</title>
-  </programme>
-  <programme start="20261207134500 +0900" stop="20261207161500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]マディソン郡の橋[吹]</title>
-  </programme>
-  <programme start="20261207161500 +0900" stop="20261207190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]インセプション[吹]</title>
-  </programme>
-  <programme start="20261207190000 +0900" stop="20261207200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３７話</title>
-  </programme>
-  <programme start="20261207200000 +0900" stop="20261207221500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ムーンレイカー</title>
-  </programme>
-  <programme start="20261207221500 +0900" stop="20261207232000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ＯＶＥＲ ＤＲＩＶＥ １９８３ ＡＬＦＥＥ ８－２４ ＢＵＤＯＫＡＮ</title>
-  </programme>
-  <programme start="20261207232000 +0900" stop="20261208014000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]それから（１９８５）</title>
-  </programme>
-  <programme start="20261208014000 +0900" stop="20261208032000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]残された者 －北の極地－</title>
-  </programme>
-  <programme start="20261208032000 +0900" stop="20261208045000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">Ｃｈａｇｅ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ６７ ｔｏ ６８</title>
-  </programme>
-  <programme start="20261208045000 +0900" stop="20261208064500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]ダンケルク（２０１７）[吹]</title>
-  </programme>
-  <programme start="20261208064500 +0900" stop="20261208083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][字]御法度</title>
-  </programme>
-  <programme start="20261208083000 +0900" stop="20261208093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃15[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261208093000 +0900" stop="20261208120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ２[吹]</title>
-  </programme>
   <programme start="20261208120000 +0900" stop="20261208140000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">ザ・ゴールデンステージ第12弾 熱唱！新世代ファイブスタースペシャル</title>
   </programme>
@@ -66,5 +24,38 @@
   </programme>
   <programme start="20261208231500 +0900" stop="20261209015000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]ＴＥＮＥＴ テネット</title>
+  </programme>
+  <programme start="20261209015000 +0900" stop="20261209035000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]失楽園</title>
+  </programme>
+  <programme start="20261209035000 +0900" stop="20261209062000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]レディ・プレイヤー１</title>
+  </programme>
+  <programme start="20261209062000 +0900" stop="20261209083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][字]ユー・ガット・メール[吹]</title>
+  </programme>
+  <programme start="20261209083000 +0900" stop="20261209093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃16[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261209093000 +0900" stop="20261209120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]復讐するは我にあり</title>
+  </programme>
+  <programme start="20261209120000 +0900" stop="20261209140000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">加藤登紀子ほろ酔いコンサート２０２５～６０周年感謝祭～</title>
+  </programme>
+  <programme start="20261209140000 +0900" stop="20261209162000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]インビクタス／負けざる者たち[吹]</title>
+  </programme>
+  <programme start="20261209162000 +0900" stop="20261209190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン リターンズ[吹]</title>
+  </programme>
+  <programme start="20261209190000 +0900" stop="20261209200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３９話</title>
+  </programme>
+  <programme start="20261209200000 +0900" stop="20261209223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／オクトパシー</title>
+  </programme>
+  <programme start="20261209223000 +0900" stop="20261210000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">麻倉未稀 45th Anniversary Live「My Soul」</title>
   </programme>
 </tv>
