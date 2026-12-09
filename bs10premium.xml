@@ -4,36 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261209093000 +0900" stop="20261209120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]復讐するは我にあり</title>
-  </programme>
-  <programme start="20261209120000 +0900" stop="20261209140000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">加藤登紀子ほろ酔いコンサート２０２５～６０周年感謝祭～</title>
-  </programme>
-  <programme start="20261209140000 +0900" stop="20261209162000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]インビクタス／負けざる者たち[吹]</title>
-  </programme>
-  <programme start="20261209162000 +0900" stop="20261209190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スーパーマン リターンズ[吹]</title>
-  </programme>
-  <programme start="20261209190000 +0900" stop="20261209200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３９話</title>
-  </programme>
-  <programme start="20261209200000 +0900" stop="20261209223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／オクトパシー</title>
-  </programme>
-  <programme start="20261209223000 +0900" stop="20261210000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">麻倉未稀 45th Anniversary Live「My Soul」</title>
-  </programme>
-  <programme start="20261210000000 +0900" stop="20261210021500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]バッテリー</title>
-  </programme>
-  <programme start="20261210021500 +0900" stop="20261210040000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">佐藤竹善 Ｙｏｕｒ Ｃｈｒｉｓｔｍａｓ Ｎｉｇｈｔ ２０２５</title>
-  </programme>
-  <programme start="20261210040000 +0900" stop="20261210061500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]目撃[吹]</title>
-  </programme>
   <programme start="20261210061500 +0900" stop="20261210083000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]ルーキー[吹]</title>
   </programme>
@@ -63,5 +33,59 @@
   </programme>
   <programme start="20261210223000 +0900" stop="20261211001500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">アース・ウィンド＆ファイアー ライブ・イン・ジャパン</title>
+  </programme>
+  <programme start="20261211001500 +0900" stop="20261211024000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ホワイトアウト</title>
+  </programme>
+  <programme start="20261211024000 +0900" stop="20261211035500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">吉田兄弟－ＴＨＥ ＹＯＳＨＩＤＡ ＢＲＯＴＨＥＲＳ－</title>
+  </programme>
+  <programme start="20261211035500 +0900" stop="20261211040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]放送設備定期点検のため放送を休止致します</title>
+  </programme>
+  <programme start="20261211040000 +0900" stop="20261211050000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]放送休止</title>
+  </programme>
+  <programme start="20261211050000 +0900" stop="20261211050500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]オープニング</title>
+  </programme>
+  <programme start="20261211050500 +0900" stop="20261211065000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]アバンチュール・イン・リオ</title>
+  </programme>
+  <programme start="20261211065000 +0900" stop="20261211083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ブリーダー（１９９９）</title>
+  </programme>
+  <programme start="20261211083000 +0900" stop="20261211093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃18[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261211093000 +0900" stop="20261211103000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃５[吹]【プレミアムドラマ】</title>
+  </programme>
+  <programme start="20261211103000 +0900" stop="20261211122000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">福田こうへいコンサート2022 in 新歌舞伎座</title>
+  </programme>
+  <programme start="20261211122000 +0900" stop="20261211133000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">駒田早代 ワンマンｌｉｖｅ【厳選プレミアムライブ－邦楽－】</title>
+  </programme>
+  <programme start="20261211133000 +0900" stop="20261211154000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]６４－ロクヨン－後編</title>
+  </programme>
+  <programme start="20261211154000 +0900" stop="20261211180000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン（２０２５）[吹]</title>
+  </programme>
+  <programme start="20261211180000 +0900" stop="20261211200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]幸福の黄色いハンカチ デジタルリマスター版</title>
+  </programme>
+  <programme start="20261211200000 +0900" stop="20261211210000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１５</title>
+  </programme>
+  <programme start="20261211210000 +0900" stop="20261211220000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★Billboard Live THE BEST vol.2</title>
+  </programme>
+  <programme start="20261211220000 +0900" stop="20261211233000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">庄野真代 50th Anniversary Special Live ～DOMESTIC MAYO LINE 2026</title>
+  </programme>
+  <programme start="20261211233000 +0900" stop="20261212003000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃６［最終話］【プレミアムドラマ】</title>
   </programme>
 </tv>
