@@ -2,17 +2,17 @@
 
 - reference channels: 248
 - candidate channels: 244
-- missing channel IDs: 16
-- extra channel IDs: 12
+- missing channel IDs: 19
+- extra channel IDs: 15
 - metadata mismatches: 2
-- candidate programmes: 12361
-- reference programmes in candidate window: 18277
-- exact channel/start/stop/title matches: 11298
-- exact channel/start/stop matches: 11567
-- candidate exact-title match rate: 91.40%
-- candidate timing match rate: 93.58%
-- reference exact-title coverage: 61.82%
-- reference timing coverage: 63.29%
+- candidate programmes: 12263
+- reference programmes in candidate window: 19573
+- exact channel/start/stop/title matches: 11428
+- exact channel/start/stop matches: 11675
+- candidate exact-title match rate: 93.19%
+- candidate timing match rate: 95.21%
+- reference exact-title coverage: 58.39%
+- reference timing coverage: 59.65%
 
 ## Missing IDs
 - NHK山形・総合_jp
@@ -28,8 +28,11 @@
 - rch_132
 - rch_133
 - rch_134
+- rch_135
 - rch_136
 - rch_137
+- rch_138
+- rch_139
 - 千葉テレビ_jp
 
 ## Extra IDs
@@ -37,6 +40,8 @@
 - disney
 - eyeshield
 - rch_100
+- rch_30
+- rch_34
 - rch_35
 - rch_37
 - rch_43
@@ -44,6 +49,7 @@
 - rch_49
 - rch_51
 - rch_65
+- rch_74
 - rch_86
 
 ## Metadata mismatches

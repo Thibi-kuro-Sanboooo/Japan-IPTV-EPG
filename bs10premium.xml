@@ -4,39 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261208120000 +0900" stop="20261208140000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ザ・ゴールデンステージ第12弾 熱唱！新世代ファイブスタースペシャル</title>
-  </programme>
-  <programme start="20261208140000 +0900" stop="20261208162000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]トゥルー・クライム（１９９９）[吹]</title>
-  </programme>
-  <programme start="20261208162000 +0900" stop="20261208190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]２００１年宇宙の旅</title>
-  </programme>
-  <programme start="20261208190000 +0900" stop="20261208200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第３８話</title>
-  </programme>
-  <programme start="20261208200000 +0900" stop="20261208221500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ユア・アイズ・オンリー</title>
-  </programme>
-  <programme start="20261208221500 +0900" stop="20261208231500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">THE ALFEE『FLYING AWAY IN YOKOHAMA STADIUM 1984.8.3. FRI』</title>
-  </programme>
-  <programme start="20261208231500 +0900" stop="20261209015000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ＴＥＮＥＴ テネット</title>
-  </programme>
-  <programme start="20261209015000 +0900" stop="20261209035000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]失楽園</title>
-  </programme>
-  <programme start="20261209035000 +0900" stop="20261209062000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]レディ・プレイヤー１</title>
-  </programme>
-  <programme start="20261209062000 +0900" stop="20261209083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][字]ユー・ガット・メール[吹]</title>
-  </programme>
-  <programme start="20261209083000 +0900" stop="20261209093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃16[吹]【あさドラマ】</title>
-  </programme>
   <programme start="20261209093000 +0900" stop="20261209120000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]復讐するは我にあり</title>
   </programme>
@@ -57,5 +24,44 @@
   </programme>
   <programme start="20261209223000 +0900" stop="20261210000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">麻倉未稀 45th Anniversary Live「My Soul」</title>
+  </programme>
+  <programme start="20261210000000 +0900" stop="20261210021500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]バッテリー</title>
+  </programme>
+  <programme start="20261210021500 +0900" stop="20261210040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">佐藤竹善 Ｙｏｕｒ Ｃｈｒｉｓｔｍａｓ Ｎｉｇｈｔ ２０２５</title>
+  </programme>
+  <programme start="20261210040000 +0900" stop="20261210061500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]目撃[吹]</title>
+  </programme>
+  <programme start="20261210061500 +0900" stop="20261210083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ルーキー[吹]</title>
+  </programme>
+  <programme start="20261210083000 +0900" stop="20261210093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃17[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261210093000 +0900" stop="20261210113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]蒲田行進曲</title>
+  </programme>
+  <programme start="20261210113000 +0900" stop="20261210133000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">松崎しげる コンサート２０２５ ｉｎ 新歌舞伎座【BS10プレミアム独占ライブ】</title>
+  </programme>
+  <programme start="20261210133000 +0900" stop="20261210155000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]６４－ロクヨン－前編</title>
+  </programme>
+  <programme start="20261210155000 +0900" stop="20261210183000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]マン・オブ・スティール[吹]</title>
+  </programme>
+  <programme start="20261210183000 +0900" stop="20261210190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261210190000 +0900" stop="20261210200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４０話</title>
+  </programme>
+  <programme start="20261210200000 +0900" stop="20261210223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／美しき獲物たち</title>
+  </programme>
+  <programme start="20261210223000 +0900" stop="20261211001500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">アース・ウィンド＆ファイアー ライブ・イン・ジャパン</title>
   </programme>
 </tv>
