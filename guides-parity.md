@@ -1,22 +1,23 @@
 # Combined guides.xml parity report
 
-- reference channels: 248
+- reference channels: 250
 - candidate channels: 244
-- missing channel IDs: 19
-- extra channel IDs: 15
+- missing channel IDs: 20
+- extra channel IDs: 14
 - metadata mismatches: 2
-- candidate programmes: 12243
-- reference programmes in candidate window: 18507
-- exact channel/start/stop/title matches: 11503
-- exact channel/start/stop matches: 11719
-- candidate exact-title match rate: 93.96%
-- candidate timing match rate: 95.72%
-- reference exact-title coverage: 62.15%
-- reference timing coverage: 63.32%
+- candidate programmes: 12140
+- reference programmes in candidate window: 19116
+- exact channel/start/stop/title matches: 11350
+- exact channel/start/stop matches: 11566
+- candidate exact-title match rate: 93.49%
+- candidate timing match rate: 95.27%
+- reference exact-title coverage: 59.37%
+- reference timing coverage: 60.50%
 
 ## Missing IDs
 - NHK山形・総合_jp
 - asia-drama-4
+- bungosd
 - chiikawa
 - fishing
 - jumpfesta
@@ -36,7 +37,6 @@
 - 千葉テレビ_jp
 
 ## Extra IDs
-- boatrace
 - disney
 - eyeshield
 - rch_100

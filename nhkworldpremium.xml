@@ -8,237 +8,6 @@
     <display-name lang="ja">NHK-WORLD-PREMIUM</display-name>
     <icon src="https://nhkworldpremium.com/img/provider/logo.png" />
   </channel>
-  <programme start="20261209234500 +0900" stop="20261210002900 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">国際報道2026</title>
-  </programme>
-  <programme start="20261210002900 +0900" stop="20261210003000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210003000 +0900" stop="20261210011500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">チョイス＠病気になったとき</title>
-    <desc lang="ja">「放置しないで！足の爪トラブル」</desc>
-  </programme>
-  <programme start="20261210011500 +0900" stop="20261210014000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">きょうの料理</title>
-    <desc lang="ja">「飛田和緒のおせち＆ごちそう」気取らないごちそう</desc>
-  </programme>
-  <programme start="20261210014000 +0900" stop="20261210020500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">NHK俳句</title>
-  </programme>
-  <programme start="20261210020500 +0900" stop="20261210021000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ミニ番組</title>
-  </programme>
-  <programme start="20261210021000 +0900" stop="20261210023000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">しあわせ気分のスペイン語</title>
-    <desc lang="ja">（9）豊かな大地のサクランボ</desc>
-  </programme>
-  <programme start="20261210023000 +0900" stop="20261210024000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">会話が続く！リアル旅英語</title>
-  </programme>
-  <programme start="20261210024000 +0900" stop="20261210024500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210024500 +0900" stop="20261210030000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みいつけた！</title>
-  </programme>
-  <programme start="20261210030000 +0900" stop="20261210032500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">おかあさんといっしょ</title>
-  </programme>
-  <programme start="20261210032500 +0900" stop="20261210033000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ウルトラ重機大図鑑</title>
-  </programme>
-  <programme start="20261210033000 +0900" stop="20261210034500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">連続テレビ小説「ブラッサム」</title>
-    <desc lang="ja">（53）</desc>
-  </programme>
-  <programme start="20261210034500 +0900" stop="20261210041200 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">クローズアップ現代</title>
-    <desc lang="ja">問われる“教育の中立性”　辺野古沖転覆事故の波紋</desc>
-  </programme>
-  <programme start="20261210041200 +0900" stop="20261210041500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210041500 +0900" stop="20261210050000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">世界うた旅</title>
-    <desc lang="ja">トルコ編</desc>
-  </programme>
-  <programme start="20261210050000 +0900" stop="20261210051000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">テレビ体操</title>
-  </programme>
-  <programme start="20261210051000 +0900" stop="20261210052500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">きょうの健康</title>
-    <desc lang="ja">めまい　原因究明・徹底対策　メニエール病　正しい診断と治療</desc>
-  </programme>
-  <programme start="20261210052500 +0900" stop="20261210055500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">趣味どきっ！選　シェフの休日　しあわせごはん</title>
-    <desc lang="ja">（1）</desc>
-  </programme>
-  <programme start="20261210055500 +0900" stop="20261210060000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210060000 +0900" stop="20261210070000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
-  </programme>
-  <programme start="20261210070000 +0900" stop="20261210080000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
-  </programme>
-  <programme start="20261210080000 +0900" stop="20261210081500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">連続テレビ小説「ブラッサム」</title>
-    <desc lang="ja">（54）</desc>
-  </programme>
-  <programme start="20261210081500 +0900" stop="20261210095400 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">あさイチ</title>
-  </programme>
-  <programme start="20261210095400 +0900" stop="20261210095500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210095500 +0900" stop="20261210100000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みんなの体操</title>
-  </programme>
-  <programme start="20261210100000 +0900" stop="20261210100500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース・気象情報</title>
-  </programme>
-  <programme start="20261210100500 +0900" stop="20261210105000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">世界うた旅</title>
-    <desc lang="ja">トルコ編</desc>
-  </programme>
-  <programme start="20261210105000 +0900" stop="20261210111700 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">クローズアップ現代</title>
-    <desc lang="ja">問われる“教育の中立性”　辺野古沖転覆事故の波紋</desc>
-  </programme>
-  <programme start="20261210111700 +0900" stop="20261210112000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ミニ番組</title>
-  </programme>
-  <programme start="20261210112000 +0900" stop="20261210114700 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">未来予測反省会</title>
-    <desc lang="ja">選「人工冬眠で寿命が延びる」</desc>
-  </programme>
-  <programme start="20261210114700 +0900" stop="20261210115000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ミニ番組</title>
-  </programme>
-  <programme start="20261210115000 +0900" stop="20261210115500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みんなのうた</title>
-  </programme>
-  <programme start="20261210115500 +0900" stop="20261210120000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210120000 +0900" stop="20261210122000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース</title>
-  </programme>
-  <programme start="20261210122000 +0900" stop="20261210122800 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みみより！解説</title>
-  </programme>
-  <programme start="20261210122800 +0900" stop="20261210123000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ミニ番組</title>
-  </programme>
-  <programme start="20261210123000 +0900" stop="20261210124500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
-    <desc lang="ja">（89）</desc>
-  </programme>
-  <programme start="20261210124500 +0900" stop="20261210130000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">連続テレビ小説「ブラッサム」</title>
-    <desc lang="ja">（54）</desc>
-  </programme>
-  <programme start="20261210130000 +0900" stop="20261210130500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース</title>
-  </programme>
-  <programme start="20261210130500 +0900" stop="20261210145000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">列島ニュース</title>
-  </programme>
-  <programme start="20261210145000 +0900" stop="20261210145500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210145500 +0900" stop="20261210150000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">名曲アルバム</title>
-  </programme>
-  <programme start="20261210150000 +0900" stop="20261210151000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース・気象情報</title>
-  </programme>
-  <programme start="20261210151000 +0900" stop="20261210152500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">きょうの健康</title>
-    <desc lang="ja">めまい　原因究明・徹底対策　メニエール病　正しい診断と治療</desc>
-  </programme>
-  <programme start="20261210152500 +0900" stop="20261210154000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">【夜ドラ】青の花　器の森</title>
-    <desc lang="ja">（27）</desc>
-  </programme>
-  <programme start="20261210154000 +0900" stop="20261210155000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">視点・論点</title>
-  </programme>
-  <programme start="20261210155000 +0900" stop="20261210161500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">Dearにっぽん</title>
-    <desc lang="ja">誰（た）がために どう生きる　～仙台・ある死生学者の選択～</desc>
-  </programme>
-  <programme start="20261210161500 +0900" stop="20261210164500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">サイエンスZERO</title>
-    <desc lang="ja">ノーベル賞2026　硤(そ)合憲三さんSP　“ホモキラリティー”に魅せられて</desc>
-  </programme>
-  <programme start="20261210164500 +0900" stop="20261210165000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ミニ番組</title>
-  </programme>
-  <programme start="20261210165000 +0900" stop="20261210172000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ギョギョッとサカナ★スター</title>
-    <desc lang="ja">イシガキダイ</desc>
-  </programme>
-  <programme start="20261210172000 +0900" stop="20261210173500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">いないいないばあっ！</title>
-  </programme>
-  <programme start="20261210173500 +0900" stop="20261210175900 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">おかあさんといっしょ</title>
-  </programme>
-  <programme start="20261210175900 +0900" stop="20261210180000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">SDGsのうた</title>
-  </programme>
-  <programme start="20261210180000 +0900" stop="20261210181000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース</title>
-  </programme>
-  <programme start="20261210181000 +0900" stop="20261210182500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みいつけた！</title>
-  </programme>
-  <programme start="20261210182500 +0900" stop="20261210185500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">天才てれびくんgrow</title>
-  </programme>
-  <programme start="20261210185500 +0900" stop="20261210190000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210190000 +0900" stop="20261210193000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">NHKニュース7</title>
-  </programme>
-  <programme start="20261210193000 +0900" stop="20261210201500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">あしたが変わるトリセツショー</title>
-    <desc lang="ja">疲労撃退！「疲れにくい体」を手に入れる方法</desc>
-  </programme>
-  <programme start="20261210201500 +0900" stop="20261210204300 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">1分小説</title>
-    <desc lang="ja">川島明MC新番組！芸能人が600字のショート小説で競い合う</desc>
-  </programme>
-  <programme start="20261210204300 +0900" stop="20261210204500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ワールドウェザー</title>
-  </programme>
-  <programme start="20261210204500 +0900" stop="20261210210000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">首都圏ニュース845</title>
-  </programme>
-  <programme start="20261210210000 +0900" stop="20261210220000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュースウオッチ9</title>
-  </programme>
-  <programme start="20261210220000 +0900" stop="20261210224500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">SONGS</title>
-    <desc lang="ja">高畑充希 ▽竹内まりや・星野源・コブクロ小渕らが語る歌の魅力</desc>
-  </programme>
-  <programme start="20261210224500 +0900" stop="20261210230000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">【夜ドラ】青の花　器の森</title>
-    <desc lang="ja">（28）</desc>
-  </programme>
-  <programme start="20261210230000 +0900" stop="20261210233000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">所さん！事件ですよ</title>
-    <desc lang="ja">コンクリートが自らを修復？！ インフラ新時代</desc>
-  </programme>
-  <programme start="20261210233000 +0900" stop="20261210234000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">時論公論</title>
-  </programme>
-  <programme start="20261210234000 +0900" stop="20261210234500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース・気象情報</title>
-  </programme>
   <programme start="20261210234500 +0900" stop="20261211002900 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">国際報道2026</title>
   </programme>
@@ -327,10 +96,10 @@
     <title lang="ja">ワールドウェザー</title>
   </programme>
   <programme start="20261211095500 +0900" stop="20261211100000 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">みんなの体操</title>
+    <title lang="ja">ニュース・気象情報</title>
   </programme>
   <programme start="20261211100000 +0900" stop="20261211100500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース・気象情報</title>
+    <title lang="ja">ミニ番組</title>
   </programme>
   <programme start="20261211100500 +0900" stop="20261211105800 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">大河ドラマ「豊臣兄弟！」コンサート</title>
@@ -365,10 +134,17 @@
     <title lang="ja">連続テレビ小説「ブラッサム」</title>
     <desc lang="ja">（55）</desc>
   </programme>
-  <programme start="20261211130000 +0900" stop="20261211130500 +0900" channel="NHKワールド-PREMIUM_jp">
-    <title lang="ja">ニュース</title>
+  <programme start="20261211130000 +0900" stop="20261211132500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">【NHK地域局発】とさ金</title>
+    <desc lang="ja">絵金の絵は食いつくきに、気をつけよ</desc>
   </programme>
-  <programme start="20261211130500 +0900" stop="20261211145000 +0900" channel="NHKワールド-PREMIUM_jp">
+  <programme start="20261211132500 +0900" stop="20261211134000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ラーメンJAPAN 15min.</title>
+  </programme>
+  <programme start="20261211134000 +0900" stop="20261211135000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">せかほし 5minutes TRIP</title>
+  </programme>
+  <programme start="20261211135000 +0900" stop="20261211145000 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">列島ニュース</title>
   </programme>
   <programme start="20261211145000 +0900" stop="20261211145500 +0900" channel="NHKワールド-PREMIUM_jp">
@@ -463,221 +239,237 @@
   <programme start="20261211234500 +0900" stop="20261212002900 +0900" channel="NHKワールド-PREMIUM_jp">
     <title lang="ja">国際報道2026</title>
   </programme>
-  <programme start="20261209234500 +0900" stop="20261210002900 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">International News Report 2026</title>
+  <programme start="20261212002900 +0900" stop="20261212003000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210002900 +0900" stop="20261210003000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212003000 +0900" stop="20261212011300 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">【特選！時代劇】あきない世傳　金と銀3</title>
+    <desc lang="ja">（2）「仲間はずれ」</desc>
   </programme>
-  <programme start="20261210003000 +0900" stop="20261210011500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Choices on How to Deal with Illness</title>
+  <programme start="20261212011300 +0900" stop="20261212011500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミニ番組</title>
   </programme>
-  <programme start="20261210011500 +0900" stop="20261210014000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Today's Cooking</title>
+  <programme start="20261212011500 +0900" stop="20261212014000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">趣味の園芸</title>
+    <desc lang="ja">冬こそ！あでやかハボタン</desc>
   </programme>
-  <programme start="20261210014000 +0900" stop="20261210020500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Haiku Poetry</title>
+  <programme start="20261212014000 +0900" stop="20261212021000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">囲碁フォーカス</title>
   </programme>
-  <programme start="20261210020500 +0900" stop="20261210021000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Mini Program</title>
+  <programme start="20261212021000 +0900" stop="20261212023000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">中国語！ナビ</title>
+    <desc lang="ja">（34）</desc>
   </programme>
-  <programme start="20261210021000 +0900" stop="20261210023000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Spanish in a Happy Mood</title>
+  <programme start="20261212023000 +0900" stop="20261212024000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミミクリーズ</title>
   </programme>
-  <programme start="20261210023000 +0900" stop="20261210024000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Real-Life Travel English</title>
+  <programme start="20261212024000 +0900" stop="20261212024500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210024000 +0900" stop="20261210024500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212024500 +0900" stop="20261212030000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">みいつけた！</title>
   </programme>
-  <programme start="20261210024500 +0900" stop="20261210030000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Kid's Discovery</title>
+  <programme start="20261212030000 +0900" stop="20261212032500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">おかあさんといっしょ</title>
   </programme>
-  <programme start="20261210030000 +0900" stop="20261210032500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">With Mother</title>
+  <programme start="20261212032500 +0900" stop="20261212033000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">にっぽんカメラアイ</title>
   </programme>
-  <programme start="20261210032500 +0900" stop="20261210033000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Ultra Heavy Machinery 5min.</title>
+  <programme start="20261212033000 +0900" stop="20261212034500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <desc lang="ja">（55）</desc>
   </programme>
-  <programme start="20261210033000 +0900" stop="20261210034500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Drama Serial "Blossom"</title>
-    <desc lang="ja">Ep. 53</desc>
+  <programme start="20261212034500 +0900" stop="20261212042700 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">クライマックス直前！「豊臣兄弟！」</title>
+    <desc lang="ja">吉岡里帆×池田鉄洋　スペシャルトークin大阪</desc>
   </programme>
-  <programme start="20261210034500 +0900" stop="20261210041200 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Today's Close-up</title>
+  <programme start="20261212042700 +0900" stop="20261212043200 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ウルトラ重機大図鑑</title>
   </programme>
-  <programme start="20261210041200 +0900" stop="20261210041500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212043200 +0900" stop="20261212043500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミニ番組</title>
   </programme>
-  <programme start="20261210041500 +0900" stop="20261210050000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Song Travel</title>
-    <desc lang="ja">"Turkiye"</desc>
+  <programme start="20261212043500 +0900" stop="20261212045800 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">うまいッ！</title>
+    <desc lang="ja">えびのうまみをギュッと凝縮　えびせんべい ～愛知・西尾市～</desc>
   </programme>
-  <programme start="20261210050000 +0900" stop="20261210051000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">TV Exercise</title>
+  <programme start="20261212045800 +0900" stop="20261212050000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210051000 +0900" stop="20261210052500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Health for Today</title>
+  <programme start="20261212050000 +0900" stop="20261212051000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">テレビ体操</title>
   </programme>
-  <programme start="20261210052500 +0900" stop="20261210055500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Hobbies--Sparkle Your Life! Selections</title>
+  <programme start="20261212051000 +0900" stop="20261212052500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">さわやか自然百景</title>
+    <desc lang="ja">選　栗駒山　夏から秋</desc>
   </programme>
-  <programme start="20261210055500 +0900" stop="20261210060000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212052500 +0900" stop="20261212055000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">【NHK地域局発】世界を味わう</title>
+    <desc lang="ja">令和に息づく南方熊楠</desc>
   </programme>
-  <programme start="20261210060000 +0900" stop="20261210070000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News: Good Morning, Japan</title>
+  <programme start="20261212055000 +0900" stop="20261212055500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニッポン創世　神々の道をたどる　5min.</title>
   </programme>
-  <programme start="20261210070000 +0900" stop="20261210080000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News: Good Morning, Japan</title>
+  <programme start="20261212055500 +0900" stop="20261212060000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210080000 +0900" stop="20261210081500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Drama Serial "Blossom"</title>
-    <desc lang="ja">Ep. 54</desc>
+  <programme start="20261212060000 +0900" stop="20261212070000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
   </programme>
-  <programme start="20261210081500 +0900" stop="20261210095400 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">asaichi</title>
+  <programme start="20261212070000 +0900" stop="20261212075900 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
   </programme>
-  <programme start="20261210095400 +0900" stop="20261210095500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212075900 +0900" stop="20261212080000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210095500 +0900" stop="20261210100000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Exercise for Everyone</title>
+  <programme start="20261212080000 +0900" stop="20261212081500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <desc lang="ja">第11週</desc>
   </programme>
-  <programme start="20261210100000 +0900" stop="20261210100500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News &amp; Weather</title>
+  <programme start="20261212081500 +0900" stop="20261212090000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">チコちゃんに叱られる！</title>
+    <desc lang="ja">▽歌舞伎町？▽サンタクロース？▽すき焼き？</desc>
   </programme>
-  <programme start="20261210100500 +0900" stop="20261210105000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Song Travel</title>
-    <desc lang="ja">"Turkiye"</desc>
+  <programme start="20261212090000 +0900" stop="20261212092800 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ダーウィンが来た！</title>
+    <desc lang="ja">「よみがえれ！空の王者イヌワシ」</desc>
   </programme>
-  <programme start="20261210105000 +0900" stop="20261210111700 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Today's Close-up</title>
+  <programme start="20261212092800 +0900" stop="20261212093000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミニ番組</title>
   </programme>
-  <programme start="20261210111700 +0900" stop="20261210112000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Mini Program</title>
+  <programme start="20261212093000 +0900" stop="20261212100000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ドキュメント72時間</title>
+    <desc lang="ja">家事代行　都会をゆく</desc>
   </programme>
-  <programme start="20261210112000 +0900" stop="20261210114700 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Future Prediction Reflections</title>
+  <programme start="20261212100000 +0900" stop="20261212100500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース・気象情報</title>
   </programme>
-  <programme start="20261210114700 +0900" stop="20261210115000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Mini Program</title>
+  <programme start="20261212100500 +0900" stop="20261212103300 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">1分小説</title>
+    <desc lang="ja">川島明MC新番組！芸能人が600字のショート小説で競い合う</desc>
   </programme>
-  <programme start="20261210115000 +0900" stop="20261210115500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Songs for Everyone</title>
+  <programme start="20261212103300 +0900" stop="20261212110600 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">有吉のお金発見　突撃！カネオくん</title>
+    <desc lang="ja">選　時代に合わせて進化！マネキンのヒミツ</desc>
   </programme>
-  <programme start="20261210115500 +0900" stop="20261210120000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212110600 +0900" stop="20261212113000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">うまいッ！</title>
+    <desc lang="ja">新たな挑戦応援企画！世界が認めた那須のチーズ　栃木・大田原市</desc>
   </programme>
-  <programme start="20261210120000 +0900" stop="20261210122000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News</title>
+  <programme start="20261212113000 +0900" stop="20261212115000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ドキュメント20min.</title>
+    <desc lang="ja">選　はじまりの空</desc>
   </programme>
-  <programme start="20261210122000 +0900" stop="20261210122800 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Information Worth Knowing from the News Commentator Bureau</title>
+  <programme start="20261212115000 +0900" stop="20261212115600 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">みんなのうた</title>
   </programme>
-  <programme start="20261210122800 +0900" stop="20261210123000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Mini Program</title>
+  <programme start="20261212115600 +0900" stop="20261212120000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210123000 +0900" stop="20261210124500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Drama Serial Encore "Hiyokko"</title>
-    <desc lang="ja">Ep. 89</desc>
+  <programme start="20261212120000 +0900" stop="20261212121500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース</title>
   </programme>
-  <programme start="20261210124500 +0900" stop="20261210130000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Drama Serial "Blossom"</title>
-    <desc lang="ja">Ep. 54</desc>
+  <programme start="20261212121500 +0900" stop="20261212124000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">探検ファクトリー</title>
+    <desc lang="ja">丈夫さと精度を徹底的に追及！東京・手帳工場</desc>
   </programme>
-  <programme start="20261210130000 +0900" stop="20261210130500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News</title>
+  <programme start="20261212124000 +0900" stop="20261212124500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ラーメンJAPAN 5min.</title>
   </programme>
-  <programme start="20261210130500 +0900" stop="20261210145000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News Around Japan</title>
+  <programme start="20261212124500 +0900" stop="20261212130000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <desc lang="ja">第11週</desc>
   </programme>
-  <programme start="20261210145000 +0900" stop="20261210145500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212130000 +0900" stop="20261212130500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース・気象情報</title>
   </programme>
-  <programme start="20261210145500 +0900" stop="20261210150000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Music Album</title>
+  <programme start="20261212130500 +0900" stop="20261212135000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">大河ドラマ「豊臣兄弟！」</title>
+    <desc lang="ja">（47）小田原攻め</desc>
   </programme>
-  <programme start="20261210150000 +0900" stop="20261210151000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News &amp; Weather</title>
+  <programme start="20261212135000 +0900" stop="20261212152000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">悪魔の手毬唄</title>
+    <desc lang="ja">前編</desc>
   </programme>
-  <programme start="20261210151000 +0900" stop="20261210152500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Health for Today</title>
+  <programme start="20261212152000 +0900" stop="20261212163300 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">新プロジェクトＸ～挑戦者たち～</title>
+    <desc lang="ja">マンモス大輸送4,000キロ～極寒のシベリアから日本へ～</desc>
   </programme>
-  <programme start="20261210152500 +0900" stop="20261210154000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Night Drama Serial "The Blue Flowers and the Ceramic Forest"</title>
-    <desc lang="ja">Ep. 27</desc>
+  <programme start="20261212163300 +0900" stop="20261212163500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミニ番組</title>
   </programme>
-  <programme start="20261210154000 +0900" stop="20261210155000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Points at Issue</title>
+  <programme start="20261212163500 +0900" stop="20261212172500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">未解決事件</title>
+    <desc lang="ja">File.20　米軍関係事件～日米地位協定の深層～</desc>
   </programme>
-  <programme start="20261210155000 +0900" stop="20261210161500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Dear Japan</title>
+  <programme start="20261212172500 +0900" stop="20261212173000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ミニ番組</title>
   </programme>
-  <programme start="20261210161500 +0900" stop="20261210164500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">SCIENCE ZERO</title>
+  <programme start="20261212173000 +0900" stop="20261212173500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">みんなのうた</title>
   </programme>
-  <programme start="20261210164500 +0900" stop="20261210165000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Mini Program</title>
+  <programme start="20261212173500 +0900" stop="20261212175900 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">おかあさんといっしょ</title>
   </programme>
-  <programme start="20261210165000 +0900" stop="20261210172000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Fish Masters</title>
+  <programme start="20261212175900 +0900" stop="20261212180000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">SDGsのうた</title>
   </programme>
-  <programme start="20261210172000 +0900" stop="20261210173500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Peek-a-boo</title>
+  <programme start="20261212180000 +0900" stop="20261212180500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース</title>
   </programme>
-  <programme start="20261210173500 +0900" stop="20261210175900 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">With Mother</title>
+  <programme start="20261212180500 +0900" stop="20261212183500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">所さん！事件ですよ</title>
+    <desc lang="ja">伊能忠敬界わいがトレンド！？令和の「歩く」新常識</desc>
   </programme>
-  <programme start="20261210175900 +0900" stop="20261210180000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">1-Minute Anime: Songs for SDGs</title>
+  <programme start="20261212183500 +0900" stop="20261212184500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">にほんごであそぼ</title>
   </programme>
-  <programme start="20261210180000 +0900" stop="20261210181000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News</title>
+  <programme start="20261212184500 +0900" stop="20261212185500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">えいごであそぼ Meets the World</title>
   </programme>
-  <programme start="20261210181000 +0900" stop="20261210182500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Kid's Discovery</title>
+  <programme start="20261212185500 +0900" stop="20261212190000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210182500 +0900" stop="20261210185500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Whiz-Kids TV grow</title>
+  <programme start="20261212190000 +0900" stop="20261212193000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">NHKニュース7</title>
   </programme>
-  <programme start="20261210185500 +0900" stop="20261210190000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212193000 +0900" stop="20261212200700 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ブラタモリ</title>
+    <desc lang="ja">大阪ベイエリア▼大阪の賑わいの秘密はベイエリアにあり！？</desc>
   </programme>
-  <programme start="20261210190000 +0900" stop="20261210193000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">NHK News 7</title>
+  <programme start="20261212200700 +0900" stop="20261212205300 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">新プロジェクトX ～挑戦者たち～</title>
+    <desc lang="ja">誕生　魔法のボールペン～化学者たち　50年の開発劇～</desc>
   </programme>
-  <programme start="20261210193000 +0900" stop="20261210201500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">The "Instruction Manual" Show</title>
-    <desc lang="ja">"Resilient Body"</desc>
+  <programme start="20261212205300 +0900" stop="20261212205500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ワールドウェザー</title>
   </programme>
-  <programme start="20261210201500 +0900" stop="20261210204300 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">1 MINUTE STORIES</title>
+  <programme start="20261212205500 +0900" stop="20261212210000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース・気象情報</title>
   </programme>
-  <programme start="20261210204300 +0900" stop="20261210204500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">World Weather</title>
+  <programme start="20261212210000 +0900" stop="20261212220000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">サタデーウオッチ9</title>
   </programme>
-  <programme start="20261210204500 +0900" stop="20261210210000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">NHK News 845</title>
+  <programme start="20261212220000 +0900" stop="20261212224400 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">【土曜ドラマ】「眠狂四郎」</title>
+    <desc lang="ja">前編</desc>
   </programme>
-  <programme start="20261210210000 +0900" stop="20261210220000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News Watch 9</title>
+  <programme start="20261212224400 +0900" stop="20261212224900 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">グレートネイチャー5min.</title>
   </programme>
-  <programme start="20261210220000 +0900" stop="20261210224500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Songs of Our Generation</title>
+  <programme start="20261212224900 +0900" stop="20261212225500 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">さわやか自然百景5min.</title>
   </programme>
-  <programme start="20261210224500 +0900" stop="20261210230000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Night Drama Serial "The Blue Flowers and the Ceramic Forest"</title>
-    <desc lang="ja">Ep. 28</desc>
+  <programme start="20261212225500 +0900" stop="20261212230000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">ニュース・気象情報</title>
   </programme>
-  <programme start="20261210230000 +0900" stop="20261210233000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Tokoro-san's Pursuit of Truth</title>
+  <programme start="20261212230000 +0900" stop="20261212233000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">Venue101</title>
+    <desc lang="ja">紅白SPECIAL</desc>
   </programme>
-  <programme start="20261210233000 +0900" stop="20261210234000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News Commentary</title>
-  </programme>
-  <programme start="20261210234000 +0900" stop="20261210234500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News &amp; Weather</title>
+  <programme start="20261212233000 +0900" stop="20261213010000 +0900" channel="NHKワールド-PREMIUM_jp">
+    <title lang="ja">悪魔の手毬唄</title>
+    <desc lang="ja">後編</desc>
   </programme>
   <programme start="20261210234500 +0900" stop="20261211002900 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">International News Report 2026</title>
@@ -762,10 +554,10 @@
     <title lang="ja">World Weather</title>
   </programme>
   <programme start="20261211095500 +0900" stop="20261211100000 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">Exercise for Everyone</title>
+    <title lang="ja">News &amp; Weather</title>
   </programme>
   <programme start="20261211100000 +0900" stop="20261211100500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News &amp; Weather</title>
+    <title lang="ja">Mini Program</title>
   </programme>
   <programme start="20261211100500 +0900" stop="20261211105800 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">Historical Drama "BROTHERS IN ARMS" Orchestra Concert</title>
@@ -800,10 +592,16 @@
     <title lang="ja">Drama Serial "Blossom"</title>
     <desc lang="ja">Ep. 55</desc>
   </programme>
-  <programme start="20261211130000 +0900" stop="20261211130500 +0900" channel="NHK-WORLD-PREMIUM_jp">
-    <title lang="ja">News</title>
+  <programme start="20261211130000 +0900" stop="20261211132500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">NHK Regional Showcases: From Kochi</title>
   </programme>
-  <programme start="20261211130500 +0900" stop="20261211145000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+  <programme start="20261211132500 +0900" stop="20261211134000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">RAMEN JAPAN 15min.</title>
+  </programme>
+  <programme start="20261211134000 +0900" stop="20261211135000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">This World is Filled with Wants 5min.</title>
+  </programme>
+  <programme start="20261211135000 +0900" stop="20261211145000 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">News Around Japan</title>
   </programme>
   <programme start="20261211145000 +0900" stop="20261211145500 +0900" channel="NHK-WORLD-PREMIUM_jp">
@@ -891,5 +689,221 @@
   </programme>
   <programme start="20261211234500 +0900" stop="20261212002900 +0900" channel="NHK-WORLD-PREMIUM_jp">
     <title lang="ja">International News Report 2026</title>
+  </programme>
+  <programme start="20261212002900 +0900" stop="20261212003000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212003000 +0900" stop="20261212011300 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Samurai Drama Selections "The Way of Commerce: Gold and Silver 3"</title>
+    <desc lang="ja">Ep. 2</desc>
+  </programme>
+  <programme start="20261212011300 +0900" stop="20261212011500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mini Program</title>
+  </programme>
+  <programme start="20261212011500 +0900" stop="20261212014000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">My Gardening</title>
+  </programme>
+  <programme start="20261212014000 +0900" stop="20261212021000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Go Focus</title>
+  </programme>
+  <programme start="20261212021000 +0900" stop="20261212023000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Chinese Navi</title>
+  </programme>
+  <programme start="20261212023000 +0900" stop="20261212024000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mimicries--Natural Science for Kids</title>
+  </programme>
+  <programme start="20261212024000 +0900" stop="20261212024500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212024500 +0900" stop="20261212030000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Kid's Discovery</title>
+  </programme>
+  <programme start="20261212030000 +0900" stop="20261212032500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">With Mother</title>
+  </programme>
+  <programme start="20261212032500 +0900" stop="20261212033000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Camera-eyed Japan</title>
+  </programme>
+  <programme start="20261212033000 +0900" stop="20261212034500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Drama Serial "Blossom"</title>
+    <desc lang="ja">Ep. 55</desc>
+  </programme>
+  <programme start="20261212034500 +0900" stop="20261212042700 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Historical Drama "BROTHERS IN ARMS" Talk Show in Osaka City</title>
+  </programme>
+  <programme start="20261212042700 +0900" stop="20261212043200 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Ultra Heavy Machinery 5min.</title>
+  </programme>
+  <programme start="20261212043200 +0900" stop="20261212043500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mini Program</title>
+  </programme>
+  <programme start="20261212043500 +0900" stop="20261212045800 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Delicious Japan!</title>
+  </programme>
+  <programme start="20261212045800 +0900" stop="20261212050000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212050000 +0900" stop="20261212051000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">TV Exercise</title>
+  </programme>
+  <programme start="20261212051000 +0900" stop="20261212052500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Natural Grandeur of the East</title>
+  </programme>
+  <programme start="20261212052500 +0900" stop="20261212055000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">NHK Regional Showcases: Savor Every Bit of the World</title>
+  </programme>
+  <programme start="20261212055000 +0900" stop="20261212055500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Japan Genesis: Pilgrimage to the Land of the Gods 5min.</title>
+  </programme>
+  <programme start="20261212055500 +0900" stop="20261212060000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212060000 +0900" stop="20261212070000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News: Good Morning, Japan</title>
+  </programme>
+  <programme start="20261212070000 +0900" stop="20261212075900 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News: Good Morning, Japan</title>
+  </programme>
+  <programme start="20261212075900 +0900" stop="20261212080000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212080000 +0900" stop="20261212081500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Drama Serial "Blossom"</title>
+    <desc lang="ja">Week 11</desc>
+  </programme>
+  <programme start="20261212081500 +0900" stop="20261212090000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Trivia Quizzes--You'll Get Scolded by Chiko-chan!</title>
+  </programme>
+  <programme start="20261212090000 +0900" stop="20261212092800 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Darwin's Amazing Animals</title>
+    <desc lang="ja">"Golden Eagle"</desc>
+  </programme>
+  <programme start="20261212092800 +0900" stop="20261212093000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mini Program</title>
+  </programme>
+  <programme start="20261212093000 +0900" stop="20261212100000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Document 72 Hours</title>
+  </programme>
+  <programme start="20261212100000 +0900" stop="20261212100500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News &amp; Weather</title>
+  </programme>
+  <programme start="20261212100500 +0900" stop="20261212103300 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">1 MINUTE STORIES</title>
+  </programme>
+  <programme start="20261212103300 +0900" stop="20261212110600 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">The Visualization Entertainment: Go! Kaneo-kun</title>
+  </programme>
+  <programme start="20261212110600 +0900" stop="20261212113000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Delicious Japan!</title>
+  </programme>
+  <programme start="20261212113000 +0900" stop="20261212115000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Documentary: 20 Minutes</title>
+  </programme>
+  <programme start="20261212115000 +0900" stop="20261212115600 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Songs for Everyone</title>
+  </programme>
+  <programme start="20261212115600 +0900" stop="20261212120000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212120000 +0900" stop="20261212121500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News</title>
+  </programme>
+  <programme start="20261212121500 +0900" stop="20261212124000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Exploring Factories</title>
+  </programme>
+  <programme start="20261212124000 +0900" stop="20261212124500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">RAMEN JAPAN 5min.</title>
+  </programme>
+  <programme start="20261212124500 +0900" stop="20261212130000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Drama Serial "Blossom"</title>
+    <desc lang="ja">Week 11</desc>
+  </programme>
+  <programme start="20261212130000 +0900" stop="20261212130500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News &amp; Weather</title>
+  </programme>
+  <programme start="20261212130500 +0900" stop="20261212135000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Historical Drama "BROTHERS IN ARMS"</title>
+    <desc lang="ja">Ep. 47</desc>
+  </programme>
+  <programme start="20261212135000 +0900" stop="20261212152000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Special Drama "The Little Sparrow Murders"</title>
+    <desc lang="ja">Part 1</desc>
+  </programme>
+  <programme start="20261212152000 +0900" stop="20261212163300 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Project X: The Challengers-New Beginnings Extended Edition</title>
+    <desc lang="ja">"Frozen Mammoth Transport: 4,000 Kilometers"</desc>
+  </programme>
+  <programme start="20261212163300 +0900" stop="20261212163500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mini Program</title>
+  </programme>
+  <programme start="20261212163500 +0900" stop="20261212172500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Unsolved Case</title>
+    <desc lang="ja">"File 20: U.S. Military Incidents in Japan and the Status of Forces Agreement"</desc>
+  </programme>
+  <programme start="20261212172500 +0900" stop="20261212173000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Mini Program</title>
+  </programme>
+  <programme start="20261212173000 +0900" stop="20261212173500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Songs for Everyone</title>
+  </programme>
+  <programme start="20261212173500 +0900" stop="20261212175900 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">With Mother</title>
+  </programme>
+  <programme start="20261212175900 +0900" stop="20261212180000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">1-Minute Anime: Songs for SDGs</title>
+  </programme>
+  <programme start="20261212180000 +0900" stop="20261212180500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News</title>
+  </programme>
+  <programme start="20261212180500 +0900" stop="20261212183500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Tokoro-san's Pursuit of Truth</title>
+  </programme>
+  <programme start="20261212183500 +0900" stop="20261212184500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Fun with Japanese</title>
+  </programme>
+  <programme start="20261212184500 +0900" stop="20261212185500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Let's Enjoy English and Meets the World</title>
+  </programme>
+  <programme start="20261212185500 +0900" stop="20261212190000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212190000 +0900" stop="20261212193000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">NHK News 7</title>
+  </programme>
+  <programme start="20261212193000 +0900" stop="20261212200700 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Strolling with Tamori</title>
+  </programme>
+  <programme start="20261212200700 +0900" stop="20261212205300 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Project X: The Challengers-New Beginnings</title>
+    <desc lang="ja">"The Magical Ballpoint Pen"</desc>
+  </programme>
+  <programme start="20261212205300 +0900" stop="20261212205500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">World Weather</title>
+  </programme>
+  <programme start="20261212205500 +0900" stop="20261212210000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News &amp; Weather</title>
+  </programme>
+  <programme start="20261212210000 +0900" stop="20261212220000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Saturday Watch 9</title>
+  </programme>
+  <programme start="20261212220000 +0900" stop="20261212224400 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Saturday Drama "Nemuri Kyoshiro"</title>
+    <desc lang="ja">Part 1</desc>
+  </programme>
+  <programme start="20261212224400 +0900" stop="20261212224900 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">The Great Nature 5min.</title>
+  </programme>
+  <programme start="20261212224900 +0900" stop="20261212225500 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Natural Grandeur of the East Mini</title>
+  </programme>
+  <programme start="20261212225500 +0900" stop="20261212230000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">News &amp; Weather</title>
+  </programme>
+  <programme start="20261212230000 +0900" stop="20261212233000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Venue101</title>
+  </programme>
+  <programme start="20261212233000 +0900" stop="20261213010000 +0900" channel="NHK-WORLD-PREMIUM_jp">
+    <title lang="ja">Special Drama "The Little Sparrow Murders"</title>
+    <desc lang="ja">Part 2</desc>
   </programme>
 </tv>

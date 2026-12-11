@@ -4,63 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261210061500 +0900" stop="20261210083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ルーキー[吹]</title>
-  </programme>
-  <programme start="20261210083000 +0900" stop="20261210093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃17[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261210093000 +0900" stop="20261210113000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]蒲田行進曲</title>
-  </programme>
-  <programme start="20261210113000 +0900" stop="20261210133000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">松崎しげる コンサート２０２５ ｉｎ 新歌舞伎座【BS10プレミアム独占ライブ】</title>
-  </programme>
-  <programme start="20261210133000 +0900" stop="20261210155000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]６４－ロクヨン－前編</title>
-  </programme>
-  <programme start="20261210155000 +0900" stop="20261210183000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]マン・オブ・スティール[吹]</title>
-  </programme>
-  <programme start="20261210183000 +0900" stop="20261210190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
-  </programme>
-  <programme start="20261210190000 +0900" stop="20261210200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４０話</title>
-  </programme>
-  <programme start="20261210200000 +0900" stop="20261210223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／美しき獲物たち</title>
-  </programme>
-  <programme start="20261210223000 +0900" stop="20261211001500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">アース・ウィンド＆ファイアー ライブ・イン・ジャパン</title>
-  </programme>
-  <programme start="20261211001500 +0900" stop="20261211024000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ホワイトアウト</title>
-  </programme>
-  <programme start="20261211024000 +0900" stop="20261211035500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">吉田兄弟－ＴＨＥ ＹＯＳＨＩＤＡ ＢＲＯＴＨＥＲＳ－</title>
-  </programme>
-  <programme start="20261211035500 +0900" stop="20261211040000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]放送設備定期点検のため放送を休止致します</title>
-  </programme>
-  <programme start="20261211040000 +0900" stop="20261211050000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]放送休止</title>
-  </programme>
-  <programme start="20261211050000 +0900" stop="20261211050500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]オープニング</title>
-  </programme>
-  <programme start="20261211050500 +0900" stop="20261211065000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]アバンチュール・イン・リオ</title>
-  </programme>
-  <programme start="20261211065000 +0900" stop="20261211083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ブリーダー（１９９９）</title>
-  </programme>
-  <programme start="20261211083000 +0900" stop="20261211093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃18[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261211093000 +0900" stop="20261211103000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃５[吹]【プレミアムドラマ】</title>
-  </programme>
   <programme start="20261211103000 +0900" stop="20261211122000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">福田こうへいコンサート2022 in 新歌舞伎座</title>
   </programme>
@@ -87,5 +30,41 @@
   </programme>
   <programme start="20261211233000 +0900" stop="20261212003000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２＃６［最終話］【プレミアムドラマ】</title>
+  </programme>
+  <programme start="20261212003000 +0900" stop="20261212030000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]Ｓｈａｌｌ ｗｅ ダンス？</title>
+  </programme>
+  <programme start="20261212030000 +0900" stop="20261212051000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]フルメタル・ジャケット</title>
+  </programme>
+  <programme start="20261212051000 +0900" stop="20261212080000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]新幹線大爆破（１９７５）【モーニングシアター】</title>
+  </programme>
+  <programme start="20261212080000 +0900" stop="20261212085000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３７話</title>
+  </programme>
+  <programme start="20261212085000 +0900" stop="20261212100000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第３８話</title>
+  </programme>
+  <programme start="20261212100000 +0900" stop="20261212121500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／死ぬのは奴らだ[吹]</title>
+  </programme>
+  <programme start="20261212121500 +0900" stop="20261212143000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／黄金銃を持つ男[吹]</title>
+  </programme>
+  <programme start="20261212143000 +0900" stop="20261212164500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／私を愛したスパイ[吹]</title>
+  </programme>
+  <programme start="20261212164500 +0900" stop="20261212190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">今井美樹 CONCERT TOUR 2023“Our Songs!!”</title>
+  </programme>
+  <programme start="20261212190000 +0900" stop="20261212203000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">HIROSHI TACHI 50th ANNIVERSARY PARTY 2026</title>
+  </programme>
+  <programme start="20261212203000 +0900" stop="20261212224000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]帰ってきた あぶない刑事</title>
+  </programme>
+  <programme start="20261212224000 +0900" stop="20261213002000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]最高の人生の見つけ方</title>
   </programme>
 </tv>
