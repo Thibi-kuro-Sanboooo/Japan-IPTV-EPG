@@ -1,18 +1,18 @@
 # Combined guides.xml parity report
 
-- reference channels: 250
+- reference channels: 251
 - candidate channels: 244
-- missing channel IDs: 20
+- missing channel IDs: 21
 - extra channel IDs: 14
 - metadata mismatches: 2
-- candidate programmes: 12140
-- reference programmes in candidate window: 19116
-- exact channel/start/stop/title matches: 11350
-- exact channel/start/stop matches: 11566
-- candidate exact-title match rate: 93.49%
-- candidate timing match rate: 95.27%
-- reference exact-title coverage: 59.37%
-- reference timing coverage: 60.50%
+- candidate programmes: 12270
+- reference programmes in candidate window: 17716
+- exact channel/start/stop/title matches: 11358
+- exact channel/start/stop matches: 11679
+- candidate exact-title match rate: 92.57%
+- candidate timing match rate: 95.18%
+- reference exact-title coverage: 64.11%
+- reference timing coverage: 65.92%
 
 ## Missing IDs
 - NHK山形・総合_jp
@@ -21,6 +21,7 @@
 - chiikawa
 - fishing
 - jumpfesta
+- motor-sport
 - njpw
 - rch_128
 - rch_129
