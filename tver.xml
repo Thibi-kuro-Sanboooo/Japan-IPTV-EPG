@@ -20,38 +20,6 @@
     <display-name lang="ja">フジ系</display-name>
     <icon src="https://statics.tver.jp/images/icon/cx.jpg" />
   </channel>
-  <programme start="20261212054500 +0900" stop="20261212190000 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
-  <programme start="20261212190000 +0900" stop="20261212195600 +0900" channel="tver_ntv">
-    <title lang="ja">嗚呼!!みんなの動物園</title>
-    <desc lang="ja">ニャレ兄預かる沖縄やんばる猫がいなくなり大捜索!どこへ…</desc>
-  </programme>
-  <programme start="20261212195600 +0900" stop="20261212205400 +0900" channel="tver_ntv">
-    <title lang="ja">1億人の大質問!?笑ってコラえて!</title>
-    <desc lang="ja">▼大泉洋が沖縄県西表島で爆笑ダーツの旅!ハプニング続出</desc>
-  </programme>
-  <programme start="20261212205400 +0900" stop="20261212210000 +0900" channel="tver_ntv">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「日テレ系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261212210000 +0900" stop="20261212215400 +0900" channel="tver_ntv">
-    <title lang="ja">俺たちの箱根駅伝</title>
-    <desc lang="ja">#09【池井戸潤×大泉洋】運命の復路!チームを襲う悪天候!!</desc>
-  </programme>
-  <programme start="20261212215400 +0900" stop="20261212220000 +0900" channel="tver_ntv">
-    <title lang="ja">お知らせ</title>
-    <desc lang="ja">リアルタイム配信予定の番組は「日テレ系」タブよりご確認いただけます。</desc>
-  </programme>
-  <programme start="20261212220000 +0900" stop="20261212225400 +0900" channel="tver_ntv">
-    <title lang="ja">追跡取材 news LOG</title>
-    <desc lang="ja">和久田麻由子とたどる、”ニュースの当事者”たちの軌跡。土曜日の夜、気になるニュースや話題の真相に迫る追跡型のニュース番組です。</desc>
-  </programme>
-  <programme start="20261212225400 +0900" stop="20261213052500 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
   <programme start="20261213052500 +0900" stop="20261213185500 +0900" channel="tver_ntv">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
@@ -80,21 +48,21 @@
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261212185600 +0900" stop="20261212200000 +0900" channel="tver_ex">
-    <title lang="ja">サンドウィッチマン&amp;芦田愛菜の博士ちゃん</title>
-    <desc lang="ja">寒さに負けない！冬グルメＳＰ</desc>
+  <programme start="20261214043000 +0900" stop="20261214190000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261212212400 +0900" stop="20261212215700 +0900" channel="tver_ex">
-    <title lang="ja">サタデーステーション</title>
-    <desc lang="ja">生放送だからできる“LIVE感”を大切に、週末だからできる“注目ニュース”の掘り下げと“週末も動いているニュース”を速報で高島彩キャスターが分かりやすくお伝えします</desc>
+  <programme start="20261214190000 +0900" stop="20261214210000 +0900" channel="tver_ntv">
+    <title lang="ja">世界まる見え!テレビ特捜部</title>
+    <desc lang="ja">全員逮捕SP▼ローマ税関&amp;激ヤバ逮捕者&amp;飛行機が急降下で墜落寸前</desc>
   </programme>
-  <programme start="20261212220000 +0900" stop="20261212225400 +0900" channel="tver_ex">
-    <title lang="ja">あにいもうと</title>
-    <desc lang="ja">#8</desc>
+  <programme start="20261214210000 +0900" stop="20261214225400 +0900" channel="tver_ntv">
+    <title lang="ja">しゃべくり007</title>
+    <desc lang="ja">Happy MUSIC アワー!!!合体SP</desc>
   </programme>
-  <programme start="20261212230000 +0900" stop="20261212233000 +0900" channel="tver_ex">
-    <title lang="ja">はだかんぼうたち</title>
-    <desc lang="ja">最終回</desc>
+  <programme start="20261214225400 +0900" stop="20261215043000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261213195400 +0900" stop="20261213205600 +0900" channel="tver_ex">
     <title lang="ja">ポツンと一軒家</title>
@@ -102,23 +70,16 @@
   </programme>
   <programme start="20261213205600 +0900" stop="20261213223000 +0900" channel="tver_ex">
     <title lang="ja">有働Times</title>
-    <desc lang="ja">日曜夜、有働由美子が視聴者をおもてなし！ニュースのナゼを独自視点で徹底深掘り▽千々岩官邸キャップ解説▽週末スポーツを超速報！▽片岡信和“ピアノ弾き語り天気”</desc>
+    <desc lang="ja">警報級大雨に九州警戒…関東あす通勤通学に影響か▽エジプトでも観光？“高すぎる海外視察”新たな疑惑▽レジェンド＆スター大泉洋の本音に迫る▽フィギュア豪華共演！</desc>
   </programme>
-  <programme start="20261212044500 +0900" stop="20261212185100 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
+  <programme start="20261214190000 +0900" stop="20261214215400 +0900" channel="tver_ex">
+    <title lang="ja">帰れマンデー見っけ隊!!</title>
+    <desc lang="ja">年末年始に行きたい！関東グルメバスツアー！
+北村一輝 大興奮！人気グルメの売上1位を当てないと食べれま店！</desc>
   </programme>
-  <programme start="20261212185100 +0900" stop="20261212205400 +0900" channel="tver_tbs">
-    <title lang="ja">ジョブチューン〜アノ職業のヒミツぶっちゃけます！</title>
-    <desc lang="ja">＜配信は19時から＞丸亀製麺×リンガーハット×丸源ラーメン!冬メニュー3社ジャッジ</desc>
-  </programme>
-  <programme start="20261212205400 +0900" stop="20261212215600 +0900" channel="tver_tbs">
-    <title lang="ja">いくらかわかる金？</title>
-    <desc lang="ja">食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？</desc>
-  </programme>
-  <programme start="20261212215600 +0900" stop="20261213040000 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
+  <programme start="20261214215400 +0900" stop="20261214231000 +0900" channel="tver_ex">
+    <title lang="ja">報道ステーション</title>
+    <desc lang="ja">「今」という世界を見つめる。激動の時代の流れと世界のうねりを真正面から。平日よる９時５４分。大越健介キャスターがお伝えします。</desc>
   </programme>
   <programme start="20261213040000 +0900" stop="20261213190000 +0900" channel="tver_tbs">
     <title lang="ja">配信休止</title>
@@ -134,7 +95,7 @@
   </programme>
   <programme start="20261213220000 +0900" stop="20261213225400 +0900" channel="tver_tbs">
     <title lang="ja">日曜日の初耳学</title>
-    <desc lang="ja">【トルコから中継バレーボール石川真佑◆宮澤エマ『豊臣兄弟！』裏話】</desc>
+    <desc lang="ja">【バレーボール石川真佑！兄・石川祐希への質問NG!?◆宮澤エマを直撃】</desc>
   </programme>
   <programme start="20261213225400 +0900" stop="20261213230000 +0900" channel="tver_tbs">
     <title lang="ja">お知らせ</title>
@@ -142,31 +103,35 @@
   </programme>
   <programme start="20261213230000 +0900" stop="20261213233000 +0900" channel="tver_tbs">
     <title lang="ja">情熱大陸</title>
-    <desc lang="ja">情熱大陸　世界初ＳＰ【絶滅危惧種のペンギン誕生！飼育チームの知られざる舞台裏】</desc>
+    <desc lang="ja">世界初ＳＰ【絶滅危惧種のペンギン誕生！飼育チームの知られざる舞台裏】</desc>
   </programme>
   <programme start="20261213233000 +0900" stop="20261214043000 +0900" channel="tver_tbs">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261212040000 +0900" stop="20261212183000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261214043000 +0900" stop="20261214080000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261212183000 +0900" stop="20261212205500 +0900" channel="tver_tx">
-    <title lang="ja">土曜ゴールデン</title>
-    <desc lang="ja">土曜ゴールデン　温泉タオル集め旅25相武紗季参戦！冬の北陸絶景露天＆日本海の幸</desc>
+  <programme start="20261214080000 +0900" stop="20261214095500 +0900" channel="tver_tbs">
+    <title lang="ja">ラヴィット！</title>
+    <desc lang="ja">田辺＆浮所とディズニークリスマス！セブンファミマ推しぽかぽかフード</desc>
   </programme>
-  <programme start="20261212205500 +0900" stop="20261212210000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261214095500 +0900" stop="20261214183000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261212210000 +0900" stop="20261212215400 +0900" channel="tver_tx">
-    <title lang="ja">出没！アド街ック天国</title>
-    <desc lang="ja">出没！アド街ック天国【横浜・日本大通り】異国情緒♪歴史を紡ぐ名建築ある開港の街</desc>
+  <programme start="20261214183000 +0900" stop="20261214213000 +0900" channel="tver_tbs">
+    <title lang="ja">CDTV ライブ! ライブ!</title>
+    <desc lang="ja">クリスマスラブソングFes.★ミセス★HANAフェス</desc>
   </programme>
-  <programme start="20261212215400 +0900" stop="20261213040000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261214213000 +0900" stop="20261214225700 +0900" channel="tver_tbs">
+    <title lang="ja">テレビ×ミセス</title>
+    <desc lang="ja">★中島美嘉「雪の華」豪華コラボ★TV初！？ミセスがカラオケ大熱唱</desc>
+  </programme>
+  <programme start="20261214225700 +0900" stop="20261215043000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261213040000 +0900" stop="20261213183000 +0900" channel="tver_tx">
     <title lang="ja">配信準備中</title>
@@ -192,29 +157,37 @@
     <title lang="ja">配信準備中</title>
     <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261212180000 +0900" stop="20261212183000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261214040000 +0900" stop="20261214182500 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261212183000 +0900" stop="20261212210000 +0900" channel="tver_cx">
-    <title lang="ja">新しいカギ</title>
-    <desc lang="ja">＜配信は19時から＞全力疾走名曲大好き土八先生！キテレツ猪狩＆中村参戦！冬の恋うたSP</desc>
+  <programme start="20261214182500 +0900" stop="20261214200000 +0900" channel="tver_tx">
+    <title lang="ja">YOUは何しに日本へ？</title>
+    <desc lang="ja">ＹＯＵは何しに日本へ？★アマチュアの先輩がプロの後輩を指導してプロレスの王者に!?</desc>
   </programme>
-  <programme start="20261212210000 +0900" stop="20261212231000 +0900" channel="tver_cx">
-    <title lang="ja">有吉弘行のスキマ芸能ニュースアワード</title>
-    <desc lang="ja">M!LK曽野㊙告白！</desc>
+  <programme start="20261214200000 +0900" stop="20261214215400 +0900" channel="tver_tx">
+    <title lang="ja">ＪＡＰＡＮをスーツケースにつめ込んで！～世界に日本を持ってった～</title>
+    <desc lang="ja">ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP</desc>
   </programme>
-  <programme start="20261212231000 +0900" stop="20261212234000 +0900" channel="tver_cx">
-    <title lang="ja">さんまのお笑い向上委員会</title>
-    <desc lang="ja">▼2026おもしろ流行語大賞！ナダル＆きむ禁断のビデオ</desc>
+  <programme start="20261214215400 +0900" stop="20261214220000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261212234000 +0900" stop="20261213003500 +0900" channel="tver_cx">
-    <title lang="ja">元カレの猫を、預かりまして。２</title>
-    <desc lang="ja">第1話 喋る猫と母の家出！</desc>
+  <programme start="20261214220000 +0900" stop="20261214225800 +0900" channel="tver_tx">
+    <title lang="ja">ＷＢＳ（ワールドビジネスサテライト）</title>
+    <desc lang="ja">ＷＢＳ</desc>
   </programme>
-  <programme start="20261213003500 +0900" stop="20261213004500 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261214225800 +0900" stop="20261214230600 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
+  </programme>
+  <programme start="20261214230600 +0900" stop="20261214235500 +0900" channel="tver_tx">
+    <title lang="ja">妻を引退します</title>
+    <desc lang="ja">妻を引退します　第11話　娘と一緒に戦う決意</desc>
+  </programme>
+  <programme start="20261214235500 +0900" stop="20261215040000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
   <programme start="20261213180000 +0900" stop="20261213183000 +0900" channel="tver_cx">
     <title lang="ja">配信番組のお知らせ</title>
@@ -241,6 +214,54 @@
     <desc lang="ja">「ドラゴンボール超　ビルス」は地上波放送でお楽しみください！</desc>
   </programme>
   <programme start="20261213234500 +0900" stop="20261214005500 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214113000 +0900" stop="20261214114700 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214114700 +0900" stop="20261214135000 +0900" channel="tver_cx">
+    <title lang="ja">ぽかぽか</title>
+    <desc lang="ja">◆宮野真守＆長井短『救命病棟24時』秘話告白！松嶋菜々子との共演裏話</desc>
+  </programme>
+  <programme start="20261214135000 +0900" stop="20261214154200 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214154200 +0900" stop="20261214190000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214190000 +0900" stop="20261214200000 +0900" channel="tver_cx">
+    <title lang="ja">ネプリーグ</title>
+    <desc lang="ja">★フィギュアスター軍団VSリベンジスター軍団！</desc>
+  </programme>
+  <programme start="20261214200000 +0900" stop="20261214210000 +0900" channel="tver_cx">
+    <title lang="ja">真剣遊戯！THE バトル SHOW</title>
+    <desc lang="ja">★「救命病棟24時」宮野真守参戦！日本語遊戯SP</desc>
+  </programme>
+  <programme start="20261214210000 +0900" stop="20261214215400 +0900" channel="tver_cx">
+    <title lang="ja">救命病棟24時</title>
+    <desc lang="ja">第10話 最終章！江口洋介×松嶋菜々子！雑なサヨナラ</desc>
+  </programme>
+  <programme start="20261214215400 +0900" stop="20261214220000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214220000 +0900" stop="20261214225400 +0900" channel="tver_cx">
+    <title lang="ja">南田南弁護士は天才肌</title>
+    <desc lang="ja">#9 絶滅はしないでください</desc>
+  </programme>
+  <programme start="20261214225400 +0900" stop="20261214230000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261214230000 +0900" stop="20261214233000 +0900" channel="tver_cx">
+    <title lang="ja">けるとめる</title>
+    <desc lang="ja">▼超本気！ジュビロ磐田トップチームに宮近が挑む！果たして勝つのは！？</desc>
+  </programme>
+  <programme start="20261214233000 +0900" stop="20261215001500 +0900" channel="tver_cx">
     <title lang="ja">配信番組のお知らせ</title>
     <desc lang="ja">🎞️🎥🎬</desc>
   </programme>
