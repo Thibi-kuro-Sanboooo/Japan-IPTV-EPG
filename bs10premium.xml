@@ -4,48 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261213144000 +0900" stop="20261213171500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]アベンジャーズ／エイジ・オブ・ウルトロン[吹]</title>
-  </programme>
-  <programme start="20261213171500 +0900" stop="20261213200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS][字]アベンジャーズ／インフィニティ・ウォー[吹]</title>
-  </programme>
-  <programme start="20261213200000 +0900" stop="20261213220000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]鉄道員（ぽっぽや）</title>
-  </programme>
-  <programme start="20261213220000 +0900" stop="20261213233000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">中森明菜 ２０００「２１世紀への旅立ち」【厳選プレミアムライブ－邦楽－】</title>
-  </programme>
-  <programme start="20261213233000 +0900" stop="20261214014000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]湯を沸かすほどの熱い愛</title>
-  </programme>
-  <programme start="20261214014000 +0900" stop="20261214033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]エアロスミス ロックス・ドニントン 2014</title>
-  </programme>
-  <programme start="20261214033000 +0900" stop="20261214054500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]遙かなる山の呼び声</title>
-  </programme>
-  <programme start="20261214054500 +0900" stop="20261214083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][字]２００１年宇宙の旅［吹替完全版］[吹]</title>
-  </programme>
-  <programme start="20261214083000 +0900" stop="20261214093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃19[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261214093000 +0900" stop="20261214114500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]モータルコンバット／ネクストラウンド</title>
-  </programme>
-  <programme start="20261214114500 +0900" stop="20261214130000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">THE ALFEE『FLYING AWAY IN YOKOHAMA STADIUM 1984.8.3. FRI』</title>
-  </programme>
-  <programme start="20261214130000 +0900" stop="20261214150000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]まだまだあぶない刑事</title>
-  </programme>
-  <programme start="20261214150000 +0900" stop="20261214171000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]容疑者Ｘの献身</title>
-  </programme>
-  <programme start="20261214171000 +0900" stop="20261214190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ディープ・ブルー（１９９９）</title>
-  </programme>
   <programme start="20261214190000 +0900" stop="20261214200000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">あぶない刑事 第４１話</title>
   </programme>
@@ -54,5 +12,47 @@
   </programme>
   <programme start="20261214223000 +0900" stop="20261215000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">Ｔｏｋｏ Ｆｕｒｕｕｃｈｉ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ Ｔｏｕｒ ２０２６</title>
+  </programme>
+  <programme start="20261215000000 +0900" stop="20261215022000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]舟を編む</title>
+  </programme>
+  <programme start="20261215022000 +0900" stop="20261215045000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]スーパーマン[吹]日曜洋画劇場 追録ノーカット版</title>
+  </programme>
+  <programme start="20261215045000 +0900" stop="20261215063000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ゼイ・ウィル・キル・ユー</title>
+  </programme>
+  <programme start="20261215063000 +0900" stop="20261215083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]バッテリー</title>
+  </programme>
+  <programme start="20261215083000 +0900" stop="20261215093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃20[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261215093000 +0900" stop="20261215113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ダンケルク（２０１７）</title>
+  </programme>
+  <programme start="20261215113000 +0900" stop="20261215130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ＧＯ ＧＯ ＥＰＯ ２０２６ ～Ｂｉｒｔｈｄａｙ～</title>
+  </programme>
+  <programme start="20261215130000 +0900" stop="20261215151500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]さらば あぶない刑事</title>
+  </programme>
+  <programme start="20261215151500 +0900" stop="20261215183000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ライトスタッフ［完全版］</title>
+  </programme>
+  <programme start="20261215183000 +0900" stop="20261215190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261215190000 +0900" stop="20261215200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４２話</title>
+  </programme>
+  <programme start="20261215200000 +0900" stop="20261215222000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／消されたライセンス</title>
+  </programme>
+  <programme start="20261215222000 +0900" stop="20261215234500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">小林明子４０ｔｈ Ａｎｎｉｖｅｒｓａｒｙ Ｌｉｖｅ【BS10プレミアム独占ライブ】</title>
+  </programme>
+  <programme start="20261215234500 +0900" stop="20261216015000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]コンスタンティン（２００５）</title>
   </programme>
 </tv>
