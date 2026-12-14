@@ -4,24 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261214190000 +0900" stop="20261214200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４１話</title>
-  </programme>
-  <programme start="20261214200000 +0900" stop="20261214223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／リビング・デイライツ</title>
-  </programme>
-  <programme start="20261214223000 +0900" stop="20261215000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">Ｔｏｋｏ Ｆｕｒｕｕｃｈｉ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ Ｔｏｕｒ ２０２６</title>
-  </programme>
-  <programme start="20261215000000 +0900" stop="20261215022000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]舟を編む</title>
-  </programme>
-  <programme start="20261215022000 +0900" stop="20261215045000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]スーパーマン[吹]日曜洋画劇場 追録ノーカット版</title>
-  </programme>
-  <programme start="20261215045000 +0900" stop="20261215063000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ゼイ・ウィル・キル・ユー</title>
-  </programme>
   <programme start="20261215063000 +0900" stop="20261215083000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]バッテリー</title>
   </programme>
@@ -54,5 +36,41 @@
   </programme>
   <programme start="20261215234500 +0900" stop="20261216015000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]コンスタンティン（２００５）</title>
+  </programme>
+  <programme start="20261216015000 +0900" stop="20261216040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]スーパーマン II 冒険編[吹]</title>
+  </programme>
+  <programme start="20261216040000 +0900" stop="20261216061500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]５-２５-７７ あの日の映画少年たちへ</title>
+  </programme>
+  <programme start="20261216061500 +0900" stop="20261216083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]プリティ・リーグ</title>
+  </programme>
+  <programme start="20261216083000 +0900" stop="20261216093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃21[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261216093000 +0900" stop="20261216113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]金融腐蝕列島 呪縛</title>
+  </programme>
+  <programme start="20261216113000 +0900" stop="20261216130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">柴田恭兵『KYOHEI SHIBATA ’89 CONCERT AGAIN ～そしてこの夜に～』</title>
+  </programme>
+  <programme start="20261216130000 +0900" stop="20261216151000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]帰ってきた あぶない刑事</title>
+  </programme>
+  <programme start="20261216151000 +0900" stop="20261216170000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]マスク（１９９４）[吹]</title>
+  </programme>
+  <programme start="20261216170000 +0900" stop="20261216190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]翔べイカロスの翼</title>
+  </programme>
+  <programme start="20261216190000 +0900" stop="20261216200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４３話</title>
+  </programme>
+  <programme start="20261216200000 +0900" stop="20261216221500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スパイダーマン：ホームカミング</title>
+  </programme>
+  <programme start="20261216221500 +0900" stop="20261217001000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">billboard classics YOSUKE IIDA Premium Symphonic Concert -MAESTOSO-</title>
   </programme>
 </tv>
