@@ -4,30 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261216130000 +0900" stop="20261216151000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]帰ってきた あぶない刑事</title>
-  </programme>
-  <programme start="20261216151000 +0900" stop="20261216170000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]マスク（１９９４）[吹]</title>
-  </programme>
-  <programme start="20261216170000 +0900" stop="20261216190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]翔べイカロスの翼</title>
-  </programme>
-  <programme start="20261216190000 +0900" stop="20261216200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４３話</title>
-  </programme>
-  <programme start="20261216200000 +0900" stop="20261216221500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スパイダーマン：ホームカミング</title>
-  </programme>
-  <programme start="20261216221500 +0900" stop="20261217001000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">billboard classics YOSUKE IIDA Premium Symphonic Concert -MAESTOSO-</title>
-  </programme>
-  <programme start="20261217001000 +0900" stop="20261217022000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]アイアンマン</title>
-  </programme>
-  <programme start="20261217022000 +0900" stop="20261217043000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]スーパーマン III 電子の要塞[吹]</title>
-  </programme>
   <programme start="20261217043000 +0900" stop="20261217061500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]アバンチュール・イン・リオ</title>
   </programme>
@@ -57,5 +33,50 @@
   </programme>
   <programme start="20261217223000 +0900" stop="20261218001500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">ダリル・ホール＆ジョン・オーツ ライブ・イン・ダブリン</title>
+  </programme>
+  <programme start="20261218001500 +0900" stop="20261218021500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]蒲田行進曲</title>
+  </programme>
+  <programme start="20261218021500 +0900" stop="20261218035500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]スーパーマン４／最強の敵[吹]</title>
+  </programme>
+  <programme start="20261218035500 +0900" stop="20261218040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]放送設備定期点検のため放送を休止致します</title>
+  </programme>
+  <programme start="20261218050000 +0900" stop="20261218050500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]オープニング</title>
+  </programme>
+  <programme start="20261218050500 +0900" stop="20261218052000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261218052000 +0900" stop="20261218083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]リップヴァンウィンクルの花嫁</title>
+  </programme>
+  <programme start="20261218083000 +0900" stop="20261218093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃23[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261218093000 +0900" stop="20261218103000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[SS]ＧＣＨＱ：英国サイバー諜報局 シーズン２ ＃６［最終話］[吹]</title>
+  </programme>
+  <programme start="20261218103000 +0900" stop="20261218124500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ザ・ゴールデンステージ第12弾 熱唱！新世代ファイブスタースペシャル</title>
+  </programme>
+  <programme start="20261218124500 +0900" stop="20261218151000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]それから（１９８５）</title>
+  </programme>
+  <programme start="20261218151000 +0900" stop="20261218170000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][字]御法度</title>
+  </programme>
+  <programme start="20261218170000 +0900" stop="20261218200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]インターステラー[吹]</title>
+  </programme>
+  <programme start="20261218200000 +0900" stop="20261218210000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１６</title>
+  </programme>
+  <programme start="20261218210000 +0900" stop="20261218223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">浅井健一 GREAT SELECTION CIRCUS 2026</title>
+  </programme>
+  <programme start="20261218223000 +0900" stop="20261219003000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">大澤誉志幸 45th Anniversary Live Guest:山下久美子</title>
   </programme>
 </tv>
