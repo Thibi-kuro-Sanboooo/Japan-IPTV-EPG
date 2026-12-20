@@ -4,60 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261219060000 +0900" stop="20261219080000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]幸福の黄色いハンカチ デジタルリマスター版【モーニングシアター】</title>
-  </programme>
-  <programme start="20261219080000 +0900" stop="20261219085000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４１話</title>
-  </programme>
-  <programme start="20261219085000 +0900" stop="20261219094500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４２話</title>
-  </programme>
-  <programme start="20261219094500 +0900" stop="20261219120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ムーンレイカー[吹]</title>
-  </programme>
-  <programme start="20261219120000 +0900" stop="20261219141500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ユア・アイズ・オンリー[吹]</title>
-  </programme>
-  <programme start="20261219141500 +0900" stop="20261219163000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／オクトパシー[吹]</title>
-  </programme>
-  <programme start="20261219163000 +0900" stop="20261219184500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／美しき獲物たち[吹]</title>
-  </programme>
-  <programme start="20261219184500 +0900" stop="20261219200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">今井美樹「MIKI IMAI with NOBUO KURATA Live at Billboard LIVE TOKYO」</title>
-  </programme>
-  <programme start="20261219200000 +0900" stop="20261219223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スパイダーマン：ノー・ウェイ・ホーム</title>
-  </programme>
-  <programme start="20261219223000 +0900" stop="20261220004000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]目撃</title>
-  </programme>
-  <programme start="20261220004000 +0900" stop="20261220024500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]失楽園</title>
-  </programme>
-  <programme start="20261220024500 +0900" stop="20261220041000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">Ｃａｎｔａ Ｂｒａｓｉｌ！ ～宮沢和史、ブラジルを歌う！～</title>
-  </programme>
-  <programme start="20261220031500 +0900" stop="20261220060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]荒鷲の要塞</title>
-  </programme>
-  <programme start="20261220041000 +0900" stop="20261220064000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]戦略大作戦</title>
-  </programme>
-  <programme start="20261220064000 +0900" stop="20261220080000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">Ｃｈａｇｅ Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ６７ ｔｏ ６８</title>
-  </programme>
-  <programme start="20261220080000 +0900" stop="20261220085000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４３話</title>
-  </programme>
-  <programme start="20261220085000 +0900" stop="20261220100000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４４話</title>
-  </programme>
-  <programme start="20261220100000 +0900" stop="20261220120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★ザ・ゴールデンステージ第７弾 市川由紀乃・三山ひろし</title>
-  </programme>
   <programme start="20261220120000 +0900" stop="20261220133000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">堺正章 to MAGNETS Billboard 2026</title>
   </programme>
@@ -75,5 +21,44 @@
   </programme>
   <programme start="20261220221500 +0900" stop="20261221001500 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]モータルコンバット／ネクストラウンド</title>
+  </programme>
+  <programme start="20261221001500 +0900" stop="20261221014500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">アース・ウィンド＆ファイアー ライブ・イン・ジャパン</title>
+  </programme>
+  <programme start="20261221014500 +0900" stop="20261221040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]おくりびと</title>
+  </programme>
+  <programme start="20261221040000 +0900" stop="20261221064000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ＴＥＮＥＴ テネット[吹]</title>
+  </programme>
+  <programme start="20261221064000 +0900" stop="20261221083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">加藤登紀子ほろ酔いコンサート２０２５～６０周年感謝祭～</title>
+  </programme>
+  <programme start="20261221083000 +0900" stop="20261221093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃24[吹]【あさドラマ】</title>
+  </programme>
+  <programme start="20261221093000 +0900" stop="20261221113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ザ・ヤクザ【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
+  </programme>
+  <programme start="20261221113000 +0900" stop="20261221130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">庄野真代 50th Anniversary Special Live ～DOMESTIC MAYO LINE 2026</title>
+  </programme>
+  <programme start="20261221130000 +0900" stop="20261221150000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]最高の人生の見つけ方[吹]</title>
+  </programme>
+  <programme start="20261221150000 +0900" stop="20261221163000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ザ・ワン【3ヵ月連続！最強の男：ジェイソン・ステイサム特集】</title>
+  </programme>
+  <programme start="20261221163000 +0900" stop="20261221190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]復讐するは我にあり</title>
+  </programme>
+  <programme start="20261221190000 +0900" stop="20261221200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４５話</title>
+  </programme>
+  <programme start="20261221200000 +0900" stop="20261221220000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">スキマスイッチTOUR 2016“POPMAN'S CARNIVAL”【厳選プレミアムライブ－邦楽－】</title>
+  </programme>
+  <programme start="20261221220000 +0900" stop="20261222001500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ナイトフラワー</title>
   </programme>
 </tv>

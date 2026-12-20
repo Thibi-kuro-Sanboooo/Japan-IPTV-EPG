@@ -4,11 +4,11 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 0
-- candidate programmes: 24
-- reference programmes in candidate window: 23
-- exact channel/start/stop/title matches: 2
-- exact channel/start/stop matches: 23
-- schedule timing match rate: 95.83%
-- candidate title-exact match rate: 8.33%
-- reference title-exact coverage rate: 8.70%
+- candidate programmes: 19
+- reference programmes in candidate window: 19
+- exact channel/start/stop/title matches: 1
+- exact channel/start/stop matches: 19
+- schedule timing match rate: 100.00%
+- candidate title-exact match rate: 5.26%
+- reference title-exact coverage rate: 5.26%
 - note: BS10 official titles omit some HikariTV-style markers used by the reference.
