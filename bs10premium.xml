@@ -4,51 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261221064000 +0900" stop="20261221083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">加藤登紀子ほろ酔いコンサート２０２５～６０周年感謝祭～</title>
-  </programme>
-  <programme start="20261221083000 +0900" stop="20261221093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃24[吹]【あさドラマ】</title>
-  </programme>
-  <programme start="20261221093000 +0900" stop="20261221113000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ザ・ヤクザ【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
-  </programme>
-  <programme start="20261221113000 +0900" stop="20261221130000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">庄野真代 50th Anniversary Special Live ～DOMESTIC MAYO LINE 2026</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221150000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]最高の人生の見つけ方[吹]</title>
-  </programme>
-  <programme start="20261221150000 +0900" stop="20261221163000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ザ・ワン【3ヵ月連続！最強の男：ジェイソン・ステイサム特集】</title>
-  </programme>
-  <programme start="20261221163000 +0900" stop="20261221190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]復讐するは我にあり</title>
-  </programme>
-  <programme start="20261221190000 +0900" stop="20261221200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４５話</title>
-  </programme>
-  <programme start="20261221200000 +0900" stop="20261221220000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スキマスイッチTOUR 2016“POPMAN'S CARNIVAL”【厳選プレミアムライブ－邦楽－】</title>
-  </programme>
-  <programme start="20261221220000 +0900" stop="20261222001500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ナイトフラワー</title>
-  </programme>
-  <programme start="20261222001500 +0900" stop="20261222023000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ルーキー</title>
-  </programme>
-  <programme start="20261222023000 +0900" stop="20261222045000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">マドンナ：Ｓｔｉｃｋｙ ａｎｄ Ｓｗｅｅｔ Ｔｏｕｒ</title>
-  </programme>
-  <programme start="20261222045000 +0900" stop="20261222063000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ブリーダー（１９９９）</title>
-  </programme>
-  <programme start="20261222063000 +0900" stop="20261222083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]フルメタル・ジャケット</title>
-  </programme>
-  <programme start="20261222083000 +0900" stop="20261222093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">スパイ大作戦［HD完全版］シーズン２ ＃25[吹]【あさドラマ】</title>
-  </programme>
   <programme start="20261222093000 +0900" stop="20261222121000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映]新幹線大爆破（１９７５）</title>
   </programme>
@@ -72,5 +27,41 @@
   </programme>
   <programme start="20261222221500 +0900" stop="20261223000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">広瀬香美 ＬＩＶＥ ＷＩＮＴＥＲ ＱＵＥＥＮ ２０２６～冬の恋物語</title>
+  </programme>
+  <programme start="20261223000000 +0900" stop="20261223024500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン リターンズ</title>
+  </programme>
+  <programme start="20261223024500 +0900" stop="20261223054500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">TOTO：デビュー40周年記念ライヴ 40ツアーズ・アラウンド・ザ・サン</title>
+  </programme>
+  <programme start="20261223054500 +0900" stop="20261223074500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ディープ・ブルー（１９９９）[吹]</title>
+  </programme>
+  <programme start="20261223074500 +0900" stop="20261223093000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]残された者 －北の極地－</title>
+  </programme>
+  <programme start="20261223093000 +0900" stop="20261223113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]鉄道員（ぽっぽや）【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
+  </programme>
+  <programme start="20261223113000 +0900" stop="20261223123000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中森明菜 ビター＆スウィート（１９８５サマー・ツアー）</title>
+  </programme>
+  <programme start="20261223123000 +0900" stop="20261223145000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女</title>
+  </programme>
+  <programme start="20261223145000 +0900" stop="20261223170000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ＧＯ【報知映画賞受賞作特集～編成部が本気で選んだ傑作選～PART3】</title>
+  </programme>
+  <programme start="20261223170000 +0900" stop="20261223190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]蒲田行進曲</title>
+  </programme>
+  <programme start="20261223190000 +0900" stop="20261223200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４７話</title>
+  </programme>
+  <programme start="20261223200000 +0900" stop="20261223223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アベンジャーズ（２０１２）</title>
+  </programme>
+  <programme start="20261223223000 +0900" stop="20261224000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">河村隆一 Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ２０２６</title>
   </programme>
 </tv>

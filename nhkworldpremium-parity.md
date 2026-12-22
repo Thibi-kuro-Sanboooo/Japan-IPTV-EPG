@@ -4,15 +4,15 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 0
-- candidate programmes: 260
-- reference programmes in candidate window: 260
-- exact channel/start/stop/title matches: 249
-- candidate match rate: 95.77%
-- reference coverage rate: 95.77%
+- candidate programmes: 270
+- reference programmes in candidate window: 270
+- exact channel/start/stop/title matches: 260
+- candidate match rate: 96.30%
+- reference coverage rate: 96.30%
 
 ## Per-channel parity
 
 | Channel | Candidate | Reference | Exact | Candidate match | Reference coverage |
 |---|---:|---:|---:|---:|---:|
-| NHKワールド-PREMIUM_jp | 130 | 130 | 130 | 100.00% | 100.00% |
-| NHK-WORLD-PREMIUM_jp | 130 | 130 | 119 | 91.54% | 91.54% |
+| NHKワールド-PREMIUM_jp | 135 | 135 | 135 | 100.00% | 100.00% |
+| NHK-WORLD-PREMIUM_jp | 135 | 135 | 125 | 92.59% | 92.59% |
