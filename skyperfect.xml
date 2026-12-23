@@ -28,266 +28,41 @@
     <display-name lang="ja">スカチャン-1</display-name>
     <icon src="https://api2.bangumi.org/repix/monomedia/logo/css/logo-0006-801-75x75.png" />
   </channel>
-  <programme start="20261222093000 +0900" stop="20261222110000 +0900" channel="Pigoo_jp">
-    <title lang="ja">朝日るか「luminous～輝き～」</title>
-  </programme>
-  <programme start="20261222110000 +0900" stop="20261222130000 +0900" channel="Pigoo_jp">
-    <title lang="ja">来栖あこ「気まぐれあこニャン」</title>
-  </programme>
-  <programme start="20261222130000 +0900" stop="20261222143000 +0900" channel="Pigoo_jp">
-    <title lang="ja">江藤菜摘「となりのなっちゃん」</title>
-  </programme>
-  <programme start="20261222143000 +0900" stop="20261222173000 +0900" channel="Pigoo_jp">
-    <title lang="ja">愛萌なの「なのゆにばーす」</title>
-  </programme>
-  <programme start="20261222173000 +0900" stop="20261222200000 +0900" channel="Pigoo_jp">
-    <title lang="ja">小鳥遊くれあ「ハレンチくれあちゃん」</title>
-  </programme>
-  <programme start="20261222200000 +0900" stop="20261222220000 +0900" channel="Pigoo_jp">
-    <title lang="ja">星乃うめ「Kカップの女神」</title>
-  </programme>
-  <programme start="20261222220000 +0900" stop="20261223000000 +0900" channel="Pigoo_jp">
-    <title lang="ja">みなぽち「君とぽちの夏」</title>
-  </programme>
-  <programme start="20261223000000 +0900" stop="20261223013000 +0900" channel="Pigoo_jp">
-    <title lang="ja">松田かれん「かれん」</title>
-  </programme>
-  <programme start="20261223013000 +0900" stop="20261223040000 +0900" channel="Pigoo_jp">
-    <title lang="ja">吉野七宝実「刺激的な彼女」</title>
-  </programme>
-  <programme start="20261223040000 +0900" stop="20261223060000 +0900" channel="Pigoo_jp">
-    <title lang="ja">小野めぐ「スローな彼女」</title>
-  </programme>
-  <programme start="20261223060000 +0900" stop="20261223083000 +0900" channel="Pigoo_jp">
-    <title lang="ja">松島凪沙「なぎさの誓い」</title>
-  </programme>
-  <programme start="20261223083000 +0900" stop="20261223103000 +0900" channel="Pigoo_jp">
-    <title lang="ja">星乃うめ「Kカップの女神」</title>
-  </programme>
-  <programme start="20261223103000 +0900" stop="20261223123000 +0900" channel="Pigoo_jp">
-    <title lang="ja">青山せな「Departure」</title>
-  </programme>
-  <programme start="20261223123000 +0900" stop="20261223143000 +0900" channel="Pigoo_jp">
-    <title lang="ja">保田真愛「まいうるる」</title>
-  </programme>
-  <programme start="20261223143000 +0900" stop="20261223160000 +0900" channel="Pigoo_jp">
-    <title lang="ja">熊田曜子「Twin Venus」</title>
-  </programme>
-  <programme start="20261223160000 +0900" stop="20261223180000 +0900" channel="Pigoo_jp">
-    <title lang="ja">RaMu「ラムネード」</title>
-  </programme>
-  <programme start="20261223180000 +0900" stop="20261223200000 +0900" channel="Pigoo_jp">
-    <title lang="ja">青山ひかる「青春のひかり」</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223223000 +0900" channel="Pigoo_jp">
-    <title lang="ja">丸井桜子「さくらこのはじめて」</title>
-  </programme>
   <programme start="20261223223000 +0900" stop="20261224010000 +0900" channel="Pigoo_jp">
     <title lang="ja">鳥住奈央「築古マンションの管理人さんが可愛いわけない！」</title>
   </programme>
-  <programme start="20261222103000 +0900" stop="20261222110000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">駅旅 ～駅からはじまる物語～ #3</title>
+  <programme start="20261224010000 +0900" stop="20261224033000 +0900" channel="Pigoo_jp">
+    <title lang="ja">鈴原りこ「妄想オフィス」</title>
   </programme>
-  <programme start="20261222110000 +0900" stop="20261222113000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道キャンプ旅 #1</title>
+  <programme start="20261224033000 +0900" stop="20261224060000 +0900" channel="Pigoo_jp">
+    <title lang="ja">葉月ゆめ「Dream Vacation」</title>
   </programme>
-  <programme start="20261222113000 +0900" stop="20261222120000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
+  <programme start="20261224060000 +0900" stop="20261224083000 +0900" channel="Pigoo_jp">
+    <title lang="ja">丸井桜子「さくらこのはじめて」</title>
   </programme>
-  <programme start="20261222120000 +0900" stop="20261222123000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">極めてっ!鉄分っ!!道!DO!どお!? #4</title>
+  <programme start="20261224083000 +0900" stop="20261224103000 +0900" channel="Pigoo_jp">
+    <title lang="ja">佐々木梢「夢中にさせて」</title>
   </programme>
-  <programme start="20261222123000 +0900" stop="20261222130000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道模型の世界へようこそ #1</title>
+  <programme start="20261224103000 +0900" stop="20261224123000 +0900" channel="Pigoo_jp">
+    <title lang="ja">櫻栞「サクラサク」</title>
   </programme>
-  <programme start="20261222130000 +0900" stop="20261222133000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道模型の世界へようこそ #2</title>
+  <programme start="20261224123000 +0900" stop="20261224143000 +0900" channel="Pigoo_jp">
+    <title lang="ja">星名美津紀「Love Again」</title>
   </programme>
-  <programme start="20261222133000 +0900" stop="20261222140000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄路の旅 #27</title>
+  <programme start="20261224143000 +0900" stop="20261224163000 +0900" channel="Pigoo_jp">
+    <title lang="ja">瀬山しろ「初恋」</title>
   </programme>
-  <programme start="20261222140000 +0900" stop="20261222143000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄路の旅 #28</title>
+  <programme start="20261224163000 +0900" stop="20261224183000 +0900" channel="Pigoo_jp">
+    <title lang="ja">高橋かの「かのに恋して」</title>
   </programme>
-  <programme start="20261222143000 +0900" stop="20261222150000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
+  <programme start="20261224183000 +0900" stop="20261224200000 +0900" channel="Pigoo_jp">
+    <title lang="ja">松本都「Miyacoco」</title>
   </programme>
-  <programme start="20261222150000 +0900" stop="20261222153000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">スイーツ娘「柏原美紀」のゆるっとふわ鉄旅 #2</title>
+  <programme start="20261224200000 +0900" stop="20261224223000 +0900" channel="Pigoo_jp">
+    <title lang="ja">及川麗「ラブレイ」</title>
   </programme>
-  <programme start="20261222153000 +0900" stop="20261222160000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261222160000 +0900" stop="20261222163000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #23</title>
-  </programme>
-  <programme start="20261222163000 +0900" stop="20261222170000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #24</title>
-  </programme>
-  <programme start="20261222170000 +0900" stop="20261222173000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261222173000 +0900" stop="20261222180000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道勉強旅 #3</title>
-  </programme>
-  <programme start="20261222180000 +0900" stop="20261222183000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">柏原美紀の会津鉄道の旅</title>
-  </programme>
-  <programme start="20261222183000 +0900" stop="20261222190000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯らり鉄道 女子ふたり旅 #5</title>
-  </programme>
-  <programme start="20261222190000 +0900" stop="20261222193000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">にっぽん再発見～ローカル線で行く小さな旅～ #3</title>
-  </programme>
-  <programme start="20261222193000 +0900" stop="20261222200000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">徳永ゆうきのぐるっと歌テツ旅 #23</title>
-  </programme>
-  <programme start="20261222200000 +0900" stop="20261222203000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング ノースク</title>
-  </programme>
-  <programme start="20261222203000 +0900" stop="20261222213000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">定点鉄道風景 #9</title>
-  </programme>
-  <programme start="20261222213000 +0900" stop="20261222220000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道で巡る美しき工場夜景の世界 #3</title>
-  </programme>
-  <programme start="20261222220000 +0900" stop="20261222223000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道で巡る美しき工場夜景の世界 #4</title>
-  </programme>
-  <programme start="20261222223000 +0900" stop="20261222230000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">しおねるの鉄道幸せ美食旅 #3</title>
-  </programme>
-  <programme start="20261222230000 +0900" stop="20261222233000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">しおねるの鉄道幸せ美食旅 #4</title>
-  </programme>
-  <programme start="20261222233000 +0900" stop="20261223000000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">しおねるの鉄道幸せ美食旅 #5</title>
-  </programme>
-  <programme start="20261223000000 +0900" stop="20261223020000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">近鉄 前面展望 #4</title>
-  </programme>
-  <programme start="20261223020000 +0900" stop="20261223023000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">盲腸線～行き止まり駅の旅 #2</title>
-  </programme>
-  <programme start="20261223023000 +0900" stop="20261223030000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">TrainBox #6</title>
-  </programme>
-  <programme start="20261223030000 +0900" stop="20261223033000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">新鉄路の旅 #3</title>
-  </programme>
-  <programme start="20261223033000 +0900" stop="20261223040000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223040000 +0900" stop="20261223043000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223043000 +0900" stop="20261223050000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">地方鉄道 前面展望百選 #50</title>
-  </programme>
-  <programme start="20261223050000 +0900" stop="20261223053000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">にっぽんケーブルカー探訪 #8</title>
-  </programme>
-  <programme start="20261223053000 +0900" stop="20261223060000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223060000 +0900" stop="20261223063000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">大人の鉄道美学 #12</title>
-  </programme>
-  <programme start="20261223063000 +0900" stop="20261223070000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223070000 +0900" stop="20261223073000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">しおねるの鉄道幸せ美食旅 #10</title>
-  </programme>
-  <programme start="20261223073000 +0900" stop="20261223080000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223080000 +0900" stop="20261223083000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">駅弁女子ひとり旅 #25</title>
-  </programme>
-  <programme start="20261223083000 +0900" stop="20261223090000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223090000 +0900" stop="20261223093000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">酒 ジャーニー ～鉄道で行く呑み旅～ #7</title>
-  </programme>
-  <programme start="20261223093000 +0900" stop="20261223100000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223100000 +0900" stop="20261223103000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">旅する観光列車 ～あの絶景と絶品グルメを求めて～ #8</title>
-  </programme>
-  <programme start="20261223103000 +0900" stop="20261223110000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">駅旅 ～駅からはじまる物語～ #4</title>
-  </programme>
-  <programme start="20261223110000 +0900" stop="20261223113000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道キャンプ旅 #2</title>
-  </programme>
-  <programme start="20261223113000 +0900" stop="20261223120000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223120000 +0900" stop="20261223123000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">極めてっ!鉄分っ!!道!DO!どお!? #5</title>
-  </programme>
-  <programme start="20261223123000 +0900" stop="20261223130000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">冬の弘南鉄道</title>
-  </programme>
-  <programme start="20261223130000 +0900" stop="20261223133000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道内見ブロードキャスト・東武鉄道スペーシアX</title>
-  </programme>
-  <programme start="20261223133000 +0900" stop="20261223140000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄路の旅 #29</title>
-  </programme>
-  <programme start="20261223140000 +0900" stop="20261223143000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄路の旅 #30</title>
-  </programme>
-  <programme start="20261223143000 +0900" stop="20261223150000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223150000 +0900" stop="20261223153000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">スイーツ娘「柏原美紀」のゆるっとふわ鉄旅 #3</title>
-  </programme>
-  <programme start="20261223153000 +0900" stop="20261223160000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223160000 +0900" stop="20261223163000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #25</title>
-  </programme>
-  <programme start="20261223163000 +0900" stop="20261223170000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #26</title>
-  </programme>
-  <programme start="20261223170000 +0900" stop="20261223173000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング ノースク</title>
-  </programme>
-  <programme start="20261223173000 +0900" stop="20261223183000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">定点鉄道風景 #1</title>
-  </programme>
-  <programme start="20261223183000 +0900" stop="20261223190000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">湯らり鉄道 女子ふたり旅 #6</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223193000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">にっぽん再発見～ローカル線で行く小さな旅～ #4</title>
-  </programme>
-  <programme start="20261223193000 +0900" stop="20261223200000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">徳永ゆうきのぐるっと歌テツ旅 #24</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223203000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">テレビショッピング</title>
-  </programme>
-  <programme start="20261223203000 +0900" stop="20261223210000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道勉強旅 #1</title>
-  </programme>
-  <programme start="20261223210000 +0900" stop="20261223213000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">鉄道勉強旅 #2</title>
-  </programme>
-  <programme start="20261223213000 +0900" stop="20261223220000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">酒 ジャーニー ～鉄道で行く呑み旅～ #9</title>
-  </programme>
-  <programme start="20261223220000 +0900" stop="20261223223000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">酒 ジャーニー ～鉄道で行く呑み旅～ #10</title>
-  </programme>
-  <programme start="20261223223000 +0900" stop="20261223230000 +0900" channel="鉄道チャンネル_jp">
-    <title lang="ja">駅旅 ～駅からはじまる物語～ #11</title>
+  <programme start="20261224223000 +0900" stop="20261225003000 +0900" channel="Pigoo_jp">
+    <title lang="ja">松岡凛「小麦色のヴィーナス」</title>
   </programme>
   <programme start="20261223230000 +0900" stop="20261223233000 +0900" channel="鉄道チャンネル_jp">
     <title lang="ja">駅旅 ～駅からはじまる物語～ #12</title>
@@ -295,182 +70,131 @@
   <programme start="20261223233000 +0900" stop="20261224000000 +0900" channel="鉄道チャンネル_jp">
     <title lang="ja">駅旅 ～駅からはじまる物語～ #13</title>
   </programme>
-  <programme start="20261222100000 +0900" stop="20261222110000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歴代ヒットソング vol.2-歌詞有～Mコレ</title>
+  <programme start="20261224000000 +0900" stop="20261224020000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">南海電鉄 前面展望 南海線</title>
   </programme>
-  <programme start="20261222110000 +0900" stop="20261222113000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気ソロアーティスト vol.1～Mコレ</title>
+  <programme start="20261224020000 +0900" stop="20261224023000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">盲腸線～行き止まり駅の旅 #3</title>
   </programme>
-  <programme start="20261222113000 +0900" stop="20261222120000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224023000 +0900" stop="20261224030000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">TrainBox #7</title>
   </programme>
-  <programme start="20261222120000 +0900" stop="20261222130000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">人気女性アーティスト vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224030000 +0900" stop="20261224033000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">新鉄路の旅 #4</title>
   </programme>
-  <programme start="20261222130000 +0900" stop="20261222140000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歴代ヒットソング vol.3-歌詞有～Mコレ</title>
+  <programme start="20261224033000 +0900" stop="20261224040000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222140000 +0900" stop="20261222143000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224040000 +0900" stop="20261224043000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222143000 +0900" stop="20261222150000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">ワンダフルシネマライフ-映画・エンタメ情報便- #24</title>
+  <programme start="20261224043000 +0900" stop="20261224050000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">地方鉄道 前面展望百選 #1</title>
   </programme>
-  <programme start="20261222150000 +0900" stop="20261222153000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気ドラマ&amp;映画主題歌 vol.2～Mコレ</title>
+  <programme start="20261224050000 +0900" stop="20261224053000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">にっぽんケーブルカー探訪 #9</title>
   </programme>
-  <programme start="20261222153000 +0900" stop="20261222160000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">WATWING スペシャル</title>
+  <programme start="20261224053000 +0900" stop="20261224060000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222160000 +0900" stop="20261222163000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">BUDDiiS スペシャル</title>
+  <programme start="20261224060000 +0900" stop="20261224063000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">大人の鉄道美学 #13</title>
   </programme>
-  <programme start="20261222163000 +0900" stop="20261222170000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">原因は自分にある。 スペシャル</title>
+  <programme start="20261224063000 +0900" stop="20261224070000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222170000 +0900" stop="20261222173000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">ONE N' ONLY スペシャル</title>
+  <programme start="20261224070000 +0900" stop="20261224073000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">しおねるの鉄道幸せ美食旅 #11</title>
   </programme>
-  <programme start="20261222173000 +0900" stop="20261222180000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">SUPER★DRAGON スペシャル</title>
+  <programme start="20261224073000 +0900" stop="20261224080000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222180000 +0900" stop="20261222183000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]M!LK スペシャル(9月放送分)</title>
+  <programme start="20261224080000 +0900" stop="20261224083000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">駅弁女子ひとり旅 #26</title>
   </programme>
-  <programme start="20261222183000 +0900" stop="20261222190000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]超特急 スペシャル(5月放送分)</title>
+  <programme start="20261224083000 +0900" stop="20261224090000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222190000 +0900" stop="20261222200000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">人気男性アーティスト vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224090000 +0900" stop="20261224093000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">酒 ジャーニー ～鉄道で行く呑み旅～ #8</title>
   </programme>
-  <programme start="20261222200000 +0900" stop="20261222203000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">GAN (岩田剛典) スペシャル</title>
+  <programme start="20261224093000 +0900" stop="20261224100000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222203000 +0900" stop="20261222210000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]中島健人 スペシャル(8月放送分)</title>
+  <programme start="20261224100000 +0900" stop="20261224103000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">旅する観光列車 ～あの絶景と絶品グルメを求めて～ #9</title>
   </programme>
-  <programme start="20261222210000 +0900" stop="20261222213000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">☆SUPER★DRAGON スペシャル(インタビュー)</title>
+  <programme start="20261224103000 +0900" stop="20261224110000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">駅旅 ～駅からはじまる物語～ #5</title>
   </programme>
-  <programme start="20261222213000 +0900" stop="20261222220000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]A.B.C-Z スペシャル(10月放送分)</title>
+  <programme start="20261224110000 +0900" stop="20261224113000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">鉄道キャンプ旅 #3</title>
   </programme>
-  <programme start="20261222220000 +0900" stop="20261222224000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Travis Japan スペシャル</title>
+  <programme start="20261224113000 +0900" stop="20261224120000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261222224000 +0900" stop="20261222230000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Mコレぷち #16</title>
+  <programme start="20261224120000 +0900" stop="20261224123000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">極めてっ!鉄分っ!!道!DO!どお!? #6</title>
   </programme>
-  <programme start="20261222230000 +0900" stop="20261223000000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]SixTONES スペシャル(9月放送分)</title>
+  <programme start="20261224123000 +0900" stop="20261224133000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">定点鉄道風景 #2</title>
   </programme>
-  <programme start="20261223000000 +0900" stop="20261223010000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">アゲてこ！アップチューン vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224133000 +0900" stop="20261224140000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">鉄路の旅 #31</title>
   </programme>
-  <programme start="20261223010000 +0900" stop="20261223020000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歴代ヒットソング vol.4-歌詞有～Mコレ</title>
+  <programme start="20261224140000 +0900" stop="20261224143000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">鉄路の旅 #32</title>
   </programme>
-  <programme start="20261223020000 +0900" stop="20261223030000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">踊りたくなる♪ダンスチューン vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224143000 +0900" stop="20261224150000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261223030000 +0900" stop="20261223033000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">一緒に歌おう！歌詞有りMV vol.12～Mコレ</title>
+  <programme start="20261224150000 +0900" stop="20261224153000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">スイーツ娘「柏原美紀」のゆるっとふわ鉄旅 #4</title>
   </programme>
-  <programme start="20261223033000 +0900" stop="20261223040000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">一緒に歌おう！歌詞有りMV vol.13～Mコレ</title>
+  <programme start="20261224153000 +0900" stop="20261224160000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261223040000 +0900" stop="20261223050000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">踊りたくなる♪ダンスチューン vol.2-歌詞有～Mコレ</title>
+  <programme start="20261224160000 +0900" stop="20261224163000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #27</title>
   </programme>
-  <programme start="20261223050000 +0900" stop="20261223060000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">絶対盛り上がるカラオケソング vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224163000 +0900" stop="20261224170000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">湯めぐり鉄道 ～温泉といやしの旅～ #28</title>
   </programme>
-  <programme start="20261223060000 +0900" stop="20261223070000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">人気女性アーティスト vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224170000 +0900" stop="20261224173000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング</title>
   </programme>
-  <programme start="20261223070000 +0900" stop="20261223073000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気ドラマ&amp;映画主題歌 vol.1～Mコレ</title>
+  <programme start="20261224173000 +0900" stop="20261224183000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">鉄道勉強旅 #4</title>
   </programme>
-  <programme start="20261223073000 +0900" stop="20261223080000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気ドラマ&amp;映画主題歌 vol.2～Mコレ</title>
+  <programme start="20261224183000 +0900" stop="20261224190000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">湯らり鉄道 女子ふたり旅 #7</title>
   </programme>
-  <programme start="20261223080000 +0900" stop="20261223090000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">圧巻の歌唱力！ソロアーティスト vol.1-歌詞有～Mコレ</title>
+  <programme start="20261224190000 +0900" stop="20261224193000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">にっぽん再発見～ローカル線で行く小さな旅～ #5</title>
   </programme>
-  <programme start="20261223090000 +0900" stop="20261223093000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224193000 +0900" stop="20261224200000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">徳永ゆうきのぐるっと歌テツ旅 #25</title>
   </programme>
-  <programme start="20261223093000 +0900" stop="20261223100000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気ソロアーティスト vol.2～Mコレ</title>
+  <programme start="20261224200000 +0900" stop="20261224203000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">テレビショッピング ノースク</title>
   </programme>
-  <programme start="20261223100000 +0900" stop="20261223103000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224203000 +0900" stop="20261224213000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">定点鉄道風景 #1</title>
   </programme>
-  <programme start="20261223103000 +0900" stop="20261223110000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気グループ＆ユニット vol.2～Mコレ</title>
+  <programme start="20261224213000 +0900" stop="20261224220000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">エネルギー充電！！青春18きっぷで行くのんびり癒され女子2人旅 【前編】</title>
   </programme>
-  <programme start="20261223110000 +0900" stop="20261223113000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224220000 +0900" stop="20261224223000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">エネルギー充電！！青春18きっぷで行くのんびり癒され女子2人旅 【後編】</title>
   </programme>
-  <programme start="20261223113000 +0900" stop="20261223120000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気アニメソング vol.1～Mコレ</title>
+  <programme start="20261224223000 +0900" stop="20261224230000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">駅弁女子ひとり旅 #24</title>
   </programme>
-  <programme start="20261223120000 +0900" stop="20261223130000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">L'Arc-en-Ciel スペシャル</title>
+  <programme start="20261224230000 +0900" stop="20261224233000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">駅弁女子ひとり旅 #25</title>
   </programme>
-  <programme start="20261223130000 +0900" stop="20261223134000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Da-iCE スペシャル</title>
-  </programme>
-  <programme start="20261223134000 +0900" stop="20261223140000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Mコレぷち #17</title>
-  </programme>
-  <programme start="20261223140000 +0900" stop="20261223143000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">TREASURE スペシャル</title>
-  </programme>
-  <programme start="20261223143000 +0900" stop="20261223150000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">歌詞有り！人気アニメソング vol.2～Mコレ</title>
-  </programme>
-  <programme start="20261223150000 +0900" stop="20261223160000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">ラブラブ K-POP 12月放送分</title>
-  </programme>
-  <programme start="20261223160000 +0900" stop="20261223164000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Stray Kids スペシャル</title>
-  </programme>
-  <programme start="20261223164000 +0900" stop="20261223170000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Mコレぷち #13</title>
-  </programme>
-  <programme start="20261223170000 +0900" stop="20261223180000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[無料]ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
-  </programme>
-  <programme start="20261223180000 +0900" stop="20261223190000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[無料]ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223193000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">情報番組</title>
-  </programme>
-  <programme start="20261223193000 +0900" stop="20261223195500 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">新譜紹介 New Order</title>
-  </programme>
-  <programme start="20261223195500 +0900" stop="20261223200000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Billboard Japan インフォメーション</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223204000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]&amp;TEAM スペシャル(10月放送分)</title>
-  </programme>
-  <programme start="20261223204000 +0900" stop="20261223210000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">Mコレぷち #18</title>
-  </programme>
-  <programme start="20261223210000 +0900" stop="20261223213000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">[ア]aoen スペシャル(4月放送分)</title>
-  </programme>
-  <programme start="20261223213000 +0900" stop="20261223220000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">aoen スペシャル ～青色まるわかり大作戦！～ -前編-</title>
-  </programme>
-  <programme start="20261223220000 +0900" stop="20261223223000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">aoen スペシャル ～青色まるわかり大作戦！～ -後編-</title>
-  </programme>
-  <programme start="20261223223000 +0900" stop="20261223230000 +0900" channel="ミュージック・ジャパンTV_jp">
-    <title lang="ja">一緒に歌おう！歌詞有りMV vol.19～Mコレ</title>
+  <programme start="20261224233000 +0900" stop="20261225000000 +0900" channel="鉄道チャンネル_jp">
+    <title lang="ja">駅弁女子ひとり旅 #26</title>
   </programme>
   <programme start="20261223230000 +0900" stop="20261223234000 +0900" channel="ミュージック・ジャパンTV_jp">
     <title lang="ja">☆back number スペシャル</title>
@@ -478,406 +202,349 @@
   <programme start="20261223234000 +0900" stop="20261224000000 +0900" channel="ミュージック・ジャパンTV_jp">
     <title lang="ja">Mコレぷち #14</title>
   </programme>
-  <programme start="20261222102000 +0900" stop="20261222120000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">日本統一75</title>
+  <programme start="20261224000000 +0900" stop="20261224040000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">☆アニメテーマソング2026～推しと駆け抜けた日々</title>
   </programme>
-  <programme start="20261222120000 +0900" stop="20261222130000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">スノーピアサー シーズン1 第5話</title>
+  <programme start="20261224040000 +0900" stop="20261224050000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">アニメ大好き！濃厚アニソン カウントダウン</title>
   </programme>
-  <programme start="20261222130000 +0900" stop="20261222140000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">ハウス・オブ・カード 野望の階段 シーズン1 第5話</title>
+  <programme start="20261224050000 +0900" stop="20261224060000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[無料]ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
   </programme>
-  <programme start="20261222140000 +0900" stop="20261222143000 +0900" channel="V-パラダイス_jp">
+  <programme start="20261224060000 +0900" stop="20261224070000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[無料]ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
+  </programme>
+  <programme start="20261224070000 +0900" stop="20261224073000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">歌詞有り！人気ドラマ&amp;映画主題歌 vol.2～Mコレ</title>
+  </programme>
+  <programme start="20261224073000 +0900" stop="20261224080000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">歌詞有り！人気ドラマ&amp;映画主題歌 vol.3～Mコレ</title>
+  </programme>
+  <programme start="20261224080000 +0900" stop="20261224090000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">人気男性アーティスト vol.1-歌詞有～Mコレ</title>
+  </programme>
+  <programme start="20261224090000 +0900" stop="20261224110000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">最新！カウントダウン TOP20</title>
+  </programme>
+  <programme start="20261224110000 +0900" stop="20261224113000 +0900" channel="ミュージック・ジャパンTV_jp">
     <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261222143000 +0900" stop="20261222145000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">サウナ美女図鑑 ＃3</title>
+  <programme start="20261224113000 +0900" stop="20261224120000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">歌詞有り！泣きたい心に寄り添うバラード Vol.1～Mコレ</title>
   </programme>
-  <programme start="20261222145000 +0900" stop="20261222163000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">影と呼ばれた男たち</title>
+  <programme start="20261224120000 +0900" stop="20261224130000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">吉井和哉～ミュージック・ジャパンTVプレミアム</title>
   </programme>
-  <programme start="20261222163000 +0900" stop="20261222173000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">どうにか貧乏家族 ＃275</title>
+  <programme start="20261224130000 +0900" stop="20261224140000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">T.M.Revolution×西川貴教 スペシャル</title>
   </programme>
-  <programme start="20261222173000 +0900" stop="20261222180000 +0900" channel="V-パラダイス_jp">
+  <programme start="20261224140000 +0900" stop="20261224144000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">椎名林檎 スペシャル</title>
+  </programme>
+  <programme start="20261224144000 +0900" stop="20261224150000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">Mコレぷち #18</title>
+  </programme>
+  <programme start="20261224150000 +0900" stop="20261224154000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">スピッツ～ミュージック・ジャパンTVプレミアム</title>
+  </programme>
+  <programme start="20261224154000 +0900" stop="20261224160000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">Mコレぷち #19</title>
+  </programme>
+  <programme start="20261224160000 +0900" stop="20261224163000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">Do As Infinity スペシャル</title>
+  </programme>
+  <programme start="20261224163000 +0900" stop="20261224170000 +0900" channel="ミュージック・ジャパンTV_jp">
     <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261222180000 +0900" stop="20261222190000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">あずぱち！～吾妻橋ぱちプロダクション外伝～ ＃125</title>
+  <programme start="20261224170000 +0900" stop="20261224173000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">水樹奈々 スペシャル</title>
   </programme>
-  <programme start="20261222190000 +0900" stop="20261222210000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">ザ・ガンマン</title>
+  <programme start="20261224173000 +0900" stop="20261224180000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]あいみょん スペシャル(9月放送分)</title>
   </programme>
-  <programme start="20261222210000 +0900" stop="20261222230000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">難波金融伝 ミナミの帝王29 闇の代理人</title>
+  <programme start="20261224180000 +0900" stop="20261224183000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]上白石萌音 スペシャル(9月放送分)</title>
   </programme>
-  <programme start="20261222230000 +0900" stop="20261223002000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">家族遊戯～家庭教師は見た!～</title>
-  </programme>
-  <programme start="20261223002000 +0900" stop="20261223023000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">玉木璃子 Graceful</title>
-  </programme>
-  <programme start="20261223023000 +0900" stop="20261223040000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">揉めよドラゴン 炎の爆乳三番勝負</title>
-  </programme>
-  <programme start="20261223040000 +0900" stop="20261223053000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">ミッドナイト・シンデレラ キュートで淫らな夜の妖艶美女</title>
-  </programme>
-  <programme start="20261223053000 +0900" stop="20261223060000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">人妻の忍耐</title>
-  </programme>
-  <programme start="20261223060000 +0900" stop="20261223080000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">谷碧 アジュール</title>
-  </programme>
-  <programme start="20261223080000 +0900" stop="20261223090000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">パチスロキャノンボール season3 ＃4</title>
-  </programme>
-  <programme start="20261223090000 +0900" stop="20261223100000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">男ともだち ＃18</title>
-  </programme>
-  <programme start="20261223100000 +0900" stop="20261223103000 +0900" channel="V-パラダイス_jp">
+  <programme start="20261224183000 +0900" stop="20261224190000 +0900" channel="ミュージック・ジャパンTV_jp">
     <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261223103000 +0900" stop="20261223113000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">海賊王船長タック season.11 ＃21</title>
+  <programme start="20261224190000 +0900" stop="20261224200000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]福山雅治～ミュージック・ジャパンTVプレミアム(9月放送分)</title>
   </programme>
-  <programme start="20261223113000 +0900" stop="20261223120000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224200000 +0900" stop="20261224210000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">歴代ヒットソング vol.2-歌詞有～Mコレ</title>
   </programme>
-  <programme start="20261223120000 +0900" stop="20261223130000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">スノーピアサー シーズン1 第6話</title>
+  <programme start="20261224210000 +0900" stop="20261224220000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]浜田省吾～ミュージック・ジャパンTVプレミアム(5月放送分)</title>
   </programme>
-  <programme start="20261223130000 +0900" stop="20261223140000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">ハウス・オブ・カード 野望の階段 シーズン1 第6話</title>
+  <programme start="20261224220000 +0900" stop="20261224223000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]尾崎豊～ミュージック・ジャパンTVプレミアム(6月放送分)</title>
   </programme>
-  <programme start="20261223140000 +0900" stop="20261223143000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">情報番組</title>
+  <programme start="20261224223000 +0900" stop="20261224230000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">[ア]山下達郎～ミュージック・ジャパンTVプレミアム(10月放送分)</title>
   </programme>
-  <programme start="20261223143000 +0900" stop="20261223145000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">サウナ美女図鑑 ＃4</title>
-  </programme>
-  <programme start="20261223145000 +0900" stop="20261223163000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">日本統一75</title>
-  </programme>
-  <programme start="20261223163000 +0900" stop="20261223173000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">海賊王船長タック season.14 ＃8</title>
-  </programme>
-  <programme start="20261223173000 +0900" stop="20261223180000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">情報番組</title>
-  </programme>
-  <programme start="20261223180000 +0900" stop="20261223190000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">どうにか貧乏家族 ＃142</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223210000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">難波金融伝 ミナミの帝王29 闇の代理人</title>
-  </programme>
-  <programme start="20261223210000 +0900" stop="20261223220000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">パチンコキャノンボール season33 ＃6（終）</title>
-  </programme>
-  <programme start="20261223220000 +0900" stop="20261223230000 +0900" channel="V-パラダイス_jp">
-    <title lang="ja">男と女の狂詩曲 ＃42</title>
+  <programme start="20261224230000 +0900" stop="20261225000000 +0900" channel="ミュージック・ジャパンTV_jp">
+    <title lang="ja">☆-真天地開闢集団-ジグザグ スペシャル</title>
   </programme>
   <programme start="20261223230000 +0900" stop="20261224011000 +0900" channel="V-パラダイス_jp">
     <title lang="ja">麻雀最強戦2024 読みの神髄 決勝卓</title>
   </programme>
-  <programme start="20261222100000 +0900" stop="20261222110000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ＳＥＸ禁止の女性用風俗で処女喪失する美人お嬢様女子大生</title>
+  <programme start="20261224011000 +0900" stop="20261224023000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">家族遊戯～家庭教師は見た!～</title>
   </programme>
-  <programme start="20261222110000 +0900" stop="20261222120000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">人妻訪問マッサージは頼めばヌキ以上の行為も④</title>
+  <programme start="20261224023000 +0900" stop="20261224035000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">人妻女教師 禁断の青い性</title>
   </programme>
-  <programme start="20261222120000 +0900" stop="20261222130000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">フェチキングｖｏｌ．５ 制服マニア</title>
+  <programme start="20261224035000 +0900" stop="20261224060000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">朝比奈祐未 堕天使ユミ</title>
   </programme>
-  <programme start="20261222130000 +0900" stop="20261222140000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ちょっとエッチな女の子・すみれちゃん２５歳と一泊旅行</title>
+  <programme start="20261224060000 +0900" stop="20261224070000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">パチスロキャノンボール season3 ＃5</title>
   </programme>
-  <programme start="20261222140000 +0900" stop="20261222150000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">デカ尻・かなえちゃんが初めてエッチ動画に出演！</title>
+  <programme start="20261224070000 +0900" stop="20261224080000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">パチンコキャノンボール season33 ＃6（終）</title>
   </programme>
-  <programme start="20261222150000 +0900" stop="20261222160000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">フェチキングｖｏｌ．３ 電ママニア</title>
+  <programme start="20261224080000 +0900" stop="20261224083000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261222160000 +0900" stop="20261222170000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">こっそりデリヘルで働いていた美人上司に本●強要（１０）</title>
+  <programme start="20261224083000 +0900" stop="20261224093000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">男と女の狂詩曲 ＃42</title>
   </programme>
-  <programme start="20261222170000 +0900" stop="20261222180000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">親友の可愛い彼女を自慢の巨根で寝盗りＳＥＸ</title>
+  <programme start="20261224093000 +0900" stop="20261224100000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261222180000 +0900" stop="20261222190000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ここみちゃんとわかなちゃんの個人撮影でパコる</title>
+  <programme start="20261224100000 +0900" stop="20261224120000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">三代目代行5</title>
   </programme>
-  <programme start="20261222190000 +0900" stop="20261222200000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">某足つぼマッサージ店に通う主婦たちがクンニで絶頂（４）</title>
+  <programme start="20261224120000 +0900" stop="20261224130000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">スノーピアサー シーズン1 第7話</title>
   </programme>
-  <programme start="20261222200000 +0900" stop="20261222210000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">皮膚科の美人先生にアレを見せつけ挑発した結果⑪</title>
+  <programme start="20261224130000 +0900" stop="20261224140000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">ハウス・オブ・カード 野望の階段 シーズン1 第7話</title>
   </programme>
-  <programme start="20261222210000 +0900" stop="20261222220000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">美人すぎる泌尿器科医にフル勃起チ●ポを見せつければ…</title>
+  <programme start="20261224140000 +0900" stop="20261224143000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261222220000 +0900" stop="20261222230000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">スレンダー巨乳三十路美女！ビジホの女性マッサージ師１２</title>
+  <programme start="20261224143000 +0900" stop="20261224145000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">サウナ美女図鑑 ＃5</title>
   </programme>
-  <programme start="20261222230000 +0900" stop="20261223000000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">帰宅直後の玄関で汚された女の子たち（２）</title>
+  <programme start="20261224145000 +0900" stop="20261224165000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">ザ・ガンマン</title>
   </programme>
-  <programme start="20261223000000 +0900" stop="20261223010000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">素人女性で潮吹き検証！デカいケツほど大量に潮を吹く！２</title>
+  <programme start="20261224165000 +0900" stop="20261224172000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">情報番組</title>
   </programme>
-  <programme start="20261223010000 +0900" stop="20261223020000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">無防備な近所の奥さんがＢＢＱ中にパンチラ＆胸チラ</title>
+  <programme start="20261224172000 +0900" stop="20261224193000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">麻雀最強戦2024 読みの神髄 決勝卓</title>
   </programme>
-  <programme start="20261223020000 +0900" stop="20261223030000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">巨乳奥さんが働く夫婦経営の美容室で旦那にバレずにＳＥＸ</title>
+  <programme start="20261224193000 +0900" stop="20261224210000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">影と呼ばれた男たち</title>
   </programme>
-  <programme start="20261223030000 +0900" stop="20261223040000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">誰もがムラムラするデカパイ熟女５人！⑤</title>
+  <programme start="20261224210000 +0900" stop="20261224220000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">海賊王船長タック season.11 ＃22</title>
   </programme>
-  <programme start="20261223040000 +0900" stop="20261223050000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ＳＥＸ大好きどスケベ看護師が俺のデカチンを求めて</title>
+  <programme start="20261224220000 +0900" stop="20261224230000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">舟券列島～多摩川 ＃4</title>
   </programme>
-  <programme start="20261223050000 +0900" stop="20261223060000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">一風変わった特徴の風俗店で働く女たち５人</title>
-  </programme>
-  <programme start="20261223060000 +0900" stop="20261223070000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">被害者１０人猥褻マッサージで犯られました５</title>
-  </programme>
-  <programme start="20261223070000 +0900" stop="20261223080000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">特選デカパイ女５人！激震パコパコ映像⑩</title>
-  </programme>
-  <programme start="20261223080000 +0900" stop="20261223090000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">美容室のおばちゃん５人！むせ返るほどの…</title>
-  </programme>
-  <programme start="20261223090000 +0900" stop="20261223100000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">一風変わった特徴の風俗店で働く女たち５人</title>
-  </programme>
-  <programme start="20261223100000 +0900" stop="20261223110000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">こっそりデリヘルで働いていた美人上司に本●強要（１０）</title>
-  </programme>
-  <programme start="20261223110000 +0900" stop="20261223120000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">肉感的なカラダを持て余す五十路熟女の淫らな遊戯（２）</title>
-  </programme>
-  <programme start="20261223120000 +0900" stop="20261223130000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ここみちゃんとわかなちゃんの個人撮影でパコる</title>
-  </programme>
-  <programme start="20261223130000 +0900" stop="20261223140000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">ミラクルひかる／ミラクルジュース</title>
-  </programme>
-  <programme start="20261223140000 +0900" stop="20261223150000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">皮膚科の美人先生にアレを見せつけ挑発した結果⑪</title>
-  </programme>
-  <programme start="20261223150000 +0900" stop="20261223160000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">性感マッサージで浴衣美人を徹底的に昇天させる（１）</title>
-  </programme>
-  <programme start="20261223160000 +0900" stop="20261223170000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">フェチキングｖｏｌ．５ 制服マニア</title>
-  </programme>
-  <programme start="20261223170000 +0900" stop="20261223180000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">デカ尻・かなえちゃんが初めてエッチ動画に出演！</title>
-  </programme>
-  <programme start="20261223180000 +0900" stop="20261223190000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">誰もがムラムラするデカパイ熟女５人！⑤</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223200000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">勃起を弄ぶドＳ美人エステティシャンとＳＥＸしてアヒアヒ</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223210000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">寝取られた熟女人妻たちが快楽を貪る瞬間</title>
-  </programme>
-  <programme start="20261223210000 +0900" stop="20261223220000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">エチエチ爆乳を自宅を訪れた男性作業員たちに見せつけ露出</title>
-  </programme>
-  <programme start="20261223220000 +0900" stop="20261223230000 +0900" channel="ヌーヴェルパラダイス_jp">
-    <title lang="ja">街頭ナンパ「アナタのおっぱい見せて下さい！」２（１６）</title>
+  <programme start="20261224230000 +0900" stop="20261225014000 +0900" channel="V-パラダイス_jp">
+    <title lang="ja">桜木美緒 桜木ちゃんはちょっぴり不器用</title>
   </programme>
   <programme start="20261223230000 +0900" stop="20261224000000 +0900" channel="ヌーヴェルパラダイス_jp">
     <title lang="ja">ちょっとエッチな女の子・こはるちゃん２１歳と一泊旅行</title>
   </programme>
-  <programme start="20261222083000 +0900" stop="20261222133000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">いまアツいボーイズ＆ガールズグループ大集結！ 一挙5時間！</title>
+  <programme start="20261224000000 +0900" stop="20261224010000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">現役女子大生のどきどきソープ初出勤！</title>
   </programme>
-  <programme start="20261222133000 +0900" stop="20261222150000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">2026 年間 韓ON! Countdown 20</title>
+  <programme start="20261224010000 +0900" stop="20261224020000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">人妻訪問マッサージは頼めばヌキ以上の行為も④</title>
   </programme>
-  <programme start="20261222150000 +0900" stop="20261222153000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">歴代カラオケスーパーヒッツ【歌詞入り】</title>
+  <programme start="20261224020000 +0900" stop="20261224030000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">むっつりスケベなパーカー女子が初めてエッチ動画に出演！</title>
   </programme>
-  <programme start="20261222153000 +0900" stop="20261222163000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">歴代名曲コレクション【歌詞入り】#2</title>
+  <programme start="20261224030000 +0900" stop="20261224040000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">ちょっとエッチな女の子・すみれちゃん２５歳と一泊旅行</title>
   </programme>
-  <programme start="20261222163000 +0900" stop="20261222183000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">2026 年間 J-POP最強カウントダウン20＜アルバム編＞【歌詞入り】</title>
+  <programme start="20261224040000 +0900" stop="20261224050000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">巨乳奥さんが働く夫婦経営の美容室で旦那にバレずにＳＥＸ</title>
   </programme>
-  <programme start="20261222183000 +0900" stop="20261222190000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">あのころK-POPヒッツ! 2019年</title>
+  <programme start="20261224050000 +0900" stop="20261224060000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">美女１０人の本気オナニーを覗き見！（５）</title>
   </programme>
-  <programme start="20261222190000 +0900" stop="20261222200000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">K-POP スーパーヒッツ! ガールズグループ編</title>
+  <programme start="20261224060000 +0900" stop="20261224070000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">ヌーパラ永久保存版セクシー映像ベスト１０</title>
   </programme>
-  <programme start="20261222200000 +0900" stop="20261222220000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">人気歌詞カウントダウン 20【歌詞入り】</title>
+  <programme start="20261224070000 +0900" stop="20261224080000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">スレンダー巨乳三十路美女！ビジホの女性マッサージ師１２</title>
   </programme>
-  <programme start="20261222220000 +0900" stop="20261222223000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">MATSURI特番『ふらっとMATSURIと途中下車』#1</title>
+  <programme start="20261224080000 +0900" stop="20261224090000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">一風変わった特徴の風俗店で働く女たち５人</title>
   </programme>
-  <programme start="20261222223000 +0900" stop="20261222230000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">今推したい! エムオン!おすすめMV特集 #32</title>
+  <programme start="20261224090000 +0900" stop="20261224100000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">美女１０人の本気オナニーを覗き見！（５）</title>
   </programme>
-  <programme start="20261222230000 +0900" stop="20261223000000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">Snow Man MV特集</title>
+  <programme start="20261224100000 +0900" stop="20261224110000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">早漏イチモツを寸止め治療で改善してくれる美人女医②</title>
   </programme>
-  <programme start="20261223000000 +0900" stop="20261223010000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">あのころヒッツ! 2002年</title>
+  <programme start="20261224110000 +0900" stop="20261224120000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">巨乳奥さんが働く夫婦経営の美容室で旦那にバレずにＳＥＸ</title>
   </programme>
-  <programme start="20261223010000 +0900" stop="20261223020000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">夜の!最強エムオン! ヒッツ▼FRUITS ZIPPER 他</title>
+  <programme start="20261224120000 +0900" stop="20261224130000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">誰もがムラムラするデカパイ熟女５人！⑤</title>
   </programme>
-  <programme start="20261223020000 +0900" stop="20261223033000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">SBS人気歌謡 ベストセレクション 2012年編 #11▼東方神起、B1A4 他</title>
+  <programme start="20261224130000 +0900" stop="20261224133000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">パンチラこれくしょん～無防備女子の生パン●撮動画（１）</title>
   </programme>
-  <programme start="20261223033000 +0900" stop="20261223043000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">夜の!最強エムオン! ヒッツ▼WANIMA 他</title>
+  <programme start="20261224133000 +0900" stop="20261224140000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">画面の女の子と本当にシテいるかのような…</title>
   </programme>
-  <programme start="20261223043000 +0900" stop="20261223050000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">ベストライブセレクション #98</title>
+  <programme start="20261224140000 +0900" stop="20261224150000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">フェチキングｖｏｌ．５ 制服マニア</title>
   </programme>
-  <programme start="20261223050000 +0900" stop="20261223060000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">最新最強! 歌えるヒッツ【歌詞入り】▼Vaundy 他</title>
+  <programme start="20261224150000 +0900" stop="20261224160000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">親友の可愛い彼女を自慢の巨根で寝盗りＳＥＸ</title>
   </programme>
-  <programme start="20261223060000 +0900" stop="20261223070000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">令和のヒットソングメドレー #3▼CUTIE STREET、MISAMO、ヨルシカ 他</title>
+  <programme start="20261224160000 +0900" stop="20261224170000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">人妻訪問マッサージは頼めばヌキ以上の行為も④</title>
   </programme>
-  <programme start="20261223070000 +0900" stop="20261223080000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">パパとママの青春バラード</title>
+  <programme start="20261224170000 +0900" stop="20261224180000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">フェチキングｖｏｌ．３ 電ママニア</title>
   </programme>
-  <programme start="20261223080000 +0900" stop="20261223083000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">あのころドラマヒッツ! 2008年</title>
+  <programme start="20261224180000 +0900" stop="20261224190000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">ちょっとエッチな女の子・すみれちゃん２５歳と一泊旅行</title>
   </programme>
-  <programme start="20261223083000 +0900" stop="20261223130000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">2026 年間 J-POP最強カウントダウン50＜シングル編＞【歌詞入り】</title>
+  <programme start="20261224190000 +0900" stop="20261224200000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">美人すぎる泌尿器科医にフル勃起チ●ポを見せつければ…</title>
   </programme>
-  <programme start="20261223130000 +0900" stop="20261223133000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">歴代カラオケスーパーヒッツ【歌詞入り】</title>
+  <programme start="20261224200000 +0900" stop="20261224210000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">街頭シ●ウト熟女ナンパ「アナタのおっぱい見せて下さい」</title>
   </programme>
-  <programme start="20261223133000 +0900" stop="20261223150000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">SBS人気歌謡 ベストセレクション 2012年編 #12▼東方神起、Secret 他</title>
+  <programme start="20261224210000 +0900" stop="20261224220000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">無防備な近所の奥さんがＢＢＱ中にパンチラ＆胸チラ</title>
   </programme>
-  <programme start="20261223150000 +0900" stop="20261223153000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">歴代カラオケスーパーヒッツ【歌詞入り】</title>
+  <programme start="20261224220000 +0900" stop="20261224230000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">素人女性で潮吹き検証！デカいケツほど大量に潮を吹く！２</title>
   </programme>
-  <programme start="20261223153000 +0900" stop="20261223163000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">歴代名曲コレクション【歌詞入り】#3</title>
-  </programme>
-  <programme start="20261223163000 +0900" stop="20261223183000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">LINE MUSICカウントダウン20</title>
-  </programme>
-  <programme start="20261223183000 +0900" stop="20261223190000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">あのころK-POPヒッツ! 2020年</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223200000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">2026 K-POPベストヒットセレクション▼ILLIT、BTS 他</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223220000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">Apple Music カウントダウン 20【歌詞入り】</title>
-  </programme>
-  <programme start="20261223220000 +0900" stop="20261223230000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
-    <title lang="ja">大人のための名曲セレクション アイドル編【歌詞入り】▼工藤静香 他</title>
+  <programme start="20261224230000 +0900" stop="20261225000000 +0900" channel="ヌーヴェルパラダイス_jp">
+    <title lang="ja">街頭ナンパ「アナタのおっぱい見せて下さい！」２（１６）</title>
   </programme>
   <programme start="20261223230000 +0900" stop="20261224000000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
     <title lang="ja">大人気! アニメ映画主題歌特集▼LiSA、米津玄師 他</title>
   </programme>
-  <programme start="20261222094500 +0900" stop="20261222113000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】イ・ソジンのマネージャー始めました #9</title>
+  <programme start="20261224000000 +0900" stop="20261224003000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">-真天地開闢集団-ジグザグ MV特集</title>
   </programme>
-  <programme start="20261222113000 +0900" stop="20261222140000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】弱いヒーロー Class1 #4-6</title>
+  <programme start="20261224003000 +0900" stop="20261224013000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">あのころヒッツ! 2003年</title>
   </programme>
-  <programme start="20261222140000 +0900" stop="20261222152000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】ショー！K-POPの中心 #973▼EXO-KASE</title>
+  <programme start="20261224013000 +0900" stop="20261224023000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">夜の!最強エムオン! ヒッツ▼aiko 他</title>
   </programme>
-  <programme start="20261222152000 +0900" stop="20261222153500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】V Clip</title>
+  <programme start="20261224023000 +0900" stop="20261224030000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">ヴィジュアル系ミュージックビデオ特集</title>
   </programme>
-  <programme start="20261222153500 +0900" stop="20261222165000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】胸部外科 #15</title>
+  <programme start="20261224030000 +0900" stop="20261224050000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">人気歌詞カウントダウン 20【歌詞入り】</title>
   </programme>
-  <programme start="20261222165000 +0900" stop="20261222184500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】アラフォー息子の成長日記 #506▼イム・スヒャン</title>
+  <programme start="20261224050000 +0900" stop="20261224053000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">超能力戦士ドリアン特集/METROCK 2026 アーティストスペシャル</title>
   </programme>
-  <programme start="20261222184500 +0900" stop="20261222200000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】操作～隠された真実 #10</title>
+  <programme start="20261224053000 +0900" stop="20261224060000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">最新最強! 歌えるヒッツ</title>
   </programme>
-  <programme start="20261222200000 +0900" stop="20261222211500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】一番目の男 #129-130</title>
+  <programme start="20261224060000 +0900" stop="20261224070000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">令和のヒットソングメドレー #4▼BTS、HANA、=LOVE、King Gnu 他</title>
   </programme>
-  <programme start="20261222211500 +0900" stop="20261222223000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】一番目の男 #131-132</title>
+  <programme start="20261224070000 +0900" stop="20261224080000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">パパとママの青春バラード</title>
   </programme>
-  <programme start="20261222223000 +0900" stop="20261223000500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】SBS人気歌謡＜字幕版＞ #1334▼EXO-KASE</title>
+  <programme start="20261224080000 +0900" stop="20261224083000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">あのころドラマヒッツ! 2009年</title>
   </programme>
-  <programme start="20261223000500 +0900" stop="20261223020000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】ボールを蹴る彼女たち #178</title>
+  <programme start="20261224083000 +0900" stop="20261224130000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">2026 年間 M-ON! カラオケカウントダウン 50▼M!LK、Vaundy 他</title>
   </programme>
-  <programme start="20261223020000 +0900" stop="20261223043000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">Ｕ－２１Ｊリーグ U-21 ジュビロ磐田×U-21 ガンバ大阪</title>
+  <programme start="20261224130000 +0900" stop="20261224133000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">歴代カラオケスーパーヒッツ【歌詞入り】</title>
   </programme>
-  <programme start="20261223043000 +0900" stop="20261223050000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">URAWA CHANNEL NEXT #62</title>
+  <programme start="20261224133000 +0900" stop="20261224153000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">LINE MUSICカウントダウン20</title>
   </programme>
-  <programme start="20261223050000 +0900" stop="20261223051500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">鷹BAKA軍団 Season4 #42</title>
+  <programme start="20261224153000 +0900" stop="20261224163000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">歴代名曲コレクション【歌詞入り】#4</title>
   </programme>
-  <programme start="20261223051500 +0900" stop="20261223053000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">鷹BAKA軍団 Season4 #43</title>
+  <programme start="20261224163000 +0900" stop="20261224183000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">Apple Music カウントダウン 20</title>
   </programme>
-  <programme start="20261223053000 +0900" stop="20261223054500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">サテライトオフィス presents 篠崎愛、おなかすいちゃった #73</title>
+  <programme start="20261224183000 +0900" stop="20261224190000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">あのころK-POPヒッツ! 2021年</title>
   </programme>
-  <programme start="20261223054500 +0900" stop="20261223060000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">サテライトオフィス presents 篠崎愛、おなかすいちゃった #74</title>
+  <programme start="20261224190000 +0900" stop="20261224200000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">K-POP スーパーヒッツ!▼Stray Kids、NCT DREAM、IVE、aespa 他</title>
   </programme>
-  <programme start="20261223060000 +0900" stop="20261223070000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">ノンフィクション／職録（ジョブログ）#5</title>
+  <programme start="20261224200000 +0900" stop="20261224220000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">2026 年間 J-POP最強カウントダウン20＜シングル編＞【歌詞入り】</title>
   </programme>
-  <programme start="20261223070000 +0900" stop="20261223083000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】チョン・ヒョンム計画2 #46</title>
+  <programme start="20261224220000 +0900" stop="20261224233000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">Xmasソングスペシャル ～聖なる夜に～</title>
   </programme>
-  <programme start="20261223083000 +0900" stop="20261223094500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】なぜオ・スジェなのか #14</title>
-  </programme>
-  <programme start="20261223094500 +0900" stop="20261223113000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】シングル男のハッピーライフ #658▼ミンホ(SHINee)</title>
-  </programme>
-  <programme start="20261223113000 +0900" stop="20261223132500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】[映画]母の支度</title>
-  </programme>
-  <programme start="20261223132500 +0900" stop="20261223135000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】V Clip</title>
-  </programme>
-  <programme start="20261223135000 +0900" stop="20261223153500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】チョン・ヒョンム計画2 #47</title>
-  </programme>
-  <programme start="20261223153500 +0900" stop="20261223165000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】胸部外科 #16【終】</title>
-  </programme>
-  <programme start="20261223165000 +0900" stop="20261223184500 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】全知的おせっかい視点 #339</title>
-  </programme>
-  <programme start="20261223184500 +0900" stop="20261223200000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】操作～隠された真実 #11</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223213000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】弱いヒーロー Class1 #7-8【終】</title>
-  </programme>
-  <programme start="20261223213000 +0900" stop="20261223223000 +0900" channel="スカチャン-1_jp">
-    <title lang="ja">【KNTV】Power of K 2016～Korea TV Fes in Japan &lt;BTS編&gt;</title>
+  <programme start="20261224233000 +0900" stop="20261225000000 +0900" channel="MUSIC-ON!-TV(エムオン!)_jp">
+    <title lang="ja">超特急 MV特集</title>
   </programme>
   <programme start="20261223223000 +0900" stop="20261223235000 +0900" channel="スカチャン-1_jp">
     <title lang="ja">【KNTV】ショー！K-POPの中心 #975＜最新版-字幕なし&gt;</title>
   </programme>
   <programme start="20261223235000 +0900" stop="20261224014500 +0900" channel="スカチャン-1_jp">
     <title lang="ja">【KNTV】アラフォー息子の成長日記 #507</title>
+  </programme>
+  <programme start="20261224014500 +0900" stop="20261224020000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ゴルフの女神たち #50</title>
+  </programme>
+  <programme start="20261224020000 +0900" stop="20261224043000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">ルヴァンカップ 1stラウンド1回戦 愛媛×秋田</title>
+  </programme>
+  <programme start="20261224043000 +0900" stop="20261224070000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">ルヴァンカップ 1stラウンド1回戦 鳥取×大宮</title>
+  </programme>
+  <programme start="20261224070000 +0900" stop="20261224083000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】チョン・ヒョンム計画2 #47</title>
+  </programme>
+  <programme start="20261224083000 +0900" stop="20261224094500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】なぜオ・スジェなのか #15</title>
+  </programme>
+  <programme start="20261224094500 +0900" stop="20261224111500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ショー！K-POPの中心 #972▼ENHYPEN</title>
+  </programme>
+  <programme start="20261224111500 +0900" stop="20261224113000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ゴルフの女神たち #35</title>
+  </programme>
+  <programme start="20261224113000 +0900" stop="20261224123500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ソウル・バスターズ #13</title>
+  </programme>
+  <programme start="20261224123500 +0900" stop="20261224134000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ソウル・バスターズ #14</title>
+  </programme>
+  <programme start="20261224134000 +0900" stop="20261224140000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】V Clip</title>
+  </programme>
+  <programme start="20261224140000 +0900" stop="20261224153500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】いや、でも本当に！ #8</title>
+  </programme>
+  <programme start="20261224153500 +0900" stop="20261224170500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ブラックドッグ～新米教師コ・ハヌル～ #1</title>
+  </programme>
+  <programme start="20261224170500 +0900" stop="20261224184500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】ランニングマン #957</title>
+  </programme>
+  <programme start="20261224184500 +0900" stop="20261224200000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】操作～隠された真実 #12</title>
+  </programme>
+  <programme start="20261224200000 +0900" stop="20261224220000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】[映画]隠密な計画</title>
+  </programme>
+  <programme start="20261224220000 +0900" stop="20261224223000 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】韓国紀行 #37</title>
+  </programme>
+  <programme start="20261224223000 +0900" stop="20261225001500 +0900" channel="スカチャン-1_jp">
+    <title lang="ja">【KNTV】チョン・ヒョンム計画2 #48【終】</title>
   </programme>
 </tv>

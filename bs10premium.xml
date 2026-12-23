@@ -4,64 +4,43 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261222093000 +0900" stop="20261222121000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]新幹線大爆破（１９７５）</title>
-  </programme>
-  <programme start="20261222121000 +0900" stop="20261222140000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">福田こうへいコンサート2022 in 新歌舞伎座</title>
-  </programme>
-  <programme start="20261222140000 +0900" stop="20261222150000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">シンディ・ローパー Front and Center Presents Cyndi Lauper</title>
-  </programme>
-  <programme start="20261222150000 +0900" stop="20261222170000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]ＭＥＧ ザ・モンスター</title>
-  </programme>
-  <programme start="20261222170000 +0900" stop="20261222190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]金融腐蝕列島 呪縛</title>
-  </programme>
-  <programme start="20261222190000 +0900" stop="20261222200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４６話</title>
-  </programme>
-  <programme start="20261222200000 +0900" stop="20261222221500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]容疑者Ｘの献身</title>
-  </programme>
-  <programme start="20261222221500 +0900" stop="20261223000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">広瀬香美 ＬＩＶＥ ＷＩＮＴＥＲ ＱＵＥＥＮ ２０２６～冬の恋物語</title>
-  </programme>
-  <programme start="20261223000000 +0900" stop="20261223024500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]スーパーマン リターンズ</title>
-  </programme>
-  <programme start="20261223024500 +0900" stop="20261223054500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">TOTO：デビュー40周年記念ライヴ 40ツアーズ・アラウンド・ザ・サン</title>
-  </programme>
-  <programme start="20261223054500 +0900" stop="20261223074500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ディープ・ブルー（１９９９）[吹]</title>
-  </programme>
-  <programme start="20261223074500 +0900" stop="20261223093000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]残された者 －北の極地－</title>
-  </programme>
-  <programme start="20261223093000 +0900" stop="20261223113000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]鉄道員（ぽっぽや）【2ヵ月連続 ザ・レジェンド：高倉健PART2】</title>
-  </programme>
-  <programme start="20261223113000 +0900" stop="20261223123000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">中森明菜 ビター＆スウィート（１９８５サマー・ツアー）</title>
-  </programme>
-  <programme start="20261223123000 +0900" stop="20261223145000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]THE MUMMY／ザ・マミー 棺の中の少女</title>
-  </programme>
-  <programme start="20261223145000 +0900" stop="20261223170000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]ＧＯ【報知映画賞受賞作特集～編成部が本気で選んだ傑作選～PART3】</title>
-  </programme>
-  <programme start="20261223170000 +0900" stop="20261223190000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]蒲田行進曲</title>
-  </programme>
-  <programme start="20261223190000 +0900" stop="20261223200000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">あぶない刑事 第４７話</title>
-  </programme>
-  <programme start="20261223200000 +0900" stop="20261223223000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]アベンジャーズ（２０１２）</title>
-  </programme>
   <programme start="20261223223000 +0900" stop="20261224000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">河村隆一 Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ２０２６</title>
+  </programme>
+  <programme start="20261224000000 +0900" stop="20261224024500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]マン・オブ・スティール</title>
+  </programme>
+  <programme start="20261224024500 +0900" stop="20261224053000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ジャーニー ライブ・イン・ジャパン 2017【厳選プレミアムライブ－洋楽－】</title>
+  </programme>
+  <programme start="20261224053000 +0900" stop="20261224060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261224060000 +0900" stop="20261224083000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]５-２５-７７ あの日の映画少年たちへ</title>
+  </programme>
+  <programme start="20261224083000 +0900" stop="20261224113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ミッション：インポッシブル／ファイナル・レコニング[吹]</title>
+  </programme>
+  <programme start="20261224113000 +0900" stop="20261224130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中森明菜 ２０００「２１世紀への旅立ち」【厳選プレミアムライブ－邦楽－】</title>
+  </programme>
+  <programme start="20261224130000 +0900" stop="20261224145000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]グレムリン[吹]</title>
+  </programme>
+  <programme start="20261224145000 +0900" stop="20261224164000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]グレムリン２ －新・種・誕・生－[吹]</title>
+  </programme>
+  <programme start="20261224164000 +0900" stop="20261224190000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ</title>
+  </programme>
+  <programme start="20261224190000 +0900" stop="20261224200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">あぶない刑事 第４８話</title>
+  </programme>
+  <programme start="20261224200000 +0900" stop="20261224223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アベンジャーズ／エイジ・オブ・ウルトロン</title>
+  </programme>
+  <programme start="20261224223000 +0900" stop="20261225000000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">斉藤由貴Ｘｍａｓｌｉｖｅ ２０２５～４０ｔｈ Ａｎｎｉｖｅｒｓａｒｙ～</title>
   </programme>
 </tv>

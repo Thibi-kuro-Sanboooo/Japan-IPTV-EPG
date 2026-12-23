@@ -1,29 +1,32 @@
 # Combined guides.xml parity report
 
-- reference channels: 250
+- reference channels: 253
 - candidate channels: 244
-- missing channel IDs: 11
+- missing channel IDs: 14
 - extra channel IDs: 5
 - metadata mismatches: 5
-- candidate programmes: 12893
-- reference programmes in candidate window: 20938
-- exact channel/start/stop/title matches: 12439
-- exact channel/start/stop matches: 12699
-- candidate exact-title match rate: 96.48%
-- candidate timing match rate: 98.50%
-- reference exact-title coverage: 59.41%
-- reference timing coverage: 60.65%
+- candidate programmes: 12810
+- reference programmes in candidate window: 15396
+- exact channel/start/stop/title matches: 12044
+- exact channel/start/stop matches: 12447
+- candidate exact-title match rate: 94.02%
+- candidate timing match rate: 97.17%
+- reference exact-title coverage: 78.23%
+- reference timing coverage: 80.85%
 
 ## Missing IDs
 - NHK山形・総合_jp
 - asia-drama-4
 - bungosd
+- doraemon
+- drama-5
 - fishing
 - njpw
 - rch_140
 - rch_141
 - rch_142
 - rizin
+- sponge-bob
 - tenipuri
 - 千葉テレビ_jp
 
