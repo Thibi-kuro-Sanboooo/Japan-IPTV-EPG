@@ -4,21 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261223223000 +0900" stop="20261224000000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">河村隆一 Ｂｉｌｌｂｏａｒｄ Ｌｉｖｅ ２０２６</title>
-  </programme>
-  <programme start="20261224000000 +0900" stop="20261224024500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]マン・オブ・スティール</title>
-  </programme>
-  <programme start="20261224024500 +0900" stop="20261224053000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ジャーニー ライブ・イン・ジャパン 2017【厳選プレミアムライブ－洋楽－】</title>
-  </programme>
-  <programme start="20261224053000 +0900" stop="20261224060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
-  </programme>
-  <programme start="20261224060000 +0900" stop="20261224083000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映]５-２５-７７ あの日の映画少年たちへ</title>
-  </programme>
   <programme start="20261224083000 +0900" stop="20261224113000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[映][SS]ミッション：インポッシブル／ファイナル・レコニング[吹]</title>
   </programme>
@@ -42,5 +27,38 @@
   </programme>
   <programme start="20261224223000 +0900" stop="20261225000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">斉藤由貴Ｘｍａｓｌｉｖｅ ２０２５～４０ｔｈ Ａｎｎｉｖｅｒｓａｒｙ～</title>
+  </programme>
+  <programme start="20261225000000 +0900" stop="20261225023000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スーパーマン（２０２５）</title>
+  </programme>
+  <programme start="20261225023000 +0900" stop="20261225053000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ビヨンセ＆ジェイ・Ｚ：Ｏｎ Ｔｈｅ Ｒｕｎ Ｔｏｕｒ</title>
+  </programme>
+  <programme start="20261225053000 +0900" stop="20261225080000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]湯を沸かすほどの熱い愛</title>
+  </programme>
+  <programme start="20261225080000 +0900" stop="20261225103000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]レディ・プレイヤー１[吹]</title>
+  </programme>
+  <programme start="20261225103000 +0900" stop="20261225130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ジュディ・オング 歌手生活60周年記念コンサート２０２６</title>
+  </programme>
+  <programme start="20261225130000 +0900" stop="20261225151000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]ユー・ガット・メール</title>
+  </programme>
+  <programme start="20261225151000 +0900" stop="20261225173000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ナチュラル</title>
+  </programme>
+  <programme start="20261225173000 +0900" stop="20261225200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ２</title>
+  </programme>
+  <programme start="20261225200000 +0900" stop="20261225210000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">中山秀征の有楽町で逢いまSHOW♪＃１７</title>
+  </programme>
+  <programme start="20261225210000 +0900" stop="20261225230000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">浅井健一GREAT SELECTION CIRCUS 2026 FINAL</title>
+  </programme>
+  <programme start="20261225230000 +0900" stop="20261226004000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">佐藤竹善 Ｙｏｕｒ Ｃｈｒｉｓｔｍａｓ Ｎｉｇｈｔ ２０２５</title>
   </programme>
 </tv>
