@@ -4,37 +4,37 @@
 - missing channel IDs: 0
 - extra channel IDs: 0
 - metadata mismatches: 1
-- candidate programmes: 2048
-- reference programmes in candidate window: 2143
-- exact channel/start/stop/title matches: 1982
-- candidate match rate: 96.78%
-- reference coverage rate: 92.49%
-- matching descriptions among exact matches: 224
-- description match rate: 11.30%
+- candidate programmes: 2072
+- reference programmes in candidate window: 2136
+- exact channel/start/stop/title matches: 2022
+- candidate match rate: 97.59%
+- reference coverage rate: 94.66%
+- matching descriptions among exact matches: 231
+- description match rate: 11.42%
 
 ## Per-channel parity
 
 | Channel | Candidate | Reference | Exact | Candidate match | Reference coverage |
 |---|---:|---:|---:|---:|---:|
-| FastTV_17live | 197 | 197 | 172 | 87.31% | 87.31% |
-| FastTV_samri | 53 | 56 | 53 | 100.00% | 94.64% |
-| FastTV_camng | 97 | 102 | 97 | 100.00% | 95.10% |
-| FastTV_bgolf | 114 | 127 | 114 | 100.00% | 89.76% |
-| FastTV_jpthp | 116 | 118 | 116 | 100.00% | 98.31% |
-| FastTV_recip | 76 | 79 | 76 | 100.00% | 96.20% |
-| FastTV_goshogi | 41 | 43 | 26 | 63.41% | 60.47% |
-| FastTV_hokkaido | 134 | 139 | 134 | 100.00% | 96.40% |
-| FastTV_krdrm | 52 | 56 | 52 | 100.00% | 92.86% |
-| FastTV_comdy | 100 | 105 | 86 | 86.00% | 81.90% |
-| FastTV_entns | 144 | 148 | 134 | 93.06% | 90.54% |
-| FastTV_pett1 | 224 | 237 | 224 | 100.00% | 94.51% |
-| FastTV_tokai | 85 | 89 | 85 | 100.00% | 95.51% |
-| FastTV_snyon | 121 | 130 | 121 | 100.00% | 93.08% |
-| FastTV_busns | 79 | 82 | 79 | 100.00% | 96.34% |
-| FastTV_asdrm | 75 | 78 | 75 | 100.00% | 96.15% |
-| FastTV_travl | 125 | 133 | 125 | 100.00% | 93.98% |
-| FastTV_kids | 99 | 103 | 99 | 100.00% | 96.12% |
-| FastTV_news1 | 116 | 121 | 114 | 98.28% | 94.21% |
+| FastTV_17live | 180 | 181 | 158 | 87.78% | 87.29% |
+| FastTV_samri | 62 | 64 | 62 | 100.00% | 96.88% |
+| FastTV_camng | 98 | 101 | 98 | 100.00% | 97.03% |
+| FastTV_bgolf | 107 | 119 | 107 | 100.00% | 89.92% |
+| FastTV_jpthp | 121 | 123 | 121 | 100.00% | 98.37% |
+| FastTV_recip | 75 | 77 | 75 | 100.00% | 97.40% |
+| FastTV_goshogi | 39 | 40 | 37 | 94.87% | 92.50% |
+| FastTV_hokkaido | 136 | 140 | 136 | 100.00% | 97.14% |
+| FastTV_krdrm | 59 | 61 | 59 | 100.00% | 96.72% |
+| FastTV_comdy | 107 | 111 | 93 | 86.92% | 83.78% |
+| FastTV_entns | 144 | 146 | 134 | 93.06% | 91.78% |
+| FastTV_pett1 | 241 | 246 | 241 | 100.00% | 97.97% |
+| FastTV_tokai | 89 | 92 | 89 | 100.00% | 96.74% |
+| FastTV_snyon | 114 | 119 | 114 | 100.00% | 95.80% |
+| FastTV_busns | 79 | 81 | 79 | 100.00% | 97.53% |
+| FastTV_asdrm | 77 | 79 | 77 | 100.00% | 97.47% |
+| FastTV_travl | 129 | 133 | 127 | 98.45% | 95.49% |
+| FastTV_kids | 98 | 101 | 98 | 100.00% | 97.03% |
+| FastTV_news1 | 117 | 122 | 117 | 100.00% | 95.90% |
 
 ## Metadata mismatches
 - FastTV_goshogi

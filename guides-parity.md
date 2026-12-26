@@ -1,18 +1,18 @@
 # Combined guides.xml parity report
 
-- reference channels: 257
+- reference channels: 258
 - candidate channels: 244
-- missing channel IDs: 17
+- missing channel IDs: 18
 - extra channel IDs: 4
 - metadata mismatches: 5
-- candidate programmes: 12659
-- reference programmes in candidate window: 16051
-- exact channel/start/stop/title matches: 12142
-- exact channel/start/stop matches: 12416
-- candidate exact-title match rate: 95.92%
-- candidate timing match rate: 98.08%
-- reference exact-title coverage: 75.65%
-- reference timing coverage: 77.35%
+- candidate programmes: 12646
+- reference programmes in candidate window: 17574
+- exact channel/start/stop/title matches: 12185
+- exact channel/start/stop matches: 12415
+- candidate exact-title match rate: 96.35%
+- candidate timing match rate: 98.17%
+- reference exact-title coverage: 69.34%
+- reference timing coverage: 70.64%
 
 ## Missing IDs
 - NHK山形・総合_jp
@@ -29,6 +29,7 @@
 - rch_141
 - rch_142
 - rizin
+- special-plus-2
 - sponge-bob
 - tenipuri
 - 千葉テレビ_jp
