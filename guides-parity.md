@@ -1,18 +1,18 @@
 # Combined guides.xml parity report
 
-- reference channels: 256
+- reference channels: 257
 - candidate channels: 244
-- missing channel IDs: 16
+- missing channel IDs: 17
 - extra channel IDs: 4
 - metadata mismatches: 5
-- candidate programmes: 12697
-- reference programmes in candidate window: 15979
-- exact channel/start/stop/title matches: 12232
-- exact channel/start/stop matches: 12466
-- candidate exact-title match rate: 96.34%
-- candidate timing match rate: 98.18%
-- reference exact-title coverage: 76.55%
-- reference timing coverage: 78.01%
+- candidate programmes: 12659
+- reference programmes in candidate window: 16051
+- exact channel/start/stop/title matches: 12142
+- exact channel/start/stop matches: 12416
+- candidate exact-title match rate: 95.92%
+- candidate timing match rate: 98.08%
+- reference exact-title coverage: 75.65%
+- reference timing coverage: 77.35%
 
 ## Missing IDs
 - NHK山形・総合_jp
@@ -22,6 +22,7 @@
 - drama-5
 - fishing
 - monogatari
+- motor-sport
 - njpw
 - noah
 - rch_140
