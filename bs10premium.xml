@@ -4,30 +4,6 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261228190000 +0900" stop="20261228210000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]まだまだあぶない刑事【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261228210000 +0900" stop="20261228231000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]さらば あぶない刑事【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261228231000 +0900" stop="20261229011500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]帰ってきた あぶない刑事【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261229011500 +0900" stop="20261229023000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">柴田恭兵『KYOHEI SHIBATA ’89 CONCERT AGAIN ～そしてこの夜に～』</title>
-  </programme>
-  <programme start="20261229023000 +0900" stop="20261229033000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第１７話「情報員ＭＩ．５」</title>
-  </programme>
-  <programme start="20261229033000 +0900" stop="20261229043000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第１８話「危険な遊び」</title>
-  </programme>
-  <programme start="20261229043000 +0900" stop="20261229050000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
-  </programme>
-  <programme start="20261229050000 +0900" stop="20261229060000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第１９話「オーシャンパイオニア号の危機」</title>
-  </programme>
   <programme start="20261229060000 +0900" stop="20261229070000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２０話「オートレーサー・アランの危機」</title>
   </programme>
@@ -63,5 +39,65 @@
   </programme>
   <programme start="20261229213000 +0900" stop="20261230000000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">RED ROCKS RED WARRIORS FESTIVAL -RED WARRIORS-</title>
+  </programme>
+  <programme start="20261230000000 +0900" stop="20261230010000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２３話「大ワニの襲撃」</title>
+  </programme>
+  <programme start="20261230010000 +0900" stop="20261230020000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２４話「火星人の来襲」</title>
+  </programme>
+  <programme start="20261230020000 +0900" stop="20261230030000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２５話「魅惑のメロディー」</title>
+  </programme>
+  <programme start="20261230030000 +0900" stop="20261230040000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２６話「秘密作戦命令」</title>
+  </programme>
+  <programme start="20261230040000 +0900" stop="20261230050000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２７話「海上ステーションの危機」</title>
+  </programme>
+  <programme start="20261230050000 +0900" stop="20261230060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２８話「クラッブロガーの暴走」</title>
+  </programme>
+  <programme start="20261230060000 +0900" stop="20261230070000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第２９話「恐怖の空中ファッションショー」</title>
+  </programme>
+  <programme start="20261230070000 +0900" stop="20261230080000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第３０話「太陽反射鏡の恐怖」</title>
+  </programme>
+  <programme start="20261230080000 +0900" stop="20261230090000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第３１話「宇宙放送局の危機」</title>
+  </programme>
+  <programme start="20261230090000 +0900" stop="20261230100000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第３２話「すばらしいクリスマスプレゼント」</title>
+  </programme>
+  <programme start="20261230100000 +0900" stop="20261230120000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★今井美樹 CONCERT TOUR 2014 “Dialogue” -Live at O…</title>
+  </programme>
+  <programme start="20261230120000 +0900" stop="20261230121500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261230121500 +0900" stop="20261230125500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">今井美樹 40th Anniversary"Our Songs!!" TOUR 2026~smile~ ライブへの軌跡</title>
+  </programme>
+  <programme start="20261230125500 +0900" stop="20261230130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">ＢＳ１０プレミアム番組紹介</title>
+  </programme>
+  <programme start="20261230130000 +0900" stop="20261230153000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">今井美樹 40th Anniversary “Our Songs!!” TOUR 2026 ～smile～</title>
+  </programme>
+  <programme start="20261230153000 +0900" stop="20261230173000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ドクター・ノオ[吹]【年末年始一挙放送特集】</title>
+  </programme>
+  <programme start="20261230173000 +0900" stop="20261230193000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ロシアより愛をこめて[吹]【年末年始一挙放送特集】</title>
+  </programme>
+  <programme start="20261230193000 +0900" stop="20261230213000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ゴールドフィンガー[吹]【年末年始一挙放送特集】</title>
+  </programme>
+  <programme start="20261230213000 +0900" stop="20261230235000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／サンダーボール作戦[吹]【年末年始一挙放送特集】</title>
+  </programme>
+  <programme start="20261230235000 +0900" stop="20261231020000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７は二度死ぬ[吹]【年末年始一挙放送特集】</title>
   </programme>
 </tv>
