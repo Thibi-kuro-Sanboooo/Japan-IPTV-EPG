@@ -20,22 +20,6 @@
     <display-name lang="ja">フジ系</display-name>
     <icon src="https://statics.tver.jp/images/icon/cx.jpg" />
   </channel>
-  <programme start="20261229060000 +0900" stop="20261229180000 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
-  <programme start="20261229180000 +0900" stop="20261229223000 +0900" channel="tver_ntv">
-    <title lang="ja">県民スター栄誉賞</title>
-    <desc lang="ja">2026年の締めくくり 県民の“誇り”を再発見！全国民必見！地元が誇るスターを表彰！</desc>
-  </programme>
-  <programme start="20261229223000 +0900" stop="20261229233000 +0900" channel="tver_ntv">
-    <title lang="ja">X秒後の新世界</title>
-    <desc lang="ja">ほろ酔いで帰宅すると自宅で他人が生活!疑うのは自分?相手?大検証</desc>
-  </programme>
-  <programme start="20261229233000 +0900" stop="20261230060000 +0900" channel="tver_ntv">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
   <programme start="20261230060000 +0900" stop="20261230173000 +0900" channel="tver_ntv">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
@@ -46,31 +30,31 @@
   </programme>
   <programme start="20261230220000 +0900" stop="20261230230000 +0900" channel="tver_ntv">
     <title lang="ja">ヒロミのおせっ買い！</title>
-    <desc lang="ja">12月30日 よる１０時００分～リアルタイム配信！</desc>
+    <desc lang="ja">【総額1000万超え爆買いＳＰ】高級家具・アート・絶品そば</desc>
   </programme>
   <programme start="20261230230000 +0900" stop="20261231060000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
+  </programme>
+  <programme start="20261231060000 +0900" stop="20261231180000 +0900" channel="tver_ntv">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
+  </programme>
+  <programme start="20261231180000 +0900" stop="20261231210000 +0900" channel="tver_ntv">
+    <title lang="ja">ドッキリ大晦日 千鳥&amp;直美 泥棒だらけの美術館</title>
+    <desc lang="ja">橋本環奈＆一ノ瀬ワタル＆広瀬すず</desc>
+  </programme>
+  <programme start="20261231210000 +0900" stop="20261231234500 +0900" channel="tver_ntv">
+    <title lang="ja">年末大富豪バトル</title>
+    <desc lang="ja">トランプゲーム「大富豪」王者決定戦!賞金500万円は誰の手に?</desc>
+  </programme>
+  <programme start="20261231234500 +0900" stop="20270101060000 +0900" channel="tver_ntv">
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261230173000 +0900" stop="20261230234000 +0900" channel="tver_ex">
     <title lang="ja">アメトーーク!</title>
     <desc lang="ja">【総勢５５名！豪華４企画で６時間ＳＰ】①運動神経悪い芸人　②さんまvs売れっ子後輩芸人　③歳末！家電芸人　④アメトーーク大賞２０２６</desc>
-  </programme>
-  <programme start="20261229043000 +0900" stop="20261229180000 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
-  </programme>
-  <programme start="20261229180000 +0900" stop="20261229210000 +0900" channel="tver_tbs">
-    <title lang="ja">バナナサンド</title>
-    <desc lang="ja">輝く！ハモリ我慢大賞２０２６！年間つられ王者は誰だ３時間SP</desc>
-  </programme>
-  <programme start="20261229210000 +0900" stop="20261230000000 +0900" channel="tver_tbs">
-    <title lang="ja">6SixTONES</title>
-    <desc lang="ja">年末３時間SPダウンタウン浜田が贈る“運試しツアー”</desc>
-  </programme>
-  <programme start="20261230000000 +0900" stop="20261230043000 +0900" channel="tver_tbs">
-    <title lang="ja">配信休止</title>
-    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261230043000 +0900" stop="20261230173000 +0900" channel="tver_tbs">
     <title lang="ja">配信休止</title>
@@ -88,33 +72,17 @@
     <title lang="ja">配信休止</title>
     <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261229040000 +0900" stop="20261229175500 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261231043000 +0900" stop="20261231170000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
-  <programme start="20261229175500 +0900" stop="20261229220000 +0900" channel="tver_tx">
-    <title lang="ja">開運！なんでも鑑定団</title>
-    <desc lang="ja">開運！なんでも鑑定団【総額億超え＆超衝撃値祭り！年末年忘れ４時間ＳＰ】</desc>
+  <programme start="20261231170000 +0900" stop="20261231234500 +0900" channel="tver_tbs">
+    <title lang="ja">大晦日オールスター体育祭</title>
+    <desc lang="ja">＜配信は18時から＞バスケ八村塁＆サッカーW杯代表電撃参戦！柳楽優弥が対決</desc>
   </programme>
-  <programme start="20261229220000 +0900" stop="20261229230000 +0900" channel="tver_tx">
-    <title lang="ja">あちこちオードリー</title>
-    <desc lang="ja">あちこちオードリー年末SP【私の最高＆最悪オブザイヤー】</desc>
-  </programme>
-  <programme start="20261229230000 +0900" stop="20261230003000 +0900" channel="tver_tx">
-    <title lang="ja">ゴッドタン</title>
-    <desc lang="ja">ゴッドタンＳＰ　芸人マジ歌選手権</desc>
-  </programme>
-  <programme start="20261230003000 +0900" stop="20261230010000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
-  </programme>
-  <programme start="20261230010000 +0900" stop="20261230020000 +0900" channel="tver_tx">
-    <title lang="ja">小峠地蔵とお狐風磨</title>
-    <desc lang="ja">小峠地蔵とお狐風磨【年末ＳＰ】菊池風磨と同じアラサー高学歴の美女三人衆参上の巻</desc>
-  </programme>
-  <programme start="20261230020000 +0900" stop="20261230040000 +0900" channel="tver_tx">
-    <title lang="ja">配信準備中</title>
-    <desc lang="ja">配信準備中</desc>
+  <programme start="20261231234500 +0900" stop="20270101050000 +0900" channel="tver_tbs">
+    <title lang="ja">配信休止</title>
+    <desc lang="ja">配信休止</desc>
   </programme>
   <programme start="20261230040000 +0900" stop="20261230175500 +0900" channel="tver_tx">
     <title lang="ja">配信準備中</title>
@@ -136,37 +104,21 @@
     <title lang="ja">DAN! DAN! EBiDAN!～新章～</title>
     <desc lang="ja">ＤＡＮ！ＤＡＮ！ＥＢｉＤＡＮ！【紅白エビ合戦！年末1時間スペシャル】</desc>
   </programme>
-  <programme start="20261229175500 +0900" stop="20261229181500 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261231005500 +0900" stop="20261231040000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261229181500 +0900" stop="20261229190000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261231040000 +0900" stop="20261231220000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
-  <programme start="20261229190000 +0900" stop="20261229224200 +0900" channel="tver_cx">
-    <title lang="ja">地上波放送番組のお知らせ</title>
-    <desc lang="ja">映画「アベンジャーズ／エンドゲーム」は地上波放送でお楽しみください！</desc>
+  <programme start="20261231220000 +0900" stop="20261231233000 +0900" channel="tver_tx">
+    <title lang="ja">孤独のグルメ 大晦日スペシャル</title>
+    <desc lang="ja">孤独のグルメ２０２６大晦日スペシャル　拝命１０周年、邪馬台国からタイ国へ</desc>
   </programme>
-  <programme start="20261229224200 +0900" stop="20261229224800 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
-  </programme>
-  <programme start="20261229224800 +0900" stop="20261229225400 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
-  </programme>
-  <programme start="20261229225400 +0900" stop="20261229230000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
-  </programme>
-  <programme start="20261229230000 +0900" stop="20261230000000 +0900" channel="tver_cx">
-    <title lang="ja">AI実験バラエティ シンギュラ</title>
-    <desc lang="ja">MC若林▽アイドルや漫画家がAI大喜利▽おヨネのロケをAI生成！</desc>
-  </programme>
-  <programme start="20261230000000 +0900" stop="20261230001000 +0900" channel="tver_cx">
-    <title lang="ja">配信番組のお知らせ</title>
-    <desc lang="ja">🎞️🎥🎬</desc>
+  <programme start="20261231233000 +0900" stop="20270101005000 +0900" channel="tver_tx">
+    <title lang="ja">配信準備中</title>
+    <desc lang="ja">配信準備中</desc>
   </programme>
   <programme start="20261230094000 +0900" stop="20261230124000 +0900" channel="tver_cx">
     <title lang="ja">前田道路スポーツスペシャル　富士山女子駅伝2026</title>
@@ -187,5 +139,21 @@
   <programme start="20261230230000 +0900" stop="20261231000000 +0900" channel="tver_cx">
     <title lang="ja">M!LKしようぜ！</title>
     <desc lang="ja">◆明日の紅白これ着るの！？▽コント＆歌＆ゲーム！冠番組始動</desc>
+  </programme>
+  <programme start="20261231000000 +0900" stop="20261231001000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261231174500 +0900" stop="20261231180000 +0900" channel="tver_cx">
+    <title lang="ja">配信番組のお知らせ</title>
+    <desc lang="ja">🎞️🎥🎬</desc>
+  </programme>
+  <programme start="20261231180000 +0900" stop="20261231220000 +0900" channel="tver_cx">
+    <title lang="ja">新しいカギ</title>
+    <desc lang="ja">超大晦日かくれんぼSP！杉咲花・亀梨和也・間宮祥太朗隠れきれるか</desc>
+  </programme>
+  <programme start="20261231220000 +0900" stop="20270101004500 +0900" channel="tver_cx">
+    <title lang="ja">ツッコミ芸人No.1決定戦 ツッコミスター</title>
+    <desc lang="ja">ツッコミスター年またぎ　粗品が本気で向き合うツッコミ芸人No.1決定戦</desc>
   </programme>
 </tv>
