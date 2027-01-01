@@ -4,70 +4,58 @@
     <display-name lang="ja">BS10プレミアム</display-name>
     <icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
   </channel>
-  <programme start="20261230080000 +0900" stop="20261230090000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第３１話「宇宙放送局の危機」</title>
+  <programme start="20270101104000 +0900" stop="20270101130000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ダイ・アナザー・デイ[吹]</title>
   </programme>
-  <programme start="20261230090000 +0900" stop="20261230100000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">サンダーバード[吹]［ＨＤ完全版］ 第３２話「すばらしいクリスマスプレゼント」</title>
+  <programme start="20270101130000 +0900" stop="20270101153000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／カジノ・ロワイヤル（２００６）[吹]</title>
   </programme>
-  <programme start="20261230100000 +0900" stop="20261230120000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[無]★無料★今井美樹 CONCERT TOUR 2014 “Dialogue” -Live at O…</title>
+  <programme start="20270101153000 +0900" stop="20270101173000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／慰めの報酬[吹]</title>
   </programme>
-  <programme start="20261230120000 +0900" stop="20261230121500 +0900" channel="BS10プレミアム_jp">
+  <programme start="20270101173000 +0900" stop="20270101200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／スカイフォール［フルスクリーン版］[吹]</title>
+  </programme>
+  <programme start="20270101200000 +0900" stop="20270101224000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS][字]００７／スペクター[吹]</title>
+  </programme>
+  <programme start="20270101224000 +0900" stop="20270102013000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]００７／ノー・タイム・トゥ・ダイ[吹]</title>
+  </programme>
+  <programme start="20270102013000 +0900" stop="20270102035000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映]ネバーセイ・ネバーアゲイン[吹]</title>
+  </programme>
+  <programme start="20270102035000 +0900" stop="20270102042000 +0900" channel="BS10プレミアム_jp">
     <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
   </programme>
-  <programme start="20261230121500 +0900" stop="20261230125500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">今井美樹 40th Anniversary"Our Songs!!" TOUR 2026~smile~ ライブへの軌跡</title>
+  <programme start="20270102042000 +0900" stop="20270102060000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">八神純子＆後藤次利 Ｔｈｅ Ｎｉｇｈｔ Ｆｌｉｇｈｔ２０２６</title>
   </programme>
-  <programme start="20261230125500 +0900" stop="20261230130000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">ＢＳ１０プレミアム番組紹介</title>
+  <programme start="20270102060000 +0900" stop="20270102090000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]大脱走［4Kレストア版］</title>
   </programme>
-  <programme start="20261230130000 +0900" stop="20261230153000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">今井美樹 40th Anniversary “Our Songs!!” TOUR 2026 ～smile～</title>
+  <programme start="20270102090000 +0900" stop="20270102113000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★辰巳ゆうとスペシャルコンサート2023～ときめきをあなたに・幸せを信じ…</title>
   </programme>
-  <programme start="20261230153000 +0900" stop="20261230173000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ドクター・ノオ[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102113000 +0900" stop="20270102123000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★中森明菜 Live in '87・A HUNDRED days</title>
   </programme>
-  <programme start="20261230173000 +0900" stop="20261230193000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ロシアより愛をこめて[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102123000 +0900" stop="20270102144500 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無][映][SS]★無料★スパイダーマンＴＭ（２００２）[吹]</title>
   </programme>
-  <programme start="20261230193000 +0900" stop="20261230213000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ゴールドフィンガー[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102144500 +0900" stop="20270102151000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[無]★無料★ＢＳ１０プレミアム番組紹介</title>
   </programme>
-  <programme start="20261230213000 +0900" stop="20261230235000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／サンダーボール作戦[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102151000 +0900" stop="20270102173000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スパイダーマンＴＭ２［エクステンデッド版］[吹]</title>
   </programme>
-  <programme start="20261230235000 +0900" stop="20261231020000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７は二度死ぬ[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102173000 +0900" stop="20270102200000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]スパイダーマンＴＭ３[吹]</title>
   </programme>
-  <programme start="20261231020000 +0900" stop="20261231043000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]女王陛下の００７[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102200000 +0900" stop="20270102223000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ[吹]</title>
   </programme>
-  <programme start="20261231043000 +0900" stop="20261231064500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ダイヤモンドは永遠に[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231064500 +0900" stop="20261231090000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／死ぬのは奴らだ[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231090000 +0900" stop="20261231111500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／黄金銃を持つ男[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231111500 +0900" stop="20261231133000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／私を愛したスパイ[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231133000 +0900" stop="20261231155000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ムーンレイカー[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231155000 +0900" stop="20261231181000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／ユア・アイズ・オンリー[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231181000 +0900" stop="20261231203000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／オクトパシー[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231203000 +0900" stop="20261231225000 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／美しき獲物たち[吹]【年末年始一挙放送特集】</title>
-  </programme>
-  <programme start="20261231225000 +0900" stop="20270101011500 +0900" channel="BS10プレミアム_jp">
-    <title lang="ja">[映][SS]００７／リビング・デイライツ[吹]【年末年始一挙放送特集】</title>
+  <programme start="20270102223000 +0900" stop="20270103010000 +0900" channel="BS10プレミアム_jp">
+    <title lang="ja">[映][SS]アメイジング・スパイダーマンＴＭ２[吹]</title>
   </programme>
 </tv>
